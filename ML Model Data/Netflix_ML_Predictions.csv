@@ -1,0 +1,2199 @@
+show_id,title,country,rating,release_year,added_year,added_month,added_day,Actual_Type,Predicted_Type,Probability_TV_Show
+s5505,Kiss & Cry,Canada,TV-MA,2017,2017,5,1,Movie,Movie,0.3406210758813879
+s6264,Beating Again,South Korea,TV-14,2015,2017,5,22,TV Show,Movie,0.34077886517672495
+s1463,Running Man,Pakistan,TV-Y7,2020,2021,1,1,TV Show,Movie,0.3102891066734021
+s6741,Farce,Egypt,TV-MA,2017,2019,6,6,Movie,Movie,0.31670576140382306
+s2758,Pretty Little Stalker,United States,TV-14,2018,2020,3,31,Movie,Movie,0.3497073101024745
+s4877,Dany Boon: Des Hauts De France,France,TV-MA,2018,2018,5,4,Movie,Movie,0.3457185156398854
+s1091,Story of Kale: When Someone's in Love,Indonesia,TV-PG,2020,2021,4,8,Movie,Movie,0.3312301706635254
+s6207,Bachelor Girls,India,TV-MA,2016,2018,3,1,Movie,Movie,0.29955731992464824
+s7139,John Mellencamp: Plain Spoken,Pakistan,TV-MA,2017,2018,2,1,Movie,Movie,0.3135668925433437
+s3964,Bayonet,Mexico,TV-MA,2019,2019,3,29,Movie,Movie,0.38340665852027406
+s1054,Time Is Illmatic,United States,TV-MA,2014,2021,4,15,Movie,Movie,0.2442525948367567
+s3474,The K2,South Korea,TV-14,2016,2019,10,1,TV Show,Movie,0.3035083041970123
+s639,Sex/Life,United States,TV-MA,2021,2021,6,25,TV Show,Movie,0.38604453958233764
+s1719,Trial 4,United States,TV-MA,2020,2020,11,11,TV Show,Movie,0.37754408633272146
+s736,Sarbath,India,TV-PG,2021,2021,6,11,Movie,Movie,0.3609562995932521
+s2225,Funan,France,TV-14,2018,2020,7,18,Movie,Movie,0.3400165234849451
+s2857,Bhangra Paa Le,India,TV-14,2019,2020,3,1,Movie,Movie,0.31646698744570523
+s3913,Generation Iron 3,United States,TV-MA,2018,2019,4,15,Movie,Movie,0.34337938008746893
+s1102,Escape from Planet Earth,United States,PG,2013,2021,4,3,Movie,Movie,0.21391045912011664
+s1060,House of Cards,United States,TV-MA,2018,2021,4,14,TV Show,Movie,0.30643682102583775
+s7895,Rosemary's Baby,United States,R,1968,2019,11,1,Movie,Movie,0.0093732112271991
+s6269,Because of Soccer,Indonesia,TV-14,2008,2018,12,8,Movie,Movie,0.21267160456536827
+s8761,Would You Rather,United States,TV-MA,2013,2019,6,5,Movie,Movie,0.25031239450174525
+s6210,Backfire,United States,TV-MA,2019,2019,4,5,Movie,Movie,0.3441642158073504
+s8152,Tarzan,United States,G,1999,2018,6,23,Movie,Movie,0.11922624418408978
+s8094,Stoked,United States,TV-PG,2010,2017,12,16,TV Show,Movie,0.267568202755706
+s1618,Natalie Palamides: Nate - A One Man Show,United States,TV-MA,2020,2020,12,1,Movie,Movie,0.3629883639897327
+s5901,Wet Hot American Summer,United States,TV-MA,2015,2015,7,31,TV Show,Movie,0.40091938681283584
+s74,King of Boys,Nigeria,TV-MA,2018,2021,9,14,Movie,Movie,0.32170078545451636
+s6597,Detention Letter,Egypt,TV-14,2017,2019,8,5,Movie,Movie,0.32119897869911435
+s1493,Bridgerton,United States,TV-MA,2020,2020,12,25,TV Show,Movie,0.4064727274895806
+s977,Among Family,Turkey,TV-14,2017,2021,4,23,Movie,Movie,0.30407443617620034
+s4411,Damnation,United States,TV-MA,2017,2018,11,7,TV Show,Movie,0.3520642193099132
+s7046,I Dream Of Dance,Not Given,TV-14,2017,2019,1,31,Movie,Movie,0.34337154488719573
+s2628,"Coronavirus, Explained",United States,TV-PG,2020,2020,4,26,TV Show,Movie,0.3812399857570316
+s1658,Notes for My Son,Argentina,TV-MA,2020,2020,11,24,Movie,Movie,0.40121633553574976
+s1402,Carmen Sandiego,United States,TV-Y7,2021,2021,1,15,TV Show,Movie,0.3517311856668677
+s8767,XXx,United States,PG-13,2002,2019,1,1,Movie,Movie,0.11111805001642927
+s3347,The House of Flowers Presents: The Funeral,Mexico,TV-MA,2019,2019,11,1,Movie,Movie,0.3598020106971361
+s6023,6-5=2,India,TV-MA,2014,2017,11,1,Movie,Movie,0.30666840951961266
+s4709,Perdida,Argentina,TV-MA,2018,2018,8,9,Movie,Movie,0.36422057097938015
+s8426,The Model,Denmark,TV-MA,2016,2016,12,6,Movie,Movie,0.3722329373823
+s836,Eden,Pakistan,TV-PG,2021,2021,5,27,TV Show,Movie,0.38631668668050834
+s6363,Born Strong,United States,TV-MA,2017,2017,12,31,Movie,Movie,0.41787460853262676
+s1253,How to Be Really Bad,Germany,TV-14,2018,2021,3,1,Movie,Movie,0.28280515105896425
+s4269,Bird Box,United States,R,2018,2018,12,21,Movie,Movie,0.3992777578750435
+s456,Emicida: AmarElo - Live in SÃ£o Paulo,Not Given,TV-MA,2021,2021,7,15,Movie,Movie,0.371356613092038
+s4684,Maria Bamford: The Special Special Special,United States,TV-MA,2012,2018,8,25,Movie,Movie,0.28597249694370136
+s796,Happy Endings,United States,TV-14,2012,2021,6,2,TV Show,Movie,0.20409219877049065
+s8610,Towies,Pakistan,TV-MA,2016,2017,12,27,TV Show,Movie,0.3912097883976885
+s8028,Siren,United States,TV-MA,2016,2020,1,1,Movie,Movie,0.2614101433031685
+s1857,BLACKPINK: Light Up the Sky,United States,TV-14,2020,2020,10,14,Movie,Movie,0.37961635327271753
+s7340,Los NiÃ±os HÃ©roes de Chapultepec,Not Given,TV-14,2017,2017,12,15,Movie,Movie,0.3883931259821647
+s526,My Little Pony: Friendship Is Magic,United States,TV-Y,2018,2021,7,6,TV Show,Movie,0.30246315280157093
+s8597,Tip the Mouse,Germany,TV-Y,2014,2017,9,1,TV Show,Movie,0.3006747248512522
+s3512,Avengement,United Kingdom,TV-MA,2019,2019,9,17,Movie,Movie,0.38177949198325145
+s8724,What Makes a Psychopath?,United Kingdom,TV-14,2017,2019,2,1,Movie,Movie,0.2965155819480727
+s7249,Kygo: Live at the Hollywood Bowl,United States,TV-MA,2017,2018,3,12,Movie,Movie,0.33513328060077957
+s2246,Dating Around: Brazil,Brazil,TV-14,2020,2020,7,10,TV Show,Movie,0.36254451332365606
+s6376,Breath,Australia,TV-MA,2018,2018,12,5,Movie,Movie,0.370273758433713
+s3939,Our Planet,United Kingdom,TV-PG,2019,2019,4,5,TV Show,Movie,0.3441642158073504
+s6018,5 to 7,United States,R,2014,2017,3,16,Movie,Movie,0.3069925848031205
+s5942,Being Elmo: A Puppeteer's Journey,United States,PG,2011,2012,2,21,Movie,Movie,0.3479440368432844
+s290,The Crowned Clown,South Korea,TV-14,2019,2021,8,10,TV Show,Movie,0.3294446800131583
+s1690,Loving,United Kingdom,PG-13,2016,2020,11,16,Movie,Movie,0.3138852946348895
+s1481,Still Game,United Kingdom,TV-14,2018,2020,12,30,TV Show,Movie,0.37743936929582766
+s7493,Monster High: Freaky Fusion,United States,TV-Y7,2014,2018,1,30,Movie,Movie,0.30666309000666325
+s7989,Sex Doll,United Kingdom,UR,2016,2017,7,10,Movie,Movie,0.34449608978126245
+s2402,The Woods,Poland,TV-MA,2020,2020,6,12,TV Show,Movie,0.36280988364303196
+s7529,Murderous Affairs,United States,TV-MA,2017,2018,4,17,TV Show,Movie,0.3469250313654417
+s5321,Dinotrux,United States,TV-Y7,2017,2017,8,18,TV Show,Movie,0.38041630433628587
+s215,SAS: Rise of the Black Swan,Not Given,R,2021,2021,8,27,Movie,Movie,0.39644422462798756
+s2346,Eric Andre: Legalize Everything,United States,TV-MA,2020,2020,6,23,Movie,Movie,0.38250620376747146
+s1077,Shiva VS Autobots,India,TV-Y7,2018,2021,4,13,Movie,Movie,0.30481113869425575
+s2977,Unauthorized Living,Spain,TV-MA,2020,2020,1,31,TV Show,Movie,0.3802458984596958
+s5209,Haters Back Off,United States,TV-PG,2017,2017,10,20,TV Show,Movie,0.3907608703207255
+s1888,"Best Wishes, Warmest Regards: A Schitt's Creek Farewell",Canada,TV-MA,2020,2020,10,3,Movie,Movie,0.35998208951784016
+s3410,The Laundromat,United States,R,2019,2019,10,18,Movie,Movie,0.38694579560865855
+s2830,Marc Maron: End Times Fun,United States,TV-MA,2020,2020,3,10,Movie,Movie,0.34954757878710413
+s7347,Love Ni Bhavai,India,TV-14,2017,2018,5,1,Movie,Movie,0.3227904043255809
+s4849,Something in the Rain,South Korea,TV-MA,2018,2018,5,26,TV Show,Movie,0.3847623264213882
+s2623,The Reliant,United States,PG-13,2019,2020,4,28,Movie,Movie,0.36608460363352957
+s73,Jack Whitehall: Travels with My Father,United Kingdom,TV-MA,2021,2021,9,14,TV Show,Movie,0.37619829983469005
+s6061,A Thin Line Between Love & Hate,United States,R,1996,2020,12,1,Movie,Movie,0.07695755665472044
+s4778,Baby Ballroom,United Kingdom,TV-MA,2018,2018,7,10,TV Show,Movie,0.36271387865976373
+s2148,Diamonds in the Sky,Nigeria,TV-14,2018,2020,8,8,Movie,Movie,0.3261495309204393
+s1558,Canvas,United States,G,2020,2020,12,11,Movie,Movie,0.3808804981243108
+s3709,Paquita Salas,Spain,TV-MA,2018,2019,6,28,TV Show,Movie,0.37277296504224927
+s6053,A Perfect Man,United States,R,2013,2019,6,6,Movie,Movie,0.25175267258758016
+s8653,Ugly,India,NR,2013,2017,3,1,Movie,Movie,0.2671349992815883
+s1506,Rhyme Time Town Singalongs,United States,TV-Y,2020,2020,12,22,TV Show,Movie,0.4009405497333553
+s2052,Ave Maryam,Indonesia,TV-PG,2018,2020,9,3,Movie,Movie,0.3208688684110234
+s7516,Movie 43,United States,R,2013,2019,4,9,Movie,Movie,0.25074353041993
+s6160,Anarkali of Aarah,India,TV-MA,2017,2017,8,1,Movie,Movie,0.35023434869635084
+s1820,Ghadi,Lebanon,TV-MA,2013,2020,10,19,Movie,Movie,0.26630343008543106
+s1237,Sentinelle,France,TV-MA,2021,2021,3,5,Movie,Movie,0.3408076555990162
+s7617,NOVA: Thai Cave Rescue,United States,TV-PG,2018,2019,7,1,Movie,Movie,0.3289366517039144
+s1961,Kiss the Ground,United States,TV-G,2020,2020,9,22,Movie,Movie,0.3907725169601772
+s2048,Spirit Riding Free: Riding Academy,United States,TV-Y7,2020,2020,9,4,TV Show,Movie,0.3584830444982
+s5038,Irreplaceable You,United States,TV-MA,2018,2018,2,16,Movie,Movie,0.3569777642282807
+s4671,Sisters,Australia,TV-MA,2018,2018,9,1,TV Show,Movie,0.35338274217328147
+s7645,Oh My Ghost 3,Thailand,TV-MA,2012,2018,8,16,Movie,Movie,0.2721047803071312
+s521,I Think You Should Leave with Tim Robinson,United States,TV-MA,2021,2021,7,6,TV Show,Movie,0.35540931878377874
+s3436,Beyblade Burst Turbo,Pakistan,TV-Y7,2018,2019,10,10,TV Show,Movie,0.3539923959655714
+s4322,Pine Gap,Australia,TV-MA,2018,2018,12,7,TV Show,Movie,0.3738531940472802
+s7160,Kaakan,India,TV-PG,2015,2018,3,1,Movie,Movie,0.2830281429067032
+s7229,Krish Trish and Baltiboy: Best Friends Forever,Not Given,TV-Y,2016,2017,9,8,Movie,Movie,0.347443244641428
+s6909,Hadi Ä°nÅŸallah,Turkey,TV-14,2014,2018,4,4,Movie,Movie,0.2743984913118648
+s1205,The Last Blockbuster,United States,TV-14,2020,2021,3,15,Movie,Movie,0.3400265057258123
+s611,Underworld,United States,R,2003,2021,7,1,Movie,Movie,0.1115356113900317
+s46,My Heroes Were Cowboys,Not Given,PG,2021,2021,9,16,Movie,Movie,0.37980046577175514
+s7219,Knock Knock,United States,R,2015,2020,11,1,Movie,Movie,0.273485971012931
+s1898,Serious Men,India,TV-MA,2020,2020,10,2,Movie,Movie,0.3582190597667947
+s5780,Unchained: The Untold Story of Freestyle Motocross,United States,TV-MA,2016,2016,10,1,Movie,Movie,0.3567961170266287
+s3227,The Body Remembers When the World Broke Open,Canada,TV-MA,2019,2019,11,27,Movie,Movie,0.4068381485836776
+s6119,All Hallows' Eve,United States,TV-G,2016,2017,8,1,Movie,Movie,0.3322352221678389
+s4895,Pocoyo Carnival,Pakistan,TV-Y,2015,2018,5,1,Movie,Movie,0.28881533615203175
+s3292,Put Your Head on My Shoulder,China,TV-14,2019,2019,11,11,TV Show,Movie,0.3776301927175446
+s5344,Icarus,United States,TV-MA,2017,2017,8,4,Movie,Movie,0.3554820513364091
+s8577,This Is Not What I Expected,China,TV-PG,2017,2017,10,14,Movie,Movie,0.37987524819987617
+s2945,Who Killed Malcolm X?,United States,TV-MA,2020,2020,2,7,TV Show,Movie,0.34114797461514584
+s2605,A Secret Love,United States,TV-14,2020,2020,4,29,Movie,Movie,0.3866757925996868
+s8049,Social Animals,United States,TV-MA,2018,2019,3,19,Movie,Movie,0.3471021595994162
+s7773,Power Rangers S.P.D.,United States,TV-Y7,2005,2016,1,1,TV Show,Movie,0.16829336170491213
+s4043,American Crime Story: The People v. O.J. Simpson,United States,TV-MA,2016,2019,3,6,TV Show,Movie,0.2907891611310671
+s5104,La Mante,France,TV-MA,2017,2017,12,29,TV Show,Movie,0.4141524724056596
+s7822,Rahasya,India,TV-14,2015,2018,3,1,Movie,Movie,0.2830281429067032
+s4489,Ask the Doctor,Australia,TV-PG,2017,2018,10,19,TV Show,Movie,0.3699979985291354
+s7369,Mad Men,United States,TV-14,2014,2015,3,22,TV Show,Movie,0.35266287904832316
+s3805,The Man Who Feels No Pain,India,TV-14,2018,2019,5,22,Movie,Movie,0.3588234106493192
+s4323,ReMastered: Who Killed Jam Master Jay?,United States,TV-MA,2018,2018,12,7,Movie,Movie,0.3738531940472802
+s1875,Bigflo & Oli: Hip Hop Frenzy,France,TV-MA,2020,2020,10,8,Movie,Movie,0.3688532279235709
+s5267,Gaga: Five Foot Two,United States,TV-MA,2017,2017,9,22,Movie,Movie,0.39103422463527127
+s5468,Without Gorky,United Kingdom,TV-14,2011,2017,5,31,Movie,Movie,0.28675123227360433
+s6089,Acts of Violence,Canada,R,2018,2020,8,1,Movie,Movie,0.3144760696738026
+s2104,Class of '83,India,TV-14,2020,2020,8,21,Movie,Movie,0.3855872560532508
+s8395,The Little Mermaid,United States,PG,2018,2018,12,1,Movie,Movie,0.3631578185479154
+s3778,Silent,United States,TV-Y,2014,2019,6,4,Movie,Movie,0.2641471508875578
+s8792,Young Adult,United States,R,2011,2019,11,20,Movie,Movie,0.2551477626300278
+s730,Bling Empire - The Afterparty,United States,TV-MA,2021,2021,6,12,Movie,Movie,0.3627251870556473
+s8230,The Bucket List,United States,PG-13,2007,2019,10,1,Movie,Movie,0.17488438680637025
+s8155,Tayo the Little Bus Movie: Mission Ace,United States,TV-Y7,2016,2019,7,1,Movie,Movie,0.2945960838877074
+s8601,Tobot,Canada,TV-Y7,2018,2019,9,11,TV Show,Movie,0.3525045557503484
+s6687,Elstree 1976,United Kingdom,TV-PG,2015,2016,9,6,Movie,Movie,0.34406044145508885
+s353,The Edge of Seventeen,United States,R,2016,2021,8,1,Movie,Movie,0.26504837715263563
+s1907,Evil,United States,TV-14,2019,2020,10,1,TV Show,Movie,0.33830736953826257
+s7709,Paris Is Burning,United States,R,1990,2017,2,1,Movie,Movie,0.05389577232804609
+s2145,GAME ON: A Comedy Crossover Event,United States,TV-G,2020,2020,8,10,TV Show,Movie,0.3658262752511494
+s1906,Cold Harbour,South Africa,TV-MA,2013,2020,10,1,Movie,Movie,0.24024308141310408
+s7376,Maggie & Bianca: Fashion Friends,Italy,TV-Y7,2017,2019,3,31,TV Show,Movie,0.3497906354432907
+s3844,Away From Home,Pakistan,TV-PG,2015,2019,5,8,TV Show,Movie,0.2833364658735298
+s8730,Where the Money Is,Germany,PG-13,2000,2020,1,15,Movie,Movie,0.09861208640140975
+s4312,Voltron: Legendary Defender,United States,TV-Y7,2018,2018,12,14,TV Show,Movie,0.38648811655038945
+s8334,The Great Raid,United States,R,2005,2019,11,1,Movie,Movie,0.15480611517731832
+s7115,Jackpot,Vietnam,TV-14,2015,2018,10,6,Movie,Movie,0.31174405671796973
+s702,Red Snow,Canada,TV-MA,2019,2021,6,17,Movie,Movie,0.3350526365508523
+s2578,Cracked Up: The Darrell Hammond Story,United States,TV-MA,2018,2020,5,1,Movie,Movie,0.305383000819394
+s5568,Outback Truckers,Australia,TV-MA,2015,2017,3,17,TV Show,Movie,0.3259691460355238
+s8367,The Investigator: A British Crime Story,United Kingdom,TV-MA,2018,2020,3,5,TV Show,Movie,0.3058702900810807
+s5552,The Tenth Man,Argentina,TV-MA,2016,2017,4,1,Movie,Movie,0.31977977648349337
+s162,Mars Attacks!,United States,PG-13,1996,2021,9,1,Movie,Movie,0.06866435575874655
+s3980,Charlie's Colorforms City,United States,TV-Y,2019,2019,3,22,TV Show,Movie,0.37081158709037787
+s8172,Tezz,United Kingdom,TV-MA,2012,2017,12,1,Movie,Movie,0.2765308560093443
+s5769,Love Cheque Charge,Taiwan,TV-14,2014,2016,10,1,TV Show,Movie,0.32093805182366264
+s4746,Da Kath & Kim Code,Australia,TV-PG,2005,2018,7,28,Movie,Movie,0.1874292094910762
+s4315,Vir Das: Losing It,United States,TV-MA,2018,2018,12,11,Movie,Movie,0.3810533088574704
+s6270,Because We're Heading Out,Egypt,TV-14,2016,2019,4,18,Movie,Movie,0.3131451521547172
+s3866,Jo Pil-ho: The Dawning Rage,South Korea,TV-MA,2018,2019,5,3,Movie,Movie,0.32606803766632214
+s1128,Prank Encounters,United States,TV-MA,2021,2021,4,1,TV Show,Movie,0.33711752820309293
+s4275,Sirius the Jaeger,Japan,TV-MA,2018,2018,12,21,TV Show,Movie,0.3992777578750435
+s6791,Four Christmases,Germany,PG-13,2008,2021,1,1,Movie,Movie,0.14681914078817165
+s692,So Not Worth It,Pakistan,TV-14,2021,2021,6,18,TV Show,Movie,0.3734152921128738
+s3559,Million Pound Menu,United Kingdom,TV-MA,2019,2019,8,27,TV Show,Movie,0.39661957312354873
+s7545,"My Schoolmate, the Barbarian",Hong Kong,TV-14,2001,2018,8,16,Movie,Movie,0.13413428564203264
+s1048,Peasants Rebellion,Lebanon,TV-14,2018,2021,4,15,TV Show,Movie,0.30806733155526994
+s4518,The Curious Creations of Christine McConnell,United States,TV-PG,2018,2018,10,12,TV Show,Movie,0.3761868193504914
+s1442,Hello Brother,India,TV-14,1999,2021,1,4,Movie,Movie,0.07888889369006828
+s4075,It Takes a Man and a Woman,Philippines,TV-PG,2013,2019,2,27,Movie,Movie,0.27187937306186083
+s4564,Dil Vil Pyaar Vyaar,India,TV-PG,2014,2018,10,1,Movie,Movie,0.2869253547270819
+s2518,Boys Over Flowers,South Korea,TV-14,2009,2020,5,16,TV Show,Movie,0.19346687949572808
+s5585,Nila,India,TV-MA,2016,2017,3,1,Movie,Movie,0.31670480085774083
+s4486,The Hollywood Masters,United States,TV-MA,2017,2018,10,23,TV Show,Movie,0.3771685896982949
+s366,Eyes of a Thief,France,TV-14,2014,2021,7,30,Movie,Movie,0.2744662940633307
+s6955,Hell and Back,United States,R,2015,2018,9,6,Movie,Movie,0.30871128330234
+s5381,Dawn of the Croods,United States,TV-Y7,2017,2017,7,7,TV Show,Movie,0.35750277357013216
+s8469,The Pursuit,United States,TV-14,2019,2019,8,7,Movie,Movie,0.36059575593174065
+s4235,Gina Yashere: Laughing to America,Not Given,TV-MA,2013,2018,12,31,Movie,Movie,0.3246927644878377
+s5016,Swearnet Live,Canada,TV-MA,2014,2018,3,1,Movie,Movie,0.2670632764672656
+s411,Chhota Bheem And The Broken Amulet,India,TV-Y7,2013,2021,7,22,Movie,Movie,0.24722897386215312
+s5270,Barbie Dolphin Magic,United States,TV-Y,2017,2017,9,18,Movie,Movie,0.38376244945468485
+s4147,Velvet Buzzsaw,United States,R,2019,2019,2,1,Movie,Movie,0.3309749178590414
+s6314,Bilu Rakkhosh,India,TV-MA,2017,2018,3,15,Movie,Movie,0.34027320987541315
+s6927,Harlem Globetrotters: The Team That Changed the World,Pakistan,TV-14,2005,2019,11,1,Movie,Movie,0.15480611517731832
+s1044,Gilmore Girls,United States,TV-14,2006,2021,4,15,TV Show,Movie,0.14552090416975894
+s1790,Secrets of the Saqqara Tomb,United States,TV-PG,2020,2020,10,28,Movie,Movie,0.405179230869012
+s1491,The Magic School Bus Rides Again In the Zone,Canada,TV-Y,2020,2020,12,26,Movie,Movie,0.40832214748469825
+s1031,Four Sisters Before the Wedding,Philippines,TV-MA,2020,2021,4,16,Movie,Movie,0.3449430537316616
+s2983,Find Yourself,Pakistan,TV-14,2020,2020,1,29,TV Show,Movie,0.3766420734694531
+s8134,Survivors Guide to Prison,United States,TV-MA,2017,2018,5,24,Movie,Movie,0.36244050847541
+s586,Ophelia,United Kingdom,PG-13,2018,2021,7,1,Movie,Movie,0.2944438297671892
+s5288,The Vampire Diaries,United States,TV-14,2016,2017,9,4,TV Show,Movie,0.34052880133350133
+s4693,Mom,India,TV-14,2017,2018,8,21,Movie,Movie,0.3669671136212051
+s3011,Ares,Netherlands,TV-MA,2020,2020,1,17,TV Show,Movie,0.3553164093882912
+s420,Chhota Bheem: Bheem vs Aliens,India,TV-Y7,2010,2021,7,22,Movie,Movie,0.20526666784921144
+s1446,Asphalt Burning,Norway,TV-14,2020,2021,1,2,Movie,Movie,0.3119308959333192
+s5579,Buddy Thunderstruck,United States,TV-Y7,2017,2017,3,10,TV Show,Movie,0.34979752955496995
+s918,Framing John DeLorean,United States,TV-MA,2019,2021,5,5,Movie,Movie,0.31184271784503387
+s295,Takizawa Kabuki ZERO 2020 The Movie,Not Given,TV-PG,2020,2021,8,7,Movie,Movie,0.34217973358224246
+s1504,Lovestruck in the City,South Korea,TV-14,2020,2020,12,22,TV Show,Movie,0.4009405497333553
+s7698,Painted Faces,Hong Kong,TV-PG,1988,2018,8,16,Movie,Movie,0.051859040163186425
+s1169,DOTA: Dragon's Blood,United States,TV-MA,2021,2021,3,25,TV Show,Movie,0.37601715825830645
+s7803,Pulp Fiction,United States,R,1994,2019,1,1,Movie,Movie,0.06180118796782682
+s3520,Kabaneri of the Iron Fortress: The Battle of Unato,Japan,TV-MA,2019,2019,9,13,TV Show,Movie,0.37457395966787654
+s2685,The Innocence Files,United States,TV-MA,2020,2020,4,15,TV Show,Movie,0.3615706885354155
+s4667,Garbage,India,TV-MA,2018,2018,9,1,Movie,Movie,0.35338274217328147
+s7161,Kaalia,India,TV-14,1981,2019,12,31,Movie,Movie,0.033072855997027174
+s6104,Ahista Ahista,India,TV-14,2006,2019,12,31,Movie,Movie,0.20208353694860598
+s6247,Barsaat,India,TV-PG,1995,2018,4,1,Movie,Movie,0.07467584425382719
+s4176,Close,United Kingdom,TV-MA,2019,2019,1,18,Movie,Movie,0.35715721811182616
+s4519,The Haunting of Hill House,United States,TV-MA,2018,2018,10,12,TV Show,Movie,0.3761868193504914
+s8016,Sid the Science Kid,United States,TV-Y,2008,2020,3,31,TV Show,Movie,0.19447963794865497
+s8160,Teenage Mutant Ninja Turtles II: The Secret of the Ooze,United States,PG,1991,2020,1,1,Movie,Movie,0.0456189557844323
+s764,Sweet Tooth,United States,TV-14,2021,2021,6,4,TV Show,Movie,0.3486816757953725
+s1084,The Stand-In,United States,R,2020,2021,4,10,Movie,Movie,0.3346327383051169
+s4963,SofÃ­a NiÃ±o de Rivera: SelecciÃ³n Natural,Mexico,TV-MA,2018,2018,3,30,Movie,Movie,0.38530601830827876
+s3688,Yummy Mummies,Australia,TV-MA,2019,2019,7,3,TV Show,Movie,0.3503288663385173
+s2950,Uppity: The Willy T. Ribbs Story,United States,TV-MA,2020,2020,2,5,Movie,Movie,0.3377127840264653
+s5644,LEGO: Marvel Super Heroes: Maximum Overload,United States,TV-Y7,2013,2017,1,6,Movie,Movie,0.2690887579435862
+s8278,The Devil Is a Part-Timer!,Japan,TV-14,2013,2019,4,1,TV Show,Movie,0.23940682512490277
+s2768,Ozark,United States,TV-MA,2020,2020,3,27,TV Show,Movie,0.3797049361571537
+s8320,The Ghost Who Walks,United States,TV-MA,2019,2020,4,7,Movie,Movie,0.3296164070820287
+s6706,Esperando La Carroza,Argentina,NR,1985,2018,7,15,Movie,Movie,0.0403856219936155
+s7858,Resident Evil: Afterlife,Germany,R,2010,2020,1,1,Movie,Movie,0.1795862534191398
+s1522,Rabun,Malaysia,TV-PG,2004,2020,12,18,Movie,Movie,0.15270700188727152
+s1019,Jaane Tu... Ya Jaane Na,India,TV-14,2008,2021,4,17,Movie,Movie,0.16872585662963105
+s7778,Power Rangers Super Megaforce,Pakistan,TV-Y7,2014,2016,1,1,TV Show,Movie,0.2937957679366642
+s1702,American Horror Story,United States,TV-MA,2019,2020,11,13,TV Show,Movie,0.3624495643094038
+s2993,Sons of the Caliphate,Nigeria,TV-14,2017,2020,1,24,TV Show,Movie,0.3138075343438843
+s4245,Tim Allen: Men Are Pigs,United States,TV-MA,1990,2018,12,31,Movie,Movie,0.07081685188476114
+s7475,Mississippi Grind,United States,R,2015,2018,7,26,Movie,Movie,0.33597396039206856
+s75,The World's Most Amazing Vacation Rentals,Pakistan,TV-PG,2021,2021,9,14,TV Show,Movie,0.37619829983469005
+s4499,Project S The Series,Thailand,TV-MA,2017,2018,10,19,TV Show,Movie,0.3699979985291354
+s1778,Kaali Khuhi,India,TV-14,2020,2020,10,30,Movie,Movie,0.4088770058518233
+s1751,Dawson's Creek,United States,TV-14,2002,2020,11,1,TV Show,Movie,0.11731632527583807
+s3865,Flinch,United Kingdom,TV-PG,2019,2019,5,3,TV Show,Movie,0.34390512277507496
+s1230,My Way,Egypt,TV-14,2015,2021,3,6,TV Show,Movie,0.24369308880078605
+s2376,The Blazing Sun,Egypt,TV-14,1954,2020,6,18,Movie,Movie,0.0030101897059655325
+s4309,The Innocent Man,United States,TV-MA,2018,2018,12,14,TV Show,Movie,0.38648811655038945
+s4457,Raja Natwarlal,India,TV-14,2014,2018,11,1,Movie,Movie,0.2898338368199631
+s4640,Norm Macdonald Has a Show,United States,TV-MA,2018,2018,9,14,TV Show,Movie,0.3764562782086751
+s7055,Idiotest,United States,TV-PG,2014,2018,12,15,TV Show,Movie,0.3154477180446829
+s4880,Kong: King of the Apes,United States,TV-Y7,2018,2018,5,4,TV Show,Movie,0.3457185156398854
+s8676,Victor,United States,PG-13,2015,2017,7,24,Movie,Movie,0.35065559375157135
+s3362,Tunnel,Pakistan,TV-14,2019,2019,10,30,TV Show,Movie,0.40896556320779875
+s7141,Jonathan Strange & Mr Norrell,United Kingdom,TV-14,2015,2016,8,25,TV Show,Movie,0.3742854434684139
+s2170,Sam Jay: 3 In The Morning,United States,TV-MA,2020,2020,8,4,Movie,Movie,0.35523025782811984
+s6913,Hamara Dil Aapke Paas Hai,India,TV-14,2000,2018,3,1,Movie,Movie,0.10614449944654925
+s980,DÃ¼ÄŸÃ¼n Dernek,Turkey,TV-MA,2013,2021,4,23,Movie,Movie,0.24079896752181873
+s6397,CÃ©zanne et moi,Belgium,R,2016,2017,9,7,Movie,Movie,0.3457084538288093
+s7840,Rebel Without a Cause,United States,PG-13,1955,2019,11,1,Movie,Movie,0.0033296010834958077
+s614,Voiceless,Nigeria,TV-MA,2020,2021,7,1,Movie,Movie,0.32877492157489563
+s8704,We Are Your Friends,United Kingdom,R,2015,2020,1,27,Movie,Movie,0.28504675080463804
+s3181,A Christmas Prince: The Royal Baby,United States,TV-PG,2019,2019,12,5,Movie,Movie,0.37018833172290533
+s6862,God's Not Dead,United States,PG,2014,2020,4,1,Movie,Movie,0.23934011571659883
+s7285,Legendary Weapons of China,Hong Kong,TV-14,1982,2018,8,16,Movie,Movie,0.03272084130708218
+s2798,Vampires,France,TV-MA,2020,2020,3,20,TV Show,Movie,0.3671590575950824
+s5959,9,United States,PG-13,2009,2017,11,16,Movie,Movie,0.2495053714381292
+s2169,Mystery Lab,Brazil,TV-PG,2020,2020,8,4,TV Show,Movie,0.35523025782811984
+s7304,Lifeline,Hong Kong,TV-14,1997,2018,8,16,Movie,Movie,0.10108539329431819
+s568,Congo,United States,PG-13,1995,2021,7,1,Movie,Movie,0.062046361665296694
+s5555,Five Came Back,Not Given,TV-MA,2017,2017,3,31,TV Show,Movie,0.38720887851498265
+s5442,The Wishing Tree,India,TV-14,2017,2017,6,5,Movie,Movie,0.3507570665300528
+s7,My Little Pony: A New Generation,Not Given,PG,2021,2021,9,24,Movie,Movie,0.3943384869845617
+s323,You're My Destiny,Taiwan,TV-MA,2008,2021,8,3,TV Show,Movie,0.1617533943878449
+s7843,Rectify,United States,TV-MA,2016,2017,3,4,TV Show,Movie,0.3216988483298209
+s4623,Reboot: The Guardian Code,Canada,TV-Y7,2018,2018,9,28,TV Show,Movie,0.40194422974528266
+s6719,Exclusive Edition,Not Given,TV-14,2008,2017,8,14,TV Show,Movie,0.22457963695818955
+s6449,Charlotte's Web,United States,G,1973,2019,11,23,Movie,Movie,0.01643881250465112
+s8785,Yoko and His Friends,Russia,TV-Y,2015,2018,6,23,Movie,Movie,0.3277361841356097
+s6036,A Flying Jatt,India,TV-14,2016,2017,11,15,Movie,Movie,0.3662524136311516
+s5216,In Laws,Pakistan,TV-PG,2016,2017,10,16,TV Show,Movie,0.36474213809749406
+s6871,Golmaal: Fun Unlimited,India,TV-14,2006,2019,12,31,Movie,Movie,0.20208353694860598
+s7159,Kaabil,India,TV-14,2017,2017,6,25,Movie,Movie,0.3863919527985261
+s261,The Defeated,Pakistan,TV-MA,2020,2021,8,18,TV Show,Movie,0.361391288147094
+s6026,7 Din Mohabbat In,Pakistan,TV-PG,2018,2019,5,15,Movie,Movie,0.3465819809041091
+s1614,Effie Gray,United Kingdom,PG-13,2014,2020,12,1,Movie,Movie,0.2605873279171707
+s3340,"Love, Chunibyo & Other Delusions!",Japan,TV-PG,2014,2019,11,1,TV Show,Movie,0.2735587749227971
+s2348,Kappela,India,TV-14,2020,2020,6,22,Movie,Movie,0.3806984779396759
+s6457,Cheers,United States,TV-PG,1992,2017,7,1,TV Show,Movie,0.0669651886019679
+s3363,Arsenio Hall: Smart & Classy,United States,TV-MA,2019,2019,10,29,Movie,Movie,0.40711523417327966
+s229,The November Man,United States,R,2014,2021,8,25,Movie,Movie,0.2696875282227621
+s2289,Shaitan,India,TV-MA,2011,2020,7,5,Movie,Movie,0.2102546815230942
+s5615,Daniel Sosa: Sosafado,Mexico,TV-MA,2017,2017,2,3,Movie,Movie,0.33453928663370985
+s6111,Alejandro Sanz: What I Was Is What I Am,Spain,TV-MA,2018,2018,8,18,Movie,Movie,0.3803299508896979
+s8757,Woodstock,United States,TV-MA,2019,2019,8,13,Movie,Movie,0.371259664235543
+s20,Jaguar,Pakistan,TV-MA,2021,2021,9,22,TV Show,Movie,0.3906852950246542
+s6957,Hell or High Water,United States,R,2016,2019,1,1,Movie,Movie,0.2772382731689711
+s8710,Weather forecast,Poland,TV-MA,1983,2019,10,1,Movie,Movie,0.030078560924722882
+s7574,Nature's Great Race,United Kingdom,TV-PG,2016,2017,10,1,TV Show,Movie,0.33855346622406624
+s252,Like Crazy,United States,PG-13,2011,2021,8,19,Movie,Movie,0.21713827765066282
+s5667,Eddie - Strongman,United Kingdom,TV-MA,2015,2016,12,15,Movie,Movie,0.36963364739735644
+s3972,Ainori Love Wagon: Asian Journey,Japan,TV-MA,2018,2019,3,28,TV Show,Movie,0.36288655434525324
+s8366,The Invention of Lying,United States,PG-13,2009,2020,1,1,Movie,Movie,0.16808832783924607
+s1354,Beverly Hills Ninja,United States,PG-13,1997,2021,2,1,Movie,Movie,0.06745128578723297
+s6866,Golden Time,Japan,TV-Y,2013,2017,11,1,Movie,Movie,0.2899092560519627
+s6631,Don't Knock Twice,United Kingdom,R,2016,2019,2,8,Movie,Movie,0.2910259877475247
+s152,Initial D,China,TV-14,2005,2021,9,1,Movie,Movie,0.131628277901956
+s1053,The Master,United States,R,2012,2021,4,15,Movie,Movie,0.2159084541059012
+s64,Naruto the Movie: Ninja Clash in the Land of Snow,Japan,TV-PG,2004,2021,9,15,Movie,Movie,0.13476423419991623
+s2899,Yeh Ballet,India,TV-MA,2020,2020,2,21,Movie,Movie,0.3656472004725966
+s6198,Auschwitz: Blueprints of Genocide,United Kingdom,TV-PG,1994,2019,1,19,Movie,Movie,0.07029601149493168
+s7004,Hot Bot,United States,NR,2016,2016,3,1,Movie,Movie,0.33436528612096594
+s6760,First Kill,United Kingdom,R,2017,2019,9,1,Movie,Movie,0.317618866402557
+s7395,Mandobasar Galpo,India,TV-14,2017,2018,4,1,Movie,Movie,0.3197000850829365
+s8534,The Traffickers,United States,TV-MA,2016,2018,1,22,TV Show,Movie,0.3280797524261661
+s4601,Race,India,TV-14,2008,2018,10,1,Movie,Movie,0.19926969772455608
+s8376,The Keeping Hours,United States,PG-13,2017,2018,9,1,Movie,Movie,0.335305310404093
+s5957,Just Another Love Story,Denmark,TV-MA,2007,2009,5,5,Movie,Movie,0.31278700241114404
+s715,Beyond Evil,Pakistan,TV-MA,2021,2021,6,15,TV Show,Movie,0.3680540325124272
+s8756,Women Behind Bars,United States,TV-14,2010,2016,11,1,TV Show,Movie,0.2581463295513307
+s7117,Jake's Buccaneer Blast,Pakistan,TV-Y,2014,2017,8,6,Movie,Movie,0.30577267891716325
+s5348,Bountiful Blessings,Singapore,TV-14,2011,2017,8,1,TV Show,Movie,0.2500191294810372
+s1013,Luis Miguel - The Series,Mexico,TV-MA,2021,2021,4,19,TV Show,Movie,0.36858825920392546
+s7312,Little Dragon Maiden,Hong Kong,TV-14,1983,2018,8,1,Movie,Movie,0.03163643389835697
+s8065,Spartacus,United States,TV-MA,2013,2015,2,1,TV Show,Movie,0.296821377423315
+s4868,Evil Genius,United States,TV-MA,2018,2018,5,11,TV Show,Movie,0.3579461543754427
+s6654,Dukhtar,Pakistan,TV-14,2014,2016,9,1,Movie,Movie,0.31785714288985756
+s6917,Hank: Five Years from the Brink,United States,TV-14,2013,2018,8,25,Movie,Movie,0.30260105388943237
+s5698,Across Grace Alley,United States,TV-PG,2013,2016,12,1,Movie,Movie,0.309768436931897
+s8615,Trainspotting,United Kingdom,R,1996,2019,10,1,Movie,Movie,0.08074133381594041
+s6925,Hard Tide,United Kingdom,TV-MA,2015,2017,9,6,Movie,Movie,0.32613877924731133
+s8358,The Inbetweeners,United Kingdom,TV-MA,2010,2018,1,1,TV Show,Movie,0.20452431809211286
+s4166,Animas,Spain,TV-MA,2018,2019,1,25,Movie,Movie,0.351105257509673
+s3289,Chief of Staff,South Korea,TV-14,2019,2019,11,12,TV Show,Movie,0.3794322754215835
+s5550,Salaakhen,India,TV-14,1975,2017,4,1,Movie,Movie,0.01732364365822293
+s8403,The Longshots,United States,PG,2008,2019,1,30,Movie,Movie,0.2015367468081222
+s1998,The Take,United Kingdom,R,2016,2020,9,16,Movie,Movie,0.30781318058772345
+s7177,Ken Burns: The Roosevelts: An Intimate History,United States,TV-PG,2014,2017,2,22,TV Show,Movie,0.3137970000650701
+s601,The Game,United States,R,1997,2021,7,1,Movie,Movie,0.07204771905413958
+s7625,Nuestra Lucha Libre,Pakistan,TV-MA,2018,2018,8,15,TV Show,Movie,0.3749288188506861
+s2715,Violet Evergarden: Eternity and the Auto Memory Doll,Japan,TV-PG,2019,2020,4,2,Movie,Movie,0.3212086773642803
+s4,Jailbirds New Orleans,Pakistan,TV-MA,2021,2021,9,24,TV Show,Movie,0.3943384869845617
+s2898,The Last Thing He Wanted,United States,R,2020,2020,2,21,Movie,Movie,0.3656472004725966
+s7290,LEGO House - Home of the Brick,Not Given,TV-G,2018,2018,6,15,Movie,Movie,0.36830972344907775
+s5703,Rainbow Time,United States,TV-MA,2016,2016,12,1,Movie,Movie,0.36332730709338845
+s7753,Playing for Time,United States,TV-14,1980,2017,12,1,Movie,Movie,0.02862568465784268
+s6300,Bhoot,India,TV-MA,2003,2019,12,31,Movie,Movie,0.16609310567403227
+s7167,Kaleidoscope,United Kingdom,TV-MA,2016,2018,5,8,Movie,Movie,0.31703358808688714
+s3123,Soundtrack,United States,TV-MA,2019,2019,12,18,TV Show,Movie,0.3936910770016212
+s1386,Demon Slayer: Kimetsu no Yaiba,Japan,TV-14,2019,2021,1,22,TV Show,Movie,0.32783749566115256
+s7207,Kilo Two Bravo,United Kingdom,R,2014,2019,3,1,Movie,Movie,0.2516138269861615
+s6916,Hangman,United States,R,2017,2020,5,6,Movie,Movie,0.2965929397531678
+s8778,Yes or No,Thailand,TV-PG,2010,2018,12,6,Movie,Movie,0.23793213583087341
+s2001,Michael McIntyre: Showman,United Kingdom,TV-MA,2020,2020,9,15,Movie,Movie,0.37808384653339755
+s8711,Weeds,United States,TV-MA,2012,2014,4,1,TV Show,Movie,0.30284885522969673
+s7816,Rab Se Sohna Isshq,Pakistan,TV-14,2012,2017,6,1,TV Show,Movie,0.25984536885924403
+s3071,Posesif,Indonesia,TV-MA,2017,2020,1,1,Movie,Movie,0.2771648636313858
+s2250,The Epic Tales of Captain Underpants in Space,United States,TV-Y7,2020,2020,7,10,TV Show,Movie,0.36254451332365606
+s1715,Prom Night,United States,PG-13,2008,2020,11,12,Movie,Movie,0.18949006318087008
+s40,Chhota Bheem,India,TV-Y7,2021,2021,9,16,TV Show,Movie,0.37980046577175514
+s8471,The Push,United States,TV-MA,2018,2019,6,7,Movie,Movie,0.3359916372533448
+s1108,God Calling,Nigeria,TV-MA,2018,2021,4,2,Movie,Movie,0.28725443675430945
+s3505,Fastest Car,United States,TV-MA,2019,2019,9,20,TV Show,Movie,0.38721817734600417
+s7246,Kurt Seyit & Sura,Turkey,TV-14,2014,2016,12,26,TV Show,Movie,0.37060847589677376
+s4081,Zach Galifianakis: Live at the Purple Onion,United States,TV-MA,2006,2019,2,26,Movie,Movie,0.17460248949505455
+s5786,VeggieTales in the House,United States,TV-Y,2016,2016,9,23,TV Show,Movie,0.3929472899576699
+s4825,Club de Cuervos Presents: The Ballad of Hugo SÃ¡nchez,United States,TV-MA,2018,2018,6,18,TV Show,Movie,0.37367250524500495
+s116,Bright Star,United Kingdom,PG,2009,2021,9,2,Movie,Movie,0.17384137530036708
+s5342,Enter the Warriors Gate,France,PG-13,2016,2017,8,5,Movie,Movie,0.3390678479049329
+s7562,National Bird,United States,TV-MA,2016,2017,5,8,Movie,Movie,0.33470342679709353
+s2301,The Perfect Picture: Ten Years Later,Ghana,TV-MA,2019,2020,7,3,Movie,Movie,0.3322460757274977
+s4879,Forgive Us Our Debts,Italy,TV-MA,2018,2018,5,4,Movie,Movie,0.3457185156398854
+s3897,BrenÃ© Brown: The Call to Courage,Not Given,TV-14,2019,2019,4,19,Movie,Movie,0.3687588146355267
+s1179,Jiu Jitsu,United States,R,2020,2021,3,20,Movie,Movie,0.34867378385356645
+s6937,Haseena Maan Jaayegi,India,TV-PG,1999,2018,3,1,Movie,Movie,0.09878249120319861
+s4891,John Mulaney: Kid Gorgeous at Radio City,United States,TV-MA,2018,2018,5,1,Movie,Movie,0.34053879085378536
+s2650,This Earth of Mankind,Indonesia,TV-14,2019,2020,4,23,Movie,Movie,0.35724236260652836
+s4991,Stretch Armstrong: The Breakout,United States,TV-Y7,2018,2018,3,13,Movie,Movie,0.35495837006013287
+s7349,Love Rain,South Korea,TV-PG,2012,2018,5,1,TV Show,Movie,0.24206430854921035
+s8100,Straight Up,United States,TV-MA,2020,2020,6,26,Movie,Movie,0.387948745163923
+s8544,The Unborn Child,Thailand,TV-MA,2011,2018,7,30,Movie,Movie,0.27468522901621867
+s6858,Glowing Embers,Pakistan,TV-14,2010,2017,8,14,TV Show,Movie,0.25369380634153266
+s5437,My Little Baby,South Korea,TV-PG,2016,2017,6,10,TV Show,Movie,0.34130269584393685
+s7610,NOVA: Holocaust Escape Tunnel,United States,TV-14,2017,2019,7,1,Movie,Movie,0.31150731815275107
+s3429,El Camino: A Breaking Bad Movie,United States,TV-MA,2019,2019,10,11,Movie,Movie,0.37430503935169035
+s7284,Legend of the Naga Pearls,China,TV-MA,2017,2018,3,30,Movie,Movie,0.3665211971215207
+s7636,OcÃ©ans,France,G,2009,2019,9,19,Movie,Movie,0.21968274913141475
+s2881,I Am Not Okay With This,United States,TV-MA,2020,2020,2,26,TV Show,Movie,0.3745762395839847
+s2853,W.E.,United Kingdom,R,2011,2020,3,3,Movie,Movie,0.19854657910079815
+s1228,Bombay Begums,India,TV-MA,2021,2021,3,8,TV Show,Movie,0.34598932432708807
+s5870,Turbo FAST,United States,TV-Y7,2016,2016,2,5,TV Show,Movie,0.33804065026402097
+s1138,The Knight and the Princess,Egypt,TV-PG,2019,2021,4,1,Movie,Movie,0.3023076390765858
+s2924,Sleepless Society: Insomnia,Thailand,TV-MA,2019,2020,2,13,TV Show,Movie,0.33352085850967217
+s5352,Handsome Devil,Ireland,TV-MA,2016,2017,8,1,Movie,Movie,0.3322352221678389
+s1437,Ratones Paranoicos: The Band that Rocked Argentina,Not Given,TV-MA,2021,2021,1,6,Movie,Movie,0.33617598345604427
+s3080,ARASHI's Diary -Voyage-,Japan,TV-PG,2019,2019,12,31,TV Show,Movie,0.4176963682045435
+s5796,The White Helmets,United Kingdom,TV-PG,2016,2016,9,16,Movie,Movie,0.3802320763283208
+s8489,The River Thief,United States,NR,2016,2017,1,14,Movie,Movie,0.33231867123454145
+s8117,Suite FranÃ§aise,United Kingdom,TV-MA,2014,2017,6,5,Movie,Movie,0.2981833540034181
+s3803,The Lonely Island Presents: The Unauthorized Bash Brothers Experience,Not Given,TV-MA,2019,2019,5,23,Movie,Movie,0.37925052337951815
+s1736,One More Try,Philippines,TV-14,2012,2020,11,5,Movie,Movie,0.23386467785673268
+s8591,Tikli and Laxmi Bomb,India,TV-MA,2017,2018,8,1,Movie,Movie,0.33215394246869195
+s3678,True Tunes,Pakistan,TV-Y,2019,2019,7,12,TV Show,Movie,0.36617769923733473
+s7075,Indiscretion,United States,TV-MA,2016,2017,2,1,Movie,Movie,0.3136457599737093
+s1518,Ma Rainey's Black Bottom,United States,R,2020,2020,12,18,Movie,Movie,0.39360362450413916
+s8140,Sweet Virginia,United States,R,2017,2019,12,1,Movie,Movie,0.3269048044858681
+s5833,Gridlocked,Canada,R,2015,2016,7,14,Movie,Movie,0.3515316746912034
+s2943,My Holo Love,Pakistan,TV-14,2020,2020,2,7,TV Show,Movie,0.34114797461514584
+s153,Janoskians: Untold and Untrue,United States,TV-MA,2016,2021,9,1,Movie,Movie,0.26781838792763685
+s3952,Jagat,Malaysia,TV-MA,2015,2019,4,2,Movie,Movie,0.2712861687683687
+s1069,Unnatural Selection,United States,TV-MA,2019,2021,4,14,TV Show,Movie,0.3237158434971761
+s6822,Gagarin: First in Space,Russia,TV-14,2013,2017,9,15,Movie,Movie,0.30641696987387324
+s6043,A Kind of Murder,United States,R,2016,2017,5,1,Movie,Movie,0.3228705004529039
+s6696,Encounters with Evil,United Kingdom,TV-14,2016,2019,7,12,TV Show,Movie,0.3124048232114422
+s8170,Terrifier,United States,TV-MA,2017,2018,9,1,Movie,Movie,0.335305310404093
+s4074,Four Sisters and a Wedding,Philippines,TV-14,2013,2019,2,27,Movie,Movie,0.27187937306186083
+s6374,Braxton Family Values,United States,TV-PG,2014,2020,2,15,TV Show,Movie,0.25399835056509984
+s4981,Wild Wild Country,United States,TV-MA,2018,2018,3,16,TV Show,Movie,0.3602376123025627
+s7221,Knowing,United States,PG-13,2009,2019,10,1,Movie,Movie,0.19921124304591428
+s6679,El Vato,United States,TV-MA,2017,2018,2,24,TV Show,Movie,0.35267404749677084
+s1248,Banyuki,Not Given,TV-PG,2009,2021,3,1,Movie,Movie,0.16092780312050867
+s2639,Ø§Ù„Ù Ù…Ø¨Ø±ÙˆÙƒ,Egypt,TV-14,2009,2020,4,25,Movie,Movie,0.20215697052534737
+s7899,Rukh,India,TV-MA,2017,2018,4,1,Movie,Movie,0.3197000850829365
+s5659,Sense8,United States,TV-MA,2018,2016,12,23,TV Show,Movie,0.4421959360748234
+s1023,Taare Zameen Par,India,PG,2007,2021,4,17,Movie,Movie,0.1577895302372897
+s841,Baggio: The Divine Ponytail,Italy,TV-MA,2021,2021,5,26,Movie,Movie,0.3845021659722688
+s4174,Just Love,Argentina,TV-MA,2018,2019,1,24,Movie,Movie,0.3493619712440185
+s2053,"Love, Guaranteed",United States,TV-PG,2020,2020,9,3,Movie,Movie,0.3567232644201597
+s768,Creator's File: GOLD,Japan,TV-14,2021,2021,6,3,TV Show,Movie,0.3469439890510727
+s1454,Good Burger,United States,PG,1997,2021,1,1,Movie,Movie,0.06656523928346987
+s2693,LA Originals,United States,TV-MA,2020,2020,4,10,Movie,Movie,0.3527768005104227
+s6039,A Gray State,United States,TV-MA,2017,2017,12,25,Movie,Movie,0.40673792995446595
+s7690,P. King Duckling,United States,TV-Y,2016,2017,11,7,TV Show,Movie,0.35214780212494046
+s7444,Men in Black II,United States,PG-13,2002,2019,10,1,Movie,Movie,0.12435548682934658
+s6509,Club Friday To Be Continued - My Beautiful Tomboy,Pakistan,TV-MA,2016,2018,4,13,TV Show,Movie,0.3222810848280993
+s1667,Alien Xmas,United States,TV-Y,2020,2020,11,20,Movie,Movie,0.39387768178473254
+s1894,DreamWorks Happy Holidays from Madagascar,United States,TV-PG,2005,2020,10,2,TV Show,Movie,0.1437662317234625
+s7467,Miss Me This Christmas,United States,TV-14,2017,2017,12,19,Movie,Movie,0.3956963036521657
+s4234,Bill Hicks: Sane Man,United States,TV-MA,1989,2018,12,31,Movie,Movie,0.06572494379391675
+s1600,Break,France,TV-MA,2018,2020,12,3,Movie,Movie,0.33020384502579153
+s3309,Tune in for Love,South Korea,TV-MA,2019,2019,11,5,Movie,Movie,0.36689007725314005
+s2779,Bethany Hamilton: Unstoppable,United States,PG,2019,2020,3,25,Movie,Movie,0.3575060285207265
+s6482,Christopher Robin,United States,PG,2018,2019,3,5,Movie,Movie,0.32321239128989865
+s8771,Yaadein,India,TV-14,2001,2018,3,1,Movie,Movie,0.1139857835899696
+s174,Snervous Tyler Oakley,United States,PG-13,2015,2021,9,1,Movie,Movie,0.2524094255701004
+s8201,The Bachelors,United States,TV-14,2017,2018,2,21,Movie,Movie,0.3474454511600624
+s8165,Ten Years,Hong Kong,TV-MA,2015,2019,2,12,Movie,Movie,0.2809310465141808
+s3237,Once Upon A Time In Lingjian Mountain,China,TV-14,2019,2019,11,23,TV Show,Movie,0.39946526603573523
+s7279,"LeapFrog: Sing-along, Read-along",United States,TV-Y,2011,2020,4,15,Movie,Movie,0.21597048688338574
+s1765,Snowden,United Kingdom,R,2016,2020,11,1,Movie,Movie,0.28968303320028604
+s1630,U-Turn,Philippines,TV-MA,2020,2020,12,1,Movie,Movie,0.3629883639897327
+s4743,The Couldâ€™ve-Gone-All-the-Way Committee,Japan,TV-14,2018,2018,8,1,TV Show,Movie,0.35015097457754735
+s927,Au coeur des gangs,United States,R,2006,2021,5,1,Movie,Movie,0.1343251782888759
+s5340,Baahubali: The Beginning (Tamil Version),Not Given,TV-14,2015,2017,8,7,Movie,Movie,0.3247091647619549
+s4663,Monkey Twins,Thailand,TV-MA,2018,2018,9,2,TV Show,Movie,0.35513514066943147
+s2800,Altered Carbon: Resleeved,Japan,TV-MA,2020,2020,3,19,Movie,Movie,0.3653809448823975
+s308,Aftermath,United States,TV-MA,2021,2021,8,4,Movie,Movie,0.35514634445763893
+s3186,The Road to Love,Colombia,TV-14,2019,2019,12,4,TV Show,Movie,0.3684040888612498
+s3651,Twins Mission,Hong Kong,TV-MA,2007,2019,7,21,Movie,Movie,0.19143575746734995
+s3689,Bangkok Love Stories: Objects of Affection,Thailand,TV-14,2019,2019,7,2,TV Show,Movie,0.34858736410926355
+s7095,Iqbal,India,TV-Y7,2006,2018,3,1,Movie,Movie,0.16107627804714592
+s5831,Rebirth,United States,TV-MA,2016,2016,7,15,Movie,Movie,0.3717843801753544
+s7963,Scream 3,United States,R,2000,2019,7,1,Movie,Movie,0.10391133572669808
+s1737,Operation Christmas Drop,United States,TV-G,2020,2020,11,5,Movie,Movie,0.3668049764796727
+s7724,Pekak,Malaysia,TV-MA,2016,2017,8,25,Movie,Movie,0.37419964119537347
+s2576,WWII in HD,United States,TV-14,2009,2020,5,2,TV Show,Movie,0.17728008472170442
+s2050,You're My Boss,Philippines,TV-14,2015,2020,9,4,Movie,Movie,0.27242142922227697
+s5689,One in a Billion,United States,TV-14,2016,2016,12,6,Movie,Movie,0.3722329373823
+s2121,Les MisÃ©rables,United Kingdom,PG-13,2012,2020,8,16,Movie,Movie,0.24142740605246799
+s5375,Amar,Spain,TV-MA,2017,2017,7,15,Movie,Movie,0.37169881066047555
+s3920,Thriller,United States,TV-MA,2018,2019,4,14,Movie,Movie,0.34165425664591886
+s4987,The Art of Loving,Poland,TV-MA,2017,2018,3,15,Movie,Movie,0.34027320987541315
+s791,Dream/Killer,United States,TV-MA,2015,2021,6,2,Movie,Movie,0.24588869486782947
+s4293,Maps to the Stars,Canada,R,2014,2018,12,16,Movie,Movie,0.3171042530658353
+s1597,The Great British Baking Show: Holidays,Pakistan,TV-MA,2020,2020,12,4,TV Show,Movie,0.3683188412117341
+s3551,Styling Hollywood,Pakistan,TV-14,2019,2019,8,30,TV Show,Movie,0.40213215187316603
+s4691,Bareilly Ki Barfi,India,TV-14,2017,2018,8,21,Movie,Movie,0.3669671136212051
+s6099,Aftershock,United States,R,2012,2018,3,7,Movie,Movie,0.24531116676641737
+s1079,Shiva: The Secret World Of Vedas City,India,TV-Y,2017,2021,4,13,Movie,Movie,0.2881113062264234
+s7643,Officer Downe,United States,R,2016,2017,3,30,Movie,Movie,0.36660627017562053
+s1162,Elizabeth and Margaret: Love and Loyalty,United Kingdom,TV-PG,2020,2021,3,26,Movie,Movie,0.3591831776867531
+s7694,Pacific Heat,Australia,TV-14,2016,2016,12,2,TV Show,Movie,0.3651011754509612
+s7729,Perfect Stranger,United States,R,2007,2019,1,1,Movie,Movie,0.1572340548615491
+s4865,Spivak,United States,TV-MA,2017,2018,5,12,Movie,Movie,0.34147845446302416
+s6373,Brave New Jersey,United States,TV-MA,2016,2017,12,15,Movie,Movie,0.3695482817026889
+s5006,Adel Karam: Live from Beirut,United States,TV-MA,2018,2018,3,1,Movie,Movie,0.3342022161404991
+s7846,Red Oleanders Raktokarobi,India,TV-14,2017,2018,9,15,Movie,Movie,0.3596139685002256
+s5141,DreamWorks Home: For the Holidays,United States,TV-Y,2017,2017,12,1,Movie,Movie,0.363242558574444
+s7064,Incoming,Serbia,TV-MA,2019,2018,10,26,Movie,Movie,0.421057138012427
+s4736,Tere Naal Love Ho Gaya,India,TV-14,2012,2018,8,2,Movie,Movie,0.25138932855398044
+s2674,The Legacy of the Bones,Spain,TV-MA,2019,2020,4,17,Movie,Movie,0.3467590269863513
+s8256,The Consul's Son,Egypt,TV-14,2011,2019,4,25,Movie,Movie,0.24374601696120923
+s4330,A Beautiful Life,China,TV-14,2011,2018,12,1,Movie,Movie,0.24559067306673263
+s2018,Bhai: Vyakti Ki Valli - Poorvardha,India,TV-14,2019,2020,9,10,Movie,Movie,0.3506746458309372
+s7614,NOVA: Poisoned Water,United States,TV-PG,2017,2019,7,1,Movie,Movie,0.31150731815275107
+s1950,The Good Place,United States,TV-14,2020,2020,9,26,TV Show,Movie,0.39809131399301917
+s4562,Delhi 6,India,TV-14,2009,2018,10,1,Movie,Movie,0.21235609755375293
+s7947,Savage Dog,United States,TV-MA,2017,2017,11,1,Movie,Movie,0.3599708183348839
+s3232,True: Winter Wishes,United States,TV-Y,2019,2019,11,26,Movie,Movie,0.40499084936535856
+s5823,Cocaine,United Kingdom,TV-14,2005,2016,8,1,TV Show,Movie,0.18264018629227985
+s516,Derry Girls,United Kingdom,TV-MA,2019,2021,7,6,TV Show,Movie,0.319621369462991
+s620,Deranged,Not Given,TV-14,2020,2021,6,30,Movie,Movie,0.37619014481055535
+s7100,Ishqedarriyaan,India,TV-14,2015,2018,3,1,Movie,Movie,0.2830281429067032
+s7368,Mad Max,Australia,R,1979,2020,8,1,Movie,Movie,0.019791127537929682
+s7667,One Strange Rock,United States,TV-PG,2018,2019,2,2,TV Show,Movie,0.3151390174338411
+s222,"Bob Ross: Happy Accidents, Betrayal & Greed",Not Given,TV-14,2021,2021,8,25,Movie,Movie,0.39278417609609073
+s7670,Open Season,United States,PG,2006,2019,9,1,Movie,Movie,0.1616970909929094
+s4218,Monty Python and the Holy Grail,United Kingdom,PG,1975,2019,1,2,Movie,Movie,0.014287702039975177
+s7121,Japanese Style Originator,Japan,TV-G,2008,2017,5,1,TV Show,Movie,0.20080362854200154
+s6762,Fishpeople,Not Given,TV-14,2017,2018,4,1,Movie,Movie,0.3197000850829365
+s1940,Dedh Ishqiya,India,TV-14,2014,2020,9,28,Movie,Movie,0.2934670564264077
+s390,The Operative,France,TV-MA,2019,2021,7,27,Movie,Movie,0.3555702644474807
+s1831,What Did I Mess,Lebanon,TV-14,2018,2020,10,19,Movie,Movie,0.351365663577109
+s2859,Calico Critters: Everyone's Big Dream Flying in the Sky,Not Given,TV-Y,2019,2020,3,1,Movie,Movie,0.31646698744570523
+s8483,The Returned,France,TV-MA,2015,2019,2,17,TV Show,Movie,0.28873294910766933
+s7225,Koshish,India,TV-14,1972,2019,12,31,Movie,Movie,0.01636416641728854
+s2941,Jada,India,TV-14,2019,2020,2,7,Movie,Movie,0.3233834076151761
+s4905,Running Shaadi,India,TV-14,2017,2018,4,30,Movie,Movie,0.3698180725040026
+s4598,Phantom,India,TV-14,2015,2018,10,1,Movie,Movie,0.30358576061136133
+s2081,Thomas and Friends,United Kingdom,TV-Y,2020,2020,9,1,TV Show,Movie,0.35321531900624614
+s8609,Total Frat Movie,United States,NR,2016,2016,12,19,Movie,Movie,0.3957839176387687
+s4385,Ponysitters Club,Canada,TV-G,2018,2018,11,16,TV Show,Movie,0.38676037936560653
+s5090,Tundukkan Playboy Itu,Pakistan,TV-PG,2016,2018,1,8,TV Show,Movie,0.3048878413522837
+s1447,Bad Grandpa .5,United States,TV-MA,2014,2021,1,1,Movie,Movie,0.2176746725072373
+s5768,Harud,India,TV-MA,2010,2016,10,1,Movie,Movie,0.2554414550475272
+s13,Je Suis Karl,Germany,TV-MA,2021,2021,9,23,Movie,Movie,0.39251038695836427
+s369,Khawatir,Pakistan,TV-14,2009,2021,7,30,TV Show,Movie,0.20221678737126034
+s1814,My Next Guest Needs No Introduction With David Letterman,United States,TV-MA,2020,2020,10,21,TV Show,Movie,0.392324010665455
+s8042,Slow West,United Kingdom,R,2015,2018,7,26,Movie,Movie,0.33597396039206856
+s7111,Jack and the Cuckoo-Clock Heart,France,PG,2013,2017,2,8,Movie,Movie,0.27492893372379607
+s1995,Sing On!,United States,TV-PG,2020,2020,9,16,TV Show,Movie,0.3798867726992445
+s1222,Generasi 90an: Melankolia,Indonesia,TV-14,2020,2021,3,11,Movie,Movie,0.3331843003833921
+s6123,Alone in Berlin,United Kingdom,R,2016,2019,2,15,Movie,Movie,0.30221272214270106
+s1821,Heritages,Lebanon,TV-14,2014,2020,10,19,Movie,Movie,0.28224036501044564
+s7746,"Pizza, birra, faso",Argentina,TV-MA,1998,2018,3,15,Movie,Movie,0.10122713880347942
+s6953,Hedgehogs,United States,PG,2016,2019,4,1,Movie,Movie,0.2858381617824362
+s482,How I Became a Superhero,Not Given,TV-MA,2021,2021,7,9,Movie,Movie,0.36069151758820384
+s3891,Njan Prakashan,India,TV-PG,2018,2019,4,26,Movie,Movie,0.3626211598609663
+s5898,Cowspiracy: The Sustainability Secret,United States,TV-PG,2014,2015,9,15,Movie,Movie,0.3598671350012445
+s4722,Fashion,India,TV-MA,2008,2018,8,2,Movie,Movie,0.19598966330086948
+s4182,Patria,Mexico,TV-MA,2019,2019,1,18,Movie,Movie,0.35715721811182616
+s4000,Amy Schumer Growing,United States,TV-MA,2019,2019,3,19,Movie,Movie,0.3654659059624199
+s4126,The Last of the Schmucks,Egypt,TV-MA,2017,2019,2,7,TV Show,Movie,0.30619192680791335
+s8736,Who's That Knocking at My Door?,United States,R,1967,2019,7,1,Movie,Movie,0.008184809191905803
+s8282,The Drowning,United States,TV-MA,2016,2017,9,1,Movie,Movie,0.3353869739904336
+s7169,Kanika,India,TV-14,2017,2018,3,1,Movie,Movie,0.31662551906680797
+s6245,Barely Lethal,United States,PG-13,2015,2018,7,26,Movie,Movie,0.33597396039206856
+s1810,The Hows of Us,Philippines,TV-14,2018,2020,10,22,Movie,Movie,0.3566210137118849
+s1703,Fukrey Boyzzz: Space Mein Fukrapanti,India,TV-Y7,2020,2020,11,13,Movie,Movie,0.3811512648065815
+s6230,Bangkok Hell,Thailand,TV-MA,2002,2018,9,14,Movie,Movie,0.1435696166427353
+s1889,Good Game: The Beginning,Turkey,TV-14,2018,2020,10,3,Movie,Movie,0.3239651053467286
+s6209,Backcountry,Canada,NR,2014,2017,3,30,Movie,Movie,0.33026852841523435
+s7939,Sarivar Sari,India,TV-14,2005,2018,2,15,Movie,Movie,0.16283936172170896
+s8039,Sling Blade,United States,R,1996,2019,11,1,Movie,Movie,0.08179954151246006
+s1721,What We Wanted,Austria,TV-MA,2020,2020,11,11,Movie,Movie,0.37754408633272146
+s5988,13 Cameras,United States,NR,2015,2016,8,13,Movie,Movie,0.35301764737831876
+s4156,Up Among  The Stars,Spain,TV-MA,2018,2019,1,29,Movie,Movie,0.35811783577849887
+s7142,Jora 10 Numbaria,India,TV-MA,2017,2018,1,1,Movie,Movie,0.3105243866675346
+s868,The Last Days,United States,PG-13,1998,2021,5,19,Movie,Movie,0.08580036749795515
+s4213,And Breathe Normally,Iceland,TV-14,2018,2019,1,4,Movie,Movie,0.31538685628587765
+s2709,El Reemplazante,Chile,TV-MA,2013,2020,4,4,TV Show,Movie,0.22909950873373391
+s5631,Take the 10,United States,TV-MA,2017,2017,1,20,Movie,Movie,0.3608514687158401
+s7188,Khotey Sikkey,India,TV-14,2011,2018,3,15,TV Show,Movie,0.24184736154050168
+s1720,We Are All For The Fatherland,Lebanon,TV-14,1979,2020,11,11,Movie,Movie,0.022239190789871396
+s2069,Felipe Esparza: Bad Decisions,United States,TV-MA,2020,2020,9,1,TV Show,Movie,0.35321531900624614
+s5517,Shepherds and Butchers,South Africa,R,2016,2017,4,25,Movie,Movie,0.36102151500577917
+s5345,Message from the King,United Kingdom,R,2017,2017,8,4,Movie,Movie,0.3554820513364091
+s4143,Russian Doll,United States,TV-MA,2019,2019,2,1,TV Show,Movie,0.3309749178590414
+s327,Beethoven's 2nd,United States,PG,1993,2021,8,1,Movie,Movie,0.0540738994529345
+s8584,Thorne: Sleepyhead,United Kingdom,NR,2010,2016,11,2,Movie,Movie,0.25961607376773005
+s212,Ragini MMS 2,India,TV-MA,2014,2021,8,27,Movie,Movie,0.2727157001300215
+s6108,Aitraaz,India,TV-14,2004,2018,3,1,Movie,Movie,0.14058873079518866
+s5285,No Tomorrow,United States,TV-PG,2016,2017,9,5,TV Show,Movie,0.34225119627121897
+s6561,Dangerous Roads,United Kingdom,TV-MA,2012,2019,2,1,TV Show,Movie,0.2202236614015717
+s1007,Motu Patlu Dino Invasion,India,TV-Y7,2018,2021,4,20,Movie,Movie,0.31629136387859463
+s8344,The Heroes of Evil,Spain,TV-MA,2015,2016,6,1,Movie,Movie,0.3260572873797598
+s1105,An American Girl: McKenna Shoots for the Stars,United States,TV-Y,2012,2021,4,2,Movie,Movie,0.19952637593488143
+s3371,Brotherhood,Brazil,TV-MA,2019,2019,10,25,TV Show,Movie,0.39974071420452356
+s5143,Monster Island,India,TV-Y7,2017,2017,12,1,Movie,Movie,0.363242558574444
+s4071,Bride For Rent,Philippines,TV-PG,2014,2019,2,27,Movie,Movie,0.2880190065382838
+s5880,The Ridiculous 6,United States,TV-14,2015,2015,12,11,Movie,Movie,0.38131258143391117
+s7261,Laddaland,Thailand,TV-MA,2011,2018,9,7,Movie,Movie,0.24622936747314453
+s8363,The Informant!,United States,R,2009,2018,8,1,Movie,Movie,0.20765363407690832
+s6714,Everybody Knows,Spain,R,2019,2019,6,6,Movie,Movie,0.35233630904598245
+s1572,Rose Island,Italy,TV-14,2020,2020,12,9,Movie,Movie,0.3772743199542497
+s442,Fear Street Part 3: 1666,Not Given,R,2021,2021,7,16,Movie,Movie,0.3731467073415485
+s3515,Steal a Pencil for Me,United States,TV-14,2006,2019,9,15,Movie,Movie,0.1767667632198026
+s3357,Nowhere Man,Taiwan,TV-MA,2019,2019,10,31,TV Show,Movie,0.4108184747393272
+s4032,Hajwala 2: Mysterious Mission,United Arab Emirates,TV-14,2018,2019,3,8,Movie,Movie,0.328259757709832
+s66,Numberblocks,United Kingdom,TV-Y,2021,2021,9,15,TV Show,Movie,0.3779976995326442
+s8734,White Island,United Kingdom,TV-MA,2016,2017,9,25,Movie,Movie,0.37752442319142665
+s7267,Land Girls,United Kingdom,TV-14,2011,2017,8,1,TV Show,Movie,0.2500191294810372
+s3600,Colin Quinn: Red State Blue State,Not Given,TV-14,2019,2019,8,9,Movie,Movie,0.36413573326903076
+s1926,You Cannot Hide,Mexico,TV-MA,2020,2020,10,1,TV Show,Movie,0.35645985551613174
+s1872,Super Monsters: Dia de los Monsters,Canada,TV-Y,2020,2020,10,9,Movie,Movie,0.37063836953935153
+s4675,The Comedy Lineup,United States,TV-MA,2018,2018,8,31,TV Show,Movie,0.40406348602948466
+s3587,The Little Switzerland,Spain,TV-MA,2019,2019,8,16,Movie,Movie,0.3766397885516074
+s3458,Seis Manos,United States,TV-MA,2019,2019,10,3,TV Show,Movie,0.36006650748737057
+s1970,Road To High & Low,Japan,TV-MA,2016,2020,9,20,Movie,Movie,0.31438001044549346
+s4238,Sam Kinison: Breaking the Rules,United States,TV-MA,1987,2018,12,31,Movie,Movie,0.056547801568746094
+s7172,Katha,India,TV-PG,1982,2019,12,31,Movie,Movie,0.03573185715669844
+s971,Battle: Los Angeles,United States,PG-13,2011,2021,4,27,Movie,Movie,0.21791993756341074
+s2554,The Eddy,United Kingdom,TV-MA,2020,2020,5,8,TV Show,Movie,0.3525147087920595
+s1160,Black Is Beltza,Not Given,TV-MA,2018,2021,3,26,Movie,Movie,0.323205760687113
+s6357,Bon Bini Holland,Netherlands,TV-MA,2015,2016,9,1,Movie,Movie,0.3354686474279647
+s8350,The House That Made Me,India,TV-PG,2015,2017,3,31,TV Show,Movie,0.34995731363706883
+s4835,Ali's Wedding,Australia,TV-MA,2018,2018,6,8,Movie,Movie,0.35592431433177363
+s7592,No Estoy Loca,Chile,TV-MA,2018,2018,5,4,Movie,Movie,0.3457185156398854
+s4737,Thank You,India,TV-14,2011,2018,8,2,Movie,Movie,0.2366201370059991
+s4058,Northern Rescue,Canada,TV-14,2019,2019,3,1,TV Show,Movie,0.3341206960054255
+s4917,Bill Nye: Science Guy,United States,TV-PG,2017,2018,4,25,Movie,Movie,0.3609369994198235
+s6779,For Greater Glory,Mexico,R,2012,2019,8,2,Movie,Movie,0.23655396259339145
+s1197,Under Suspicion: Uncovering the Wesphael Case,Belgium,TV-14,2021,2021,3,17,TV Show,Movie,0.3617511523694522
+s3556,Falling Inn Love,United States,TV-PG,2019,2019,8,29,Movie,Movie,0.40029180063835973
+s3896,Grass Is Greener,Not Given,TV-MA,2019,2019,4,20,Movie,Movie,0.3705437675819971
+s5955,Even the Rain,Spain,TV-MA,2010,2011,5,17,Movie,Movie,0.3507268720349036
+s8294,The Fear,United Kingdom,TV-MA,2012,2017,3,31,TV Show,Movie,0.2974485541832371
+s6847,Ghost Pain,Japan,TV-MA,2013,2019,2,24,Movie,Movie,0.2673538862786316
+s3584,Sextuplets,United States,TV-14,2019,2019,8,16,Movie,Movie,0.3766397885516074
+s6414,Can We Get Married?,South Korea,TV-14,2012,2017,5,22,TV Show,Movie,0.2890349281531973
+s7745,Pitaah,India,TV-MA,2002,2018,3,1,Movie,Movie,0.12232705795851875
+s5192,The Family Court,Pakistan,TV-MA,2010,2017,11,1,TV Show,Movie,0.24304166763264187
+s6755,Final Destination 2,United States,R,2003,2020,1,1,Movie,Movie,0.11108186686204374
+s1593,Christmas Crossfire,Germany,TV-MA,2020,2020,12,4,Movie,Movie,0.3683188412117341
+s5113,72 Dangerous Animals: Latin America,Australia,TV-14,2017,2017,12,22,TV Show,Movie,0.40120458261236286
+s4911,Moving On,Pakistan,TV-PG,2016,2018,4,27,TV Show,Movie,0.34613722264822216
+s5494,Handsome: A Netflix Mystery Movie,United States,TV-MA,2017,2017,5,5,Movie,Movie,0.3475364054332551
+s5504,JFK: The Making of a President,United Kingdom,TV-PG,2017,2017,5,1,Movie,Movie,0.3406210758813879
+s5936,The Square,United Kingdom,TV-MA,2013,2014,1,17,Movie,Movie,0.33768312839103604
+s617,Working Title,United States,R,2019,2021,7,1,Movie,Movie,0.31135018161406913
+s5031,Hitler's Circle of Evil,United Kingdom,TV-14,2017,2018,2,22,TV Show,Movie,0.34918430656946003
+s3396,ChuChuTV Bedtime Stories & Moral Stories for Kids (Hindi),Pakistan,TV-Y,2019,2019,10,18,Movie,Movie,0.38694579560865855
+s8360,The Incredible Story of the Giant Pear,Denmark,TV-G,2018,2019,3,1,Movie,Movie,0.3165462479284052
+s7086,Intelligence,Canada,TV-MA,2007,2017,7,19,TV Show,Movie,0.21498594314389416
+s4506,"Ron White: If You Quit Listening, I'll Shut Up",United States,TV-MA,2018,2018,10,16,Movie,Movie,0.3834043578055067
+s776,A Perfect Ending,United States,TV-MA,2012,2021,6,2,Movie,Movie,0.20409219877049065
+s3012,Hip-Hop Evolution,Canada,TV-MA,2020,2020,1,17,TV Show,Movie,0.3553164093882912
+s1310,"My Teacher, My Obsession",United States,TV-14,2018,2021,2,15,Movie,Movie,0.3020582171803448
+s7299,Life After Beth,United States,R,2014,2018,7,21,Movie,Movie,0.31009537316397007
+s2087,Masaba Masaba,India,TV-MA,2020,2020,8,28,TV Show,Movie,0.3983664432230128
+s4937,Orbiter 9,Spain,TV-14,2017,2018,4,6,Movie,Movie,0.32808741303855177
+s8622,Tremors,United States,PG-13,1990,2020,1,1,Movie,Movie,0.04225644439567894
+s2058,Sky Tour: The Movie,Vietnam,TV-G,2020,2020,9,2,Movie,Movie,0.3549673430318615
+s3187,Tiffany Haddish: Black Mitzvah,United States,TV-MA,2019,2019,12,3,Movie,Movie,0.36662343969255334
+s1051,Ride or Die,Japan,TV-MA,2021,2021,4,15,Movie,Movie,0.36148611711811024
+s4303,Sad Hill Unearthed,Spain,TV-14,2017,2018,12,15,Movie,Movie,0.3694629241678752
+s4407,The Queen of Flow,Colombia,TV-MA,2018,2018,11,9,TV Show,Movie,0.3741219838398729
+s3827,Revisions,Japan,TV-14,2018,2019,5,14,TV Show,Movie,0.3448492178640801
+s2795,The Letter for the King,United Kingdom,TV-PG,2020,2020,3,20,TV Show,Movie,0.3671590575950824
+s2589,Oh Yuck,Canada,TV-G,2020,2020,5,1,TV Show,Movie,0.34037424964548413
+s7058,Imagine That,United States,PG,2009,2019,12,7,Movie,Movie,0.21133067157652818
+s5207,W1A,United Kingdom,TV-MA,2017,2017,10,24,TV Show,Movie,0.39807959175324936
+s4617,Big Miracle,United States,PG,2012,2018,9,30,Movie,Movie,0.29680669301546597
+s7384,Mahi Way,India,TV-14,2010,2018,3,1,TV Show,Movie,0.20917462407516887
+s1394,Sightless,United States,TV-14,2020,2021,1,20,Movie,Movie,0.3422644002001946
+s1461,Monarca,Mexico,TV-MA,2021,2021,1,1,TV Show,Movie,0.3276827199814286
+s8222,The Boy,United States,PG-13,2016,2020,6,1,Movie,Movie,0.2753216071195617
+s6527,Concussion,United States,R,2013,2018,8,2,Movie,Movie,0.26675823753318045
+s8456,The Pirate Fairy,United States,G,2014,2014,6,15,Movie,Movie,0.3686507598385498
+s1758,LEGO Jurassic World: Secret Exhibit,United States,TV-Y,2018,2020,11,1,TV Show,Movie,0.32371371292027146
+s8041,Slobby's World,United States,TV-MA,2018,2018,12,31,TV Show,Movie,0.417785485684081
+s1173,Loyiso Gola: Unlearning,South Africa,TV-MA,2021,2021,3,23,Movie,Movie,0.37242932731515793
+s2227,Single Wives,Australia,TV-MA,2018,2020,7,18,TV Show,Movie,0.3400165234849451
+s3629,LÃ©a & I,Not Given,TV-MA,2019,2019,8,2,Movie,Movie,0.3518125130407208
+s1147,Haunted: Latin America,United States,TV-14,2021,2021,3,31,TV Show,Movie,0.38686119387304035
+s6868,Goldie,United States,TV-MA,2019,2020,6,22,Movie,Movie,0.36200599806698924
+s4878,End Game,United States,TV-PG,2018,2018,5,4,Movie,Movie,0.3457185156398854
+s6113,Alien Contact: Outer Space,United States,TV-PG,2017,2018,1,9,Movie,Movie,0.32379508760359343
+s5046,Fred Armisen: Standup For Drummers,United States,TV-PG,2018,2018,2,6,Movie,Movie,0.3395925859381333
+s2338,Twogether,South Korea,TV-G,2020,2020,6,26,TV Show,Movie,0.387948745163923
+s3206,Guatemala: Heart of the Mayan World,Uruguay,TV-G,2019,2019,11,30,Movie,Movie,0.41239568238280117
+s393,Django Unchained,United States,R,2012,2021,7,24,Movie,Movie,0.23537441663335812
+s439,2 Weeks in Lagos,Not Given,TV-PG,2020,2021,7,16,Movie,Movie,0.35461270511626986
+s7198,Kill Bill: Vol. 1,United States,R,2003,2020,1,1,Movie,Movie,0.11108186686204374
+s1288,Fate: The Winx Saga - The Afterparty,United Kingdom,TV-14,2021,2021,2,20,Movie,Movie,0.3637873966459043
+s1087,Ojukokoro: Greed,Nigeria,TV-MA,2016,2021,4,9,Movie,Movie,0.265943916409537
+s2636,The Dealer,Egypt,TV-14,2010,2020,4,25,Movie,Movie,0.21538198044804022
+s6938,Hati Perempuan,Indonesia,TV-14,2015,2017,8,21,TV Show,Movie,0.3486525720154374
+s2869,Always a Witch,Colombia,TV-14,2019,2020,2,28,TV Show,Movie,0.35953183800623695
+s8077,Spy Kids 3: Game Over,United States,PG,2003,2019,4,1,Movie,Movie,0.12381710601960132
+s314,Autumn's Concerto,Taiwan,TV-14,2009,2021,8,3,TV Show,Movie,0.1729080509740748
+s2448,Dear My Friends,South Korea,TV-MA,2016,2020,6,1,TV Show,Movie,0.2753216071195617
+s8777,Yellowbird,France,PG,2014,2015,8,5,Movie,Movie,0.3392320823657215
+s681,The Last Dance,United States,TV-MA,2020,2021,6,19,TV Show,Movie,0.35663122001451525
+s3276,Llama Llama,United States,TV-Y,2019,2019,11,15,TV Show,Movie,0.38485833897704563
+s3337,Haikyu!!,Japan,TV-14,2015,2019,11,1,TV Show,Movie,0.2897584292019489
+s6813,Frozen Planet: The Epic Journey,United Kingdom,TV-PG,2011,2016,1,28,Movie,Movie,0.28691022687657736
+s985,Kara Bela,Turkey,TV-MA,2015,2021,4,23,Movie,Movie,0.2712801764263586
+s8805,Zombieland,United States,R,2009,2019,11,1,Movie,Movie,0.20148181957885988
+s8773,Yamla Pagla Deewana 2,India,TV-14,2013,2017,5,1,Movie,Movie,0.2727208319250445
+s4820,Brain on Fire,United States,PG-13,2016,2018,6,22,Movie,Movie,0.34388724519627656
+s7523,Ms. Mammy,Egypt,TV-14,2012,2019,6,6,Movie,Movie,0.23696889162367651
+s1749,60 Days In,United States,TV-MA,2019,2020,11,1,TV Show,Movie,0.3414872670752123
+s2185,Get Even,United Kingdom,TV-PG,2020,2020,7,31,TV Show,Movie,0.40047946753836094
+s1182,Country Comfort,United States,TV-PG,2021,2021,3,19,TV Show,Movie,0.36529599218296127
+s2622,Organize Isler,Turkey,TV-14,2005,2020,4,28,Movie,Movie,0.15839484311778995
+s831,The Kominsky Method,United States,TV-MA,2021,2021,5,28,TV Show,Movie,0.38813437053457883
+s3727,The Casketeers,New Zealand,TV-14,2019,2019,6,21,TV Show,Movie,0.378980280068096
+s7597,Norm of the North: King Sized Adventure,United States,TV-PG,2019,2019,9,9,Movie,Movie,0.3674235967601129
+s588,Quarantine Tales,Not Given,TV-MA,2020,2021,7,1,TV Show,Movie,0.32877492157489563
+s444,La ley de Herodes,Mexico,R,1999,2021,7,16,Movie,Movie,0.09274431675431422
+s177,The Golden Child,United States,PG-13,1986,2021,9,1,Movie,Movie,0.03203941472701769
+s3082,How High 2,United States,TV-MA,2019,2019,12,31,Movie,Movie,0.4176963682045435
+s5200,Pup Star: Better 2Gether,Canada,PG,2017,2017,10,28,Movie,Movie,0.4054441658974754
+s3713,Hikaru Utada Laughter in the Dark Tour 2018,Japan,TV-PG,2018,2019,6,26,Movie,Movie,0.3691977736704127
+s5924,Goosebumps,Canada,TV-G,1998,2014,11,19,TV Show,Movie,0.15214965338975575
+s2237,Little Singham: Legend of Dugabakka,Pakistan,TV-Y7,2020,2020,7,15,Movie,Movie,0.3714421504012809
+s5574,Notes on Blindness,United Kingdom,TV-PG,2016,2017,3,15,Movie,Movie,0.34035546385051607
+s4641,Super Monsters Monster Party,Pakistan,TV-Y,2018,2018,9,14,TV Show,Movie,0.3764562782086751
+s5722,Kathleen Madigan: Bothering Jesus,United States,TV-MA,2016,2016,11,10,Movie,Movie,0.3760893638917244
+s138,Crocodile Dundee in Los Angeles,Australia,PG,2001,2021,9,1,Movie,Movie,0.09912614569763967
+s373,Rurouni Kenshin: The Beginning,Not Given,TV-MA,2021,2021,7,30,Movie,Movie,0.3985538073536766
+s2910,Monster High: Electrified,Not Given,TV-Y,2017,2020,2,15,Movie,Movie,0.30213546406111064
+s8068,Spider-Man 3,United States,PG-13,2007,2019,11,1,Movie,Movie,0.17693895507726243
+s1741,Love & Anarchy,Sweden,TV-MA,2020,2020,11,4,TV Show,Movie,0.3650275894475049
+s5341,LEGO Marvel Super Heroes: Avengers Reassembled!,United States,TV-Y7,2015,2017,8,6,Movie,Movie,0.32303169455649483
+s4901,Spiritual House,Pakistan,TV-PG,2017,2018,5,1,TV Show,Movie,0.3227904043255809
+s2550,John Henry,United States,R,2020,2020,5,9,Movie,Movie,0.35426516110875456
+s4847,The Break with Michelle Wolf,United States,TV-MA,2018,2018,5,27,TV Show,Movie,0.3865773037577201
+s751,Tragic Jungle,Mexico,TV-MA,2021,2021,6,9,Movie,Movie,0.3574298568563743
+s3859,The Wandering Earth,China,TV-MA,2019,2019,5,6,Movie,Movie,0.34910894454549046
+s1564,Funny Boy,Canada,TV-MA,2020,2020,12,10,Movie,Movie,0.37907573878413
+s8349,The House on Coco Road,United States,TV-14,2016,2017,6,30,Movie,Movie,0.37653412859827556
+s7910,Russell Peters: Notorious,United States,NR,2013,2013,10,14,Movie,Movie,0.38022054777652703
+s5588,Force 2,India,TV-14,2016,2017,2,27,Movie,Movie,0.35802237476317555
+s7357,Loving Annabelle,United States,TV-MA,2006,2018,7,1,Movie,Movie,0.16888495577247775
+s4571,Hot Date,United States,TV-MA,2018,2018,10,1,TV Show,Movie,0.3566279686076939
+s6169,Ankur Arora Murder Case,India,TV-14,2013,2017,10,15,Movie,Movie,0.30943729312315393
+s874,Ahaan,India,TV-MA,2021,2021,5,15,Movie,Movie,0.3647637806292636
+s2719,Community,United States,TV-14,2015,2020,4,1,TV Show,Movie,0.25422254256041155
+s6317,Bitch,United States,R,2017,2018,3,11,Movie,Movie,0.33342854826211954
+s5249,The Lion Woman,Norway,TV-14,2016,2017,10,1,Movie,Movie,0.33855346622406624
+s5856,Justin Time,Canada,TV-Y,2012,2016,4,1,TV Show,Movie,0.2699910155396584
+s7149,Julius Jr.,United States,TV-Y,2014,2015,11,3,TV Show,Movie,0.3453549096918705
+s3878,Anthony Jeselnik: Fire in the Maternity Ward,United States,TV-MA,2019,2019,4,30,Movie,Movie,0.3885811411844647
+s4244,The Seven Deadly Sins the Movie: Prisoners of the Sky,Japan,TV-14,2018,2018,12,31,Movie,Movie,0.417785485684081
+s5650,Headwinds,France,TV-MA,2011,2017,1,1,Movie,Movie,0.2318810629713501
+s8422,The Messengers,United States,TV-14,2015,2016,4,17,TV Show,Movie,0.34709107298988506
+s7744,Pioneers of African-American Cinema,United States,TV-14,1946,2017,2,1,TV Show,Movie,0.0016771601565294554
+s4021,Finally Found Someone,Philippines,TV-14,2017,2019,3,14,Movie,Movie,0.32078049493467664
+s6250,Bat Pat,Italy,TV-Y,2016,2017,12,31,TV Show,Movie,0.3985314177597905
+s5643,Coin Heist,United States,TV-14,2017,2017,1,6,Movie,Movie,0.3365031157710604
+s4853,Trollhunters,United States,TV-Y7,2018,2018,5,25,TV Show,Movie,0.3829505506673058
+s3862,Cupcake & Dino - General Services,Canada,TV-Y7,2019,2019,5,3,TV Show,Movie,0.34390512277507496
+s542,Truckbhar Swapna,India,TV-14,2018,2021,7,6,Movie,Movie,0.30246315280157093
+s157,Letters to Juliet,United States,PG,2010,2021,9,1,Movie,Movie,0.18448968789313727
+s4343,Line Walker,China,TV-MA,2016,2018,12,1,Movie,Movie,0.326985428596798
+s6302,Big Bad Beetleborgs,United States,TV-G,1997,2016,1,1,TV Show,Movie,0.09635135770378968
+s4070,Beauty and the Bestie,Philippines,TV-14,2015,2019,2,27,Movie,Movie,0.30471577902440306
+s8687,Waar,Pakistan,TV-MA,2013,2017,7,1,Movie,Movie,0.27837909840397845
+s7734,Phamous,Not Given,TV-MA,2018,2019,12,31,Movie,Movie,0.3983557820570057
+s4152,Virsa,India,TV-14,2010,2019,1,30,Movie,Movie,0.22854411849218437
+s4622,Made in Mexico,United States,TV-MA,2018,2018,9,28,TV Show,Movie,0.40194422974528266
+s65,Nightbooks,Not Given,TV-PG,2021,2021,9,15,Movie,Movie,0.3779976995326442
+s5890,Results,United States,R,2015,2015,10,22,Movie,Movie,0.3945893491639538
+s4292,Kill the Messenger,United States,R,2014,2018,12,16,Movie,Movie,0.3171042530658353
+s8619,Trash Fire,United States,R,2016,2017,2,2,Movie,Movie,0.3152971906761566
+s5248,The Dream Catchers,Singapore,TV-14,2009,2017,10,1,TV Show,Movie,0.2261233881725586
+s7589,Ninja Hattori,Japan,TV-Y7,1981,2018,12,23,TV Show,Movie,0.03369129095626152
+s7102,ë§ˆë…€ì‚¬ëƒ¥,South Korea,TV-MA,2015,2018,2,19,TV Show,Movie,0.30879155604795777
+s6906,HÃ¼kÃ¼met Kadin 2,Turkey,TV-14,2013,2017,3,10,Movie,Movie,0.2808471582623681
+s5980,1 Chance 2 Dance,United States,TV-PG,2014,2017,7,1,Movie,Movie,0.2947483838480209
+s4214,El Potro: Unstoppable,Not Given,TV-MA,2018,2019,1,4,Movie,Movie,0.31538685628587765
+s5709,Michael Che Matters,United States,TV-MA,2016,2016,11,25,Movie,Movie,0.40341074441662456
+s2985,Omniscient,Brazil,TV-MA,2020,2020,1,29,TV Show,Movie,0.3766420734694531
+s2233,Fatal Affair,United States,TV-14,2020,2020,7,16,Movie,Movie,0.3732324121742084
+s3723,Go! Live Your Way,Argentina,TV-PG,2019,2019,6,21,TV Show,Movie,0.378980280068096
+s188,The Ingenuity of the Househusband,Pakistan,TV-G,2021,2021,8,29,TV Show,Movie,0.40011590521770973
+s5497,The Mars Generation,United States,TV-PG,2017,2017,5,5,Movie,Movie,0.3475364054332551
+s3760,Rolling Thunder Revue: A Bob Dylan Story by Martin Scorsese,United States,TV-MA,2019,2019,6,12,Movie,Movie,0.362894588745322
+s1685,Holiday Home Makeover with Mr. Christmas,United States,TV-G,2020,2020,11,18,TV Show,Movie,0.39022600830106174
+s3887,SeÃ±ora Acero,Mexico,TV-MA,2018,2019,4,28,TV Show,Movie,0.366169633926226
+s7490,Monster High 13 Wishes,United States,TV-Y7,2013,2018,3,1,Movie,Movie,0.25168282544399195
+s8505,The Shaukeens,India,TV-MA,2014,2018,3,1,Movie,Movie,0.2670632764672656
+s300,The Swarm,France,TV-14,2021,2021,8,6,Movie,Movie,0.35866283301622304
+s6887,Gothika,United States,R,2003,2021,1,1,Movie,Movie,0.10338306418731585
+s3352,Vientos de agua,Argentina,TV-MA,2006,2019,11,1,TV Show,Movie,0.1655763145636947
+s6879,"Good Night, and Good Luck",United States,PG,2005,2019,6,2,Movie,Movie,0.14671568128093151
+s7530,Mutant Busters,Spain,TV-PG,2017,2017,6,1,TV Show,Movie,0.34381142106470286
+s5968,'89,United Kingdom,TV-PG,2017,2018,5,16,Movie,Movie,0.34840199333341626
+s5380,Tom Segura: Completely Normal,United States,TV-MA,2014,2017,7,13,Movie,Movie,0.31421058788141865
+s7504,Monster-in-Law,United States,PG-13,2005,2020,1,1,Movie,Movie,0.1279094495662795
+s2742,SETHUM AAYIRAM PON,India,TV-MA,2020,2020,4,1,Movie,Movie,0.3371994092503655
+s6670,Ek Hasina Thi,India,TV-MA,2004,2019,8,1,Movie,Movie,0.13943452731306716
+s6062,A Thousand Words,United States,PG-13,2012,2020,7,1,Movie,Movie,0.21858195547082282
+s5740,The African Doctor,France,TV-14,2016,2016,10,28,Movie,Movie,0.4055324898198426
+s5103,Goon: Last of the Enforcers,Canada,R,2016,2017,12,30,Movie,Movie,0.39669661129656075
+s377,Transformers: War for Cybertron: Kingdom,Pakistan,TV-Y7,2021,2021,7,29,TV Show,Movie,0.3967189658003907
+s6433,Catching the Sun,China,TV-14,2015,2016,4,22,Movie,Movie,0.3558211485551618
+s6600,Devil's Bride,Finland,TV-MA,2016,2017,6,1,Movie,Movie,0.3259767812745005
+s8693,Walk with Me,United Kingdom,TV-PG,2017,2017,12,26,Movie,Movie,0.40858772593482867
+s8485,The Rift: The Dark Side of the Moon,Serbia,TV-MA,2016,2018,2,26,Movie,Movie,0.3380338674008615
+s6518,Colours of Passion,India,TV-14,2008,2018,5,25,Movie,Movie,0.217911599952188
+s892,Layer Cake,United Kingdom,R,2004,2021,5,13,Movie,Movie,0.1265860417267798
+s321,Top Secret UFO Projects: Declassified,Pakistan,TV-PG,2021,2021,8,3,TV Show,Movie,0.35339392097353706
+s2729,Humpty Sharma Ki Dulhania,India,TV-14,2014,2020,4,1,Movie,Movie,0.23934011571659883
+s2669,Earth and Blood,France,TV-MA,2020,2020,4,17,Movie,Movie,0.3651147715810037
+s3171,No Game No Life: Zero,Japan,TV-MA,2017,2019,12,6,Movie,Movie,0.3353879633865308
+s2976,Miss Americana,United States,TV-MA,2020,2020,1,31,Movie,Movie,0.3802458984596958
+s5917,My Own Man,United States,TV-MA,2015,2015,3,6,Movie,Movie,0.3430259687687243
+s4986,Tabula Rasa,Belgium,TV-MA,2017,2018,3,15,TV Show,Movie,0.34027320987541315
+s4232,Bill Hicks: Relentless,United Kingdom,TV-MA,1992,2018,12,31,Movie,Movie,0.0821081818339185
+s2393,Axone,India,TV-MA,2020,2020,6,12,Movie,Movie,0.36280988364303196
+s1671,Mismatched,India,TV-MA,2020,2020,11,20,TV Show,Movie,0.39387768178473254
+s4368,Sick Note,United Kingdom,TV-MA,2018,2018,11,23,TV Show,Movie,0.3995531627726111
+s5794,Cedric the Entertainer: Live from the Ville,United States,TV-MA,2016,2016,9,16,Movie,Movie,0.3802320763283208
+s2484,Fifty Year Old Teenager,Not Given,TV-14,1996,2020,5,21,Movie,Movie,0.08088209850495225
+s7931,San Pietro,United States,TV-14,1945,2017,3,31,Movie,Movie,0.001975272097771751
+s6519,Come and Find Me,Canada,R,2016,2019,9,18,Movie,Movie,0.3285849582574438
+s6905,HÃ¼kÃ¼met Kadin,Turkey,TV-MA,2013,2017,3,10,Movie,Movie,0.2808471582623681
+s3375,It Takes a Lunatic,United States,TV-MA,2019,2019,10,25,Movie,Movie,0.39974071420452356
+s3207,The Zoya Factor,India,TV-14,2019,2019,11,30,Movie,Movie,0.41239568238280117
+s6830,Garuda in My Heart 2,Indonesia,TV-PG,2011,2018,11,30,Movie,Movie,0.28612305363885415
+s1647,Mosul,United States,TV-MA,2020,2020,11,26,Movie,Movie,0.40490256306083144
+s5163,Saving Capitalism,United States,TV-PG,2017,2017,11,21,Movie,Movie,0.395970866555608
+s6005,"27, el club de los malditos",Argentina,TV-MA,2018,2018,5,1,Movie,Movie,0.34053879085378536
+s4569,Happy Go Lucky,India,TV-14,2014,2018,10,1,Movie,Movie,0.2869253547270819
+s7101,Islands of the Future,United Kingdom,TV-PG,2014,2017,3,1,TV Show,Movie,0.2831024971669651
+s4701,Bhavesh Joshi Superhero,India,TV-14,2018,2018,8,16,Movie,Movie,0.37672581351684753
+s7966,Searching for Sugar Man,Sweden,PG-13,2012,2019,12,1,Movie,Movie,0.24552279678563713
+s8770,Y.M.I.: Yeh Mera India,India,TV-MA,2008,2018,3,1,Movie,Movie,0.18391050720826585
+s2741,Saint Seiya,Japan,TV-14,1986,2020,4,1,TV Show,Movie,0.0323380349754149
+s6183,"Aram, Aram",United States,TV-14,2015,2017,2,15,Movie,Movie,0.3195225409293959
+s6159,An Upper Egyptian,Egypt,TV-MA,2014,2019,6,20,Movie,Movie,0.28864857773257085
+s4067,Your Son,Spain,TV-MA,2018,2019,3,1,Movie,Movie,0.3165462479284052
+s126,Q-Force,United States,TV-MA,2021,2021,9,2,TV Show,Movie,0.35488345758419965
+s4305,Hymn of Death,South Korea,TV-14,2018,2018,12,14,TV Show,Movie,0.38648811655038945
+s4926,The Chalet,France,TV-MA,2018,2018,4,17,TV Show,Movie,0.36528464957976353
+s3649,The Midas Touch,Hong Kong,TV-14,2013,2019,7,21,Movie,Movie,0.27683678226956027
+s595,Star Trek,United States,PG-13,2009,2021,7,1,Movie,Movie,0.16873073073204523
+s128,A Cinderella Story,United States,PG,2004,2021,9,1,Movie,Movie,0.1227414660279278
+s3176,The Confession Killer,United States,TV-14,2019,2019,12,6,TV Show,Movie,0.3719761266582778
+s8326,"The Goods: Live Hard, Sell Hard",United States,R,2009,2019,11,20,Movie,Movie,0.2259172457861783
+s2710,Coffee & Kareem,United States,TV-MA,2020,2020,4,3,Movie,Movie,0.34063206364777104
+s4620,Hold the Dark,United States,TV-MA,2018,2018,9,28,Movie,Movie,0.40194422974528266
+s8628,Trespass Against Us,United Kingdom,R,2016,2019,2,22,Movie,Movie,0.3136392346775565
+s258,O Kadhal Kanmani,India,TV-14,2015,2021,8,18,Movie,Movie,0.2749307033711119
+s3305,Sam & Cat,United States,TV-PG,2014,2019,11,5,TV Show,Movie,0.2796901108058215
+s1887,David Attenborough: A Life on Our Planet,United Kingdom,PG,2020,2020,10,4,Movie,Movie,0.36174890536376836
+s8790,You Changed My Life,Philippines,TV-PG,2009,2019,2,27,Movie,Movie,0.2132505205343855
+s5075,Bad Day for the Cut,United Kingdom,TV-MA,2017,2018,1,18,Movie,Movie,0.33907002887126814
+s6898,Green White Green (And All the Beautiful Colours in My Mosaic of Madness),Nigeria,TV-MA,2016,2018,1,1,Movie,Movie,0.29364375525658765
+s5828,LEGO Bionicle: The Journey to One,United States,TV-Y7,2016,2016,7,29,TV Show,Movie,0.397157490744561
+s5330,Chocolate City: Vegas Strip,United States,TV-MA,2017,2017,8,12,Movie,Movie,0.36964401214921006
+s4225,Puriyatha Puthir,India,TV-MA,2017,2019,1,1,Movie,Movie,0.2935677661523394
+s7555,Naga The Eternal Yogi,Italy,TV-PG,2016,2017,2,5,Movie,Movie,0.320279445875326
+s57,Naruto Shippuden the Movie: Blood Prison,Japan,TV-14,2011,2021,9,15,Movie,Movie,0.2143517714947927
+s1457,Into the Wild,United States,R,2007,2021,1,1,Movie,Movie,0.13706861288725922
+s4149,Love Off the Cuff,China,TV-MA,2017,2019,1,31,Movie,Movie,0.34337154488719573
+s2138,An Easy Girl,France,TV-MA,2019,2020,8,13,Movie,Movie,0.35268299429603633
+s4318,Dumplin',United States,PG-13,2018,2018,12,7,Movie,Movie,0.3738531940472802
+s4102,Candyflip,India,TV-MA,2017,2019,2,15,Movie,Movie,0.3193632366672034
+s8561,The Womanizer,China,TV-MA,2010,2016,9,1,TV Show,Movie,0.25275526611078386
+s740,Wish Dragon,China,PG,2021,2021,6,11,Movie,Movie,0.3609562995932521
+s6514,Cold Case Files,United States,TV-14,2017,2019,9,15,TV Show,Movie,0.34130369372950864
+s749,"Fresh, Fried & Crispy",United States,TV-PG,2021,2021,6,9,TV Show,Movie,0.3574298568563743
+s8549,The Vatican Tapes,United States,PG-13,2015,2020,4,20,Movie,Movie,0.2827890806923744
+s7232,Krish Trish and Baltiboy: Oversmartness Never Pays,Not Given,TV-Y7,2017,2017,9,8,Movie,Movie,0.3658149256724167
+s1290,Wave of Cinema: Surat dari Timur,Not Given,TV-G,2020,2021,2,20,Movie,Movie,0.34546207310591154
+s7372,Mad World,Hong Kong,TV-MA,2016,2018,9,20,Movie,Movie,0.35004958260184765
+s805,Population 436,Canada,R,2006,2021,6,2,Movie,Movie,0.1368843232429703
+s109,Dive Club,Australia,TV-G,2021,2021,9,3,TV Show,Movie,0.3566391934455476
+s1034,Rush,United Kingdom,R,2013,2021,4,16,Movie,Movie,0.23113253165011696
+s7808,Q Ball,United States,TV-MA,2019,2020,3,11,Movie,Movie,0.33326570639751146
+s466,Heist,Pakistan,TV-MA,2021,2021,7,14,TV Show,Movie,0.3695700435070099
+s646,Murder by the Coast,Not Given,TV-14,2021,2021,6,23,Movie,Movie,0.38241966872969263
+s5083,Disjointed,United States,TV-MA,2018,2018,1,12,TV Show,Movie,0.34675802154733815
+s2583,Madagascar: Escape 2 Africa,United States,PG,2008,2020,5,1,Movie,Movie,0.1648426330327613
+s1223,The Block Island Sound,United States,TV-MA,2020,2021,3,11,Movie,Movie,0.3331843003833921
+s507,This Little Love Of Mine,Australia,TV-G,2021,2021,7,7,Movie,Movie,0.35716621589037184
+s7689,P Se PM Tak,India,TV-14,2015,2018,8,1,Movie,Movie,0.2976264617803846
+s8784,Yoko,Pakistan,TV-Y,2016,2018,6,23,TV Show,Movie,0.3456177245395379
+s6094,Adventures in Public School,Canada,NR,2018,2018,8,15,Movie,Movie,0.3749288188506861
+s616,Why Do Fools Fall in Love,United States,R,1998,2021,7,1,Movie,Movie,0.0775887913385905
+s3456,Super Monsters,Pakistan,TV-Y,2019,2019,10,4,TV Show,Movie,0.3618335034217859
+s6821,Gabru: Hip Hop Revolution,India,TV-14,2018,2018,6,1,TV Show,Movie,0.3437287670952465
+s3606,The Family,United States,TV-14,2019,2019,8,9,TV Show,Movie,0.36413573326903076
+s993,Perfume Imaginary Museum â€œTime Warpâ€,Not Given,TV-G,2020,2021,4,23,Movie,Movie,0.3571582372177224
+s6322,Black & Privileged: Volume 1,United States,TV-MA,2019,2019,7,12,Movie,Movie,0.36617769923733473
+s5624,Semana Santa,Mexico,TV-MA,2015,2017,1,31,Movie,Movie,0.3435367804148225
+s1739,A Christmas Catch,Canada,TV-G,2018,2020,11,4,Movie,Movie,0.32876510510319235
+s844,JoJo's Bizarre Adventure,Japan,TV-MA,2016,2021,5,26,TV Show,Movie,0.29506716761233037
+s4593,Naan Sigappu Manithan,India,TV-14,2014,2018,10,1,Movie,Movie,0.2869253547270819
+s6352,Bobby Robson: More Than a Manager,United Kingdom,TV-14,2018,2018,12,1,Movie,Movie,0.3631578185479154
+s1301,Amend: The Fight for America,United States,TV-MA,2021,2021,2,17,TV Show,Movie,0.35848528261192636
+s7296,Leyla and Mecnun,Turkey,TV-MA,2014,2017,4,15,TV Show,Movie,0.3083798179977655
+s1901,Vampires vs. the Bronx,United States,PG-13,2020,2020,10,2,Movie,Movie,0.3582190597667947
+s8786,YOM,Pakistan,TV-Y7,2016,2018,6,7,TV Show,Movie,0.3184453449034099
+s559,6 Bullets,United States,R,2012,2021,7,1,Movie,Movie,0.20515209748659424
+s1554,The Netflix Afterparty: The Best Shows of The Worst Year,United States,TV-MA,2020,2020,12,13,Movie,Movie,0.38449986278301584
+s8270,The Daughter,Australia,TV-MA,2015,2017,4,26,Movie,Movie,0.3444882424682963
+s4632,Rafinha Bastos: Ultimatum,Brazil,TV-MA,2018,2018,9,21,Movie,Movie,0.38912450289769834
+s8574,Theo Who Lived,United States,TV-14,2016,2016,12,16,Movie,Movie,0.3903015516622579
+s2038,Record of Youth,South Korea,TV-14,2020,2020,9,8,TV Show,Movie,0.36555996440771255
+s3686,Stranger Things,United States,TV-14,2019,2019,7,4,TV Show,Movie,0.35207436656504654
+s3538,Watchman,India,TV-14,2019,2019,9,4,Movie,Movie,0.35856730787867647
+s880,Halston,United States,TV-MA,2021,2021,5,14,TV Show,Movie,0.3629906143157468
+s1928,Baxu and the Giants,Namibia,TV-PG,2019,2020,9,30,Movie,Movie,0.38630614093089677
+s4124,ReMastered: The Two Killings of Sam Cooke,United States,TV-MA,2019,2019,2,8,Movie,Movie,0.3429544286557524
+s4448,Katt Williams: The Pimp Chronicles: Pt. 1,United States,TV-MA,2006,2018,11,1,Movie,Movie,0.1769923188486097
+s1176,Philomena,United Kingdom,PG-13,2013,2021,3,22,Movie,Movie,0.2368301400774814
+s434,Milkwater,United States,TV-MA,2020,2021,7,20,Movie,Movie,0.36165629325177334
+s5857,Terrace House: Boys & Girls in the City,Japan,TV-14,2016,2016,4,1,TV Show,Movie,0.33752703108852394
+s4170,Mi Obra Maestra,Argentina,TV-MA,2018,2019,1,25,Movie,Movie,0.351105257509673
+s7550,My Week with Marilyn,United Kingdom,R,2011,2019,5,30,Movie,Movie,0.2535485160035054
+s6761,FirstBorn,United Kingdom,TV-MA,2016,2017,3,31,Movie,Movie,0.36838688445574636
+s2657,The Willoughbys,Canada,PG,2020,2020,4,22,Movie,Movie,0.37403847523946177
+s7628,Nura: Rise of the Yokai Clan: Demon Capital,Japan,TV-MA,2011,2016,12,1,TV Show,Movie,0.2766041618826275
+s71,Too Hot To Handle: Latino,Pakistan,TV-MA,2021,2021,9,15,TV Show,Movie,0.3779976995326442
+s3747,Black Spot,France,TV-MA,2019,2019,6,14,TV Show,Movie,0.36644420017536355
+s3249,The Knight Before Christmas,United States,TV-14,2019,2019,11,21,Movie,Movie,0.3957956167289999
+s3157,Zero Hour,Nigeria,TV-MA,2018,2019,12,13,Movie,Movie,0.36581595542414425
+s7928,Sameer Abu Alneel,Egypt,TV-14,2013,2019,6,6,Movie,Movie,0.25175267258758016
+s1851,Love Like the Falling Rain,Indonesia,TV-14,2020,2020,10,15,Movie,Movie,0.3814221053900797
+s235,Oggy Oggy,Pakistan,TV-Y,2021,2021,8,24,TV Show,Movie,0.3909586303973795
+s6202,Avicii: True Stories,Sweden,TV-MA,2017,2018,12,28,Movie,Movie,0.3929483487620744
+s6200,Automata,Bulgaria,R,2014,2017,9,8,Movie,Movie,0.31206909311402675
+s8174,Thackeray,India,TV-MA,2019,2019,5,25,TV Show,Movie,0.3828639774327899
+s1285,The Conjuring 2,Canada,R,2016,2021,2,21,Movie,Movie,0.2785390033759458
+s119,Gurgaon,India,TV-14,2017,2021,9,2,Movie,Movie,0.2853705710810867
+s6722,Exit Strategy,United States,NR,2012,2019,3,3,Movie,Movie,0.22533024410004365
+s1464,The Cat in the Hat Knows a Lot About That!,Canada,TV-Y,2014,2021,1,1,TV Show,Movie,0.2176746725072373
+s6559,Dancing Quietly,Germany,TV-MA,2016,2017,4,1,Movie,Movie,0.31977977648349337
+s5699,Asu Mare 2,Peru,TV-14,2015,2016,12,1,Movie,Movie,0.34501259160182235
+s6770,Flock of Four,United States,TV-MA,2018,2018,8,1,Movie,Movie,0.35015097457754735
+s4418,The Holiday Calendar,United States,TV-G,2018,2018,11,2,Movie,Movie,0.361653021784272
+s488,The Cook of Castamar,Pakistan,TV-MA,2021,2021,7,9,TV Show,Movie,0.36069151758820384
+s1315,Chappelle's Show,United States,TV-MA,2005,2021,2,12,TV Show,Movie,0.12992943939516655
+s193,C Kkompany,India,TV-14,2008,2021,8,27,Movie,Movie,0.1882550338704369
+s7105,It's Fine,Egypt,TV-14,2012,2019,5,3,Movie,Movie,0.23031664921567763
+s6823,Galavant,United States,TV-PG,2016,2016,9,7,TV Show,Movie,0.3641244060242668
+s1676,Break Ke Baad,India,TV-14,2010,2020,11,19,Movie,Movie,0.22451661231757417
+s7511,Morris from America,Germany,R,2016,2018,11,1,Movie,Movie,0.3238741546609852
+s2651,Time to Hunt,South Korea,TV-MA,2020,2020,4,23,Movie,Movie,0.37583376837656257
+s6507,Club Friday The Series 8,Pakistan,TV-MA,2017,2019,2,2,TV Show,Movie,0.29811599354903423
+s1841,Someone Has to Die,Mexico,TV-MA,2020,2020,10,16,TV Show,Movie,0.383231141020365
+s3840,The Princess Weiyoung,China,TV-14,2016,2019,5,10,TV Show,Movie,0.30310257735043133
+s6877,Good Kisser,United States,TV-MA,2019,2020,8,20,Movie,Movie,0.36501953487962313
+s4689,The After Party,United States,TV-MA,2018,2018,8,24,Movie,Movie,0.391220382675192
+s6157,An Innocent Mistake,Taiwan,TV-14,2012,2017,1,1,TV Show,Movie,0.24644995058536462
+s8257,The Craft,United States,R,1996,2020,1,1,Movie,Movie,0.06658800807819021
+s4416,Brainchild,Pakistan,TV-G,2018,2018,11,2,TV Show,Movie,0.361653021784272
+s7410,Mars,United States,TV-PG,2018,2019,11,1,TV Show,Movie,0.34156966257944077
+s2134,Teenage Bounty Hunters,United States,TV-MA,2020,2020,8,14,TV Show,Movie,0.3729638806456194
+s6239,Barbie Star Light Adventure,United States,TV-Y,2016,2017,10,1,Movie,Movie,0.33855346622406624
+s2117,Meet the In-Laws,Nigeria,TV-PG,2017,2020,8,18,Movie,Movie,0.32538539427264246
+s8448,The Pass,United Kingdom,NR,2016,2019,1,1,Movie,Movie,0.2772382731689711
+s388,Mimi,India,TV-14,2021,2021,7,27,Movie,Movie,0.3930580326448852
+s1466,The Haunted Hathaways,United States,TV-G,2013,2021,1,1,TV Show,Movie,0.20434554932191956
+s5625,Journey to Greenland,France,TV-14,2016,2017,1,29,Movie,Movie,0.35828629546813257
+s8775,ÙŠÙˆÙ… Ø§Ù„Ø¯ÙŠÙ†,Egypt,TV-14,2018,2019,10,22,Movie,Movie,0.37528485312433746
+s3061,Ghost Stories,India,TV-MA,2020,2020,1,1,Movie,Movie,0.3277634425243066
+s49,Training Day,United States,R,2001,2021,9,16,Movie,Movie,0.10987043288261072
+s2490,Sayed the Servant,Not Given,TV-14,1985,2020,5,21,Movie,Movie,0.035184189460753204
+s2903,DreamWorks Shrek's Swamp Stories,United States,TV-PG,2008,2020,2,17,TV Show,Movie,0.1761605111934297
+s5684,White Rabbit Project,United States,TV-14,2016,2016,12,9,TV Show,Movie,0.37761869498826434
+s8385,The Last Exorcism,France,PG-13,2010,2019,9,1,Movie,Movie,0.20993442591555847
+s4941,Todo lo que serÃ­a Lucas Lauriente,Argentina,TV-MA,2018,2018,4,6,Movie,Movie,0.3459782544265914
+s268,The Piano,New Zealand,R,1993,2021,8,15,Movie,Movie,0.05982926774638697
+s6190,Assimilate,United States,TV-MA,2019,2019,10,25,Movie,Movie,0.39974071420452356
+s596,Stuart Little,Germany,PG,1999,2021,7,1,Movie,Movie,0.08351766360126817
+s4030,Bangkok Love Stories: Hey You!,Pakistan,TV-14,2018,2019,3,8,TV Show,Movie,0.328259757709832
+s5862,Pee-wee's Big Holiday,United States,TV-PG,2016,2016,3,18,Movie,Movie,0.36394568622897744
+s1947,Welcome,India,TV-PG,2007,2020,9,28,Movie,Movie,0.19167097634935068
+s7235,Krisha,United States,R,2015,2018,11,7,Movie,Movie,0.31644774312078816
+s8399,The Lobster,Ireland,R,2015,2018,12,2,Movie,Movie,0.31125160583504546
+s8364,The Intent,United Kingdom,TV-MA,2016,2017,5,15,Movie,Movie,0.3467479455159759
+s2359,Lost Bullet,France,TV-MA,2020,2020,6,19,Movie,Movie,0.3752952819966697
+s5147,The Worthy,United Arab Emirates,TV-MA,2016,2017,12,1,Movie,Movie,0.3449298006574481
+s8571,Theater of Life,Canada,TV-PG,2016,2017,7,18,Movie,Movie,0.3584638023880548
+s4103,Chameli,India,TV-14,2004,2019,2,15,Movie,Movie,0.14212089013506454
+s334,Ferris Bueller's Day Off,United States,PG-13,1986,2021,8,1,Movie,Movie,0.031602777839303986
+s1969,High & Low The Worst,Japan,TV-MA,2019,2020,9,20,Movie,Movie,0.36831075614500863
+s2415,Project Papa,India,TV-14,2018,2020,6,7,Movie,Movie,0.31828632649550226
+s7810,Quantum of Solace,United Kingdom,PG-13,2008,2020,8,31,Movie,Movie,0.20582183434233123
+s5245,Star Trek: Enterprise,United States,TV-14,2004,2017,10,1,TV Show,Movie,0.16372776344073545
+s6325,Black Man White Skin,Spain,TV-PG,2015,2016,6,1,Movie,Movie,0.3260572873797598
+s8491,The Road to Calvary,Russia,TV-14,2017,2018,9,1,TV Show,Movie,0.335305310404093
+s5404,The Oath,Singapore,TV-14,2011,2017,7,1,TV Show,Movie,0.24737101661639674
+s793,Flipped,United States,PG,2010,2021,6,2,Movie,Movie,0.17930275875906504
+s232,The Water Man,United States,PG,2021,2021,8,25,Movie,Movie,0.39278417609609073
+s7649,Oliver Stone's Untold History of the United States,United States,TV-PG,2013,2016,11,15,TV Show,Movie,0.3300124805975694
+s4137,Dear Ex,Taiwan,TV-MA,2018,2019,2,1,Movie,Movie,0.3134880358865735
+s8149,Tales of the City (1993),United Kingdom,TV-MA,1993,2019,6,28,TV Show,Movie,0.07430087547042971
+s3864,"Extremely Wicked, Shockingly Evil and Vile",United States,R,2019,2019,5,3,Movie,Movie,0.34390512277507496
+s6069,A.M.I.,Canada,TV-MA,2019,2020,10,1,Movie,Movie,0.33830736953826257
+s8585,Three,Hong Kong,TV-MA,2016,2017,6,3,Movie,Movie,0.3293519600216429
+s2476,Si Doel the Movie 3,Indonesia,TV-G,2020,2020,5,23,Movie,Movie,0.37916427261795416
+s5718,Dieter Nuhr: Nuhr in Berlin,Germany,TV-MA,2016,2016,11,15,Movie,Movie,0.38511858962903767
+s7739,Phone Swap,Nigeria,TV-14,2012,2019,9,1,Movie,Movie,0.23773208873949245
+s5514,What in the World Happened?,South Korea,TV-14,2015,2017,4,28,TV Show,Movie,0.34795614323928353
+s583,Mother's Day,United States,PG-13,2016,2021,7,1,Movie,Movie,0.2622967527122147
+s6493,Clash of the Titans,United States,PG-13,2010,2019,8,1,Movie,Movie,0.2075933576234319
+s7998,Shark Busters,Hong Kong,TV-14,2002,2018,8,16,Movie,Movie,0.14371083949109414
+s8059,Sotus The Series,Thailand,TV-MA,2016,2019,5,25,TV Show,Movie,0.32790843434656247
+s93,Into the Night,Belgium,TV-MA,2021,2021,9,8,TV Show,Movie,0.3654749940558917
+s3348,The King,United Kingdom,R,2019,2019,11,1,Movie,Movie,0.3598020106971361
+s7918,Sadma,India,TV-14,1983,2019,12,31,Movie,Movie,0.03859610420828394
+s2506,My Sleeping Lover,Egypt,TV-PG,2008,2020,5,19,Movie,Movie,0.18471242009473185
+s3552,The Dark Crystal: Age of Resistance,United Kingdom,TV-PG,2019,2019,8,30,TV Show,Movie,0.40213215187316603
+s6724,Expo,United States,TV-14,2019,2019,8,29,Movie,Movie,0.40029180063835973
+s1609,3 Days to Kill,United States,PG-13,2014,2020,12,1,Movie,Movie,0.2605873279171707
+s7896,Rounders,United States,R,1998,2019,11,1,Movie,Movie,0.0946635949913371
+s4635,Transformers: Rescue Bots,Canada,TV-Y7,2016,2018,9,19,TV Show,Movie,0.348308724377634
+s741,A Haunted House 2,United States,R,2014,2021,6,10,Movie,Movie,0.2424193543589959
+s7060,In Between,Taiwan,TV-14,2012,2017,1,1,TV Show,Movie,0.24644995058536462
+s7577,Nazi Mega Weapons,United States,TV-PG,2016,2017,3,1,TV Show,Movie,0.31670480085774083
+s381,The Flash,United States,TV-14,2021,2021,7,28,TV Show,Movie,0.39488702531481895
+s6918,Hannibal,United States,TV-MA,2015,2020,6,6,TV Show,Movie,0.2670641452995346
+s3596,Calum von Moger: Unbroken,United States,TV-MA,2019,2019,8,13,Movie,Movie,0.371259664235543
+s2599,DRIFTING DRAGONS,Japan,TV-14,2020,2020,4,30,TV Show,Movie,0.3884940964666518
+s7958,Schindler's List,United States,R,1993,2018,4,1,Movie,Movie,0.06433495505863947
+s3566,Mayday Life,China,TV-PG,2019,2019,8,23,Movie,Movie,0.3893103330038037
+s2275,Gollu Aur Pappu,India,TV-14,2014,2020,7,5,Movie,Movie,0.2529121768364065
+s3042,Bulletproof 2,United States,TV-MA,2020,2020,1,9,Movie,Movie,0.34140607134349776
+s8373,The Jane Austen Book Club,United States,PG-13,2007,2019,3,8,Movie,Movie,0.1684034260467197
+s3258,Miss Culinary,Pakistan,TV-14,2019,2019,11,19,TV Show,Movie,0.3921376657443824
+s3286,Fadily Camara : La plus drÃ´le de tes copines,France,TV-MA,2019,2019,11,14,Movie,Movie,0.38304639259787054
+s7217,KL Zombi,Malaysia,TV-14,2013,2017,8,21,Movie,Movie,0.3132143930931029
+s7557,Naledi: A Baby Elephant's Tale,United States,TV-PG,2016,2020,5,28,Movie,Movie,0.31537070696646474
+s1983,Anaamika,India,TV-14,2014,2020,9,17,Movie,Movie,0.2763040616042097
+s1268,Who Am I,Germany,TV-MA,2014,2021,2,26,Movie,Movie,0.2547219202601115
+s2679,Jem and the Holograms,United States,PG,2015,2020,4,16,Movie,Movie,0.2766158982724502
+s5383,Diamond Lover,China,TV-PG,2015,2017,7,7,TV Show,Movie,0.3216091996223624
+s3648,The Beast Stalker,Hong Kong,TV-14,2008,2019,7,21,Movie,Movie,0.20413884747886163
+s5757,Justin Timberlake + the Tennessee Kids,United States,TV-MA,2016,2016,10,12,Movie,Movie,0.3763587950591041
+s3687,The Last Czars,United States,TV-MA,2019,2019,7,3,TV Show,Movie,0.3503288663385173
+s6533,Cooking on High,United States,TV-MA,2018,2018,6,22,TV Show,Movie,0.38087125689262624
+s4066,The Spiderwick Chronicles,United States,PG,2008,2019,3,1,Movie,Movie,0.17214161253562915
+s3156,The 9th Precinct,Taiwan,TV-MA,2019,2019,12,13,Movie,Movie,0.38458657540585495
+s5078,Godzilla,Japan,TV-14,2017,2018,1,17,TV Show,Movie,0.3373554321941559
+s7069,INDIA,India,NR,2014,2017,2,17,Movie,Movie,0.30560883454380006
+s8602,Tokyo Idols,United Kingdom,TV-14,2017,2017,10,1,Movie,Movie,0.3567120384033637
+s3264,At the Dolphin Bay,Taiwan,TV-14,2003,2019,11,15,TV Show,Movie,0.1480076887000254
+s5932,The Battered Bastards of Baseball,United States,TV-MA,2014,2014,7,11,Movie,Movie,0.3648260074601313
+s6463,Chhota Bheem Ka Romani Adventure,Not Given,TV-Y7,2018,2019,5,10,Movie,Movie,0.3379596622249502
+s6867,GoldenEye,United Kingdom,PG-13,1995,2019,12,31,Movie,Movie,0.09498425026648417
+s1471,Alaska Is a Drag,United States,TV-MA,2017,2020,12,31,Movie,Movie,0.3605785109397979
+s4370,The Christmas Chronicles,United States,TV-PG,2018,2018,11,22,Movie,Movie,0.39771676278478085
+s7041,I Am Not Madame Bovary,China,TV-14,2016,2017,9,2,Movie,Movie,0.33709665554058543
+s2039,My Octopus Teacher,South Africa,TV-G,2020,2020,9,7,Movie,Movie,0.36378514420122116
+s1538,Lee Daniels' The Butler,United States,PG-13,2013,2020,12,16,Movie,Movie,0.2673528494368763
+s626,Somos.,Mexico,TV-MA,2021,2021,6,30,TV Show,Movie,0.3951613938772627
+s2699,Hi Score Girl,Japan,TV-14,2019,2020,4,9,TV Show,Movie,0.33301065195139
+s8381,The Lake House,United States,PG,2006,2019,9,1,Movie,Movie,0.1616970909929094
+s1011,Rudra: The Rise of King Pharaoh,Pakistan,TV-Y7,2019,2021,4,20,Movie,Movie,0.33385857354049486
+s89,Blood Brothers: Malcolm X & Muhammad Ali,Not Given,PG-13,2021,2021,9,9,Movie,Movie,0.3672532995925595
+s8411,The Magic Pill,United States,TV-PG,2017,2018,4,24,Movie,Movie,0.3591719174802824
+s2841,Angu Vaikuntapurathu (Malayalam),India,TV-14,2020,2020,3,5,Movie,Movie,0.34088997201040927
+s1,Dick Johnson Is Dead,United States,PG-13,2020,2021,9,25,Movie,Movie,0.37718008202826514
+s6650,Dries,Germany,TV-PG,2017,2018,1,1,Movie,Movie,0.3105243866675346
+s1627,The Happytime Murders,United States,R,2018,2020,12,1,Movie,Movie,0.3268241906006137
+s7518,Mr. Deeds,United States,PG-13,2002,2020,8,1,Movie,Movie,0.11298453810822977
+s1410,The Vanished,United States,R,2020,2021,1,15,Movie,Movie,0.33369463988553205
+s8318,The Gathering,Indonesia,TV-14,2003,2018,12,8,Movie,Movie,0.15325274978820058
+s680,The Judgement,Thailand,TV-MA,2018,2021,6,19,TV Show,Movie,0.3207814620389072
+s1859,Fida,India,TV-14,2004,2020,10,13,Movie,Movie,0.14428172561794872
+s2487,Mystic Pop-up Bar,South Korea,TV-MA,2020,2020,5,21,TV Show,Movie,0.3755644867219791
+s541,The Worst Witch,United Kingdom,TV-G,2020,2021,7,6,TV Show,Movie,0.3372822922147045
+s1613,Chef,United States,R,2014,2020,12,1,Movie,Movie,0.2605873279171707
+s4180,Memory Love,Pakistan,TV-14,2017,2019,1,18,TV Show,Movie,0.32128098944259054
+s5481,Tracy Morgan: Staying Alive,United States,TV-MA,2017,2017,5,16,Movie,Movie,0.3668809743172206
+s6297,Bhagam Bhag,India,TV-14,2006,2019,12,31,Movie,Movie,0.20208353694860598
+s1009,Motu Patlu VS Robo Kids,India,TV-Y,2019,2021,4,20,Movie,Movie,0.33385857354049486
+s843,High on the Hog: How African American Cuisine Transformed America,Pakistan,TV-14,2021,2021,5,26,TV Show,Movie,0.3845021659722688
+s7782,Power Rangers Super Samurai: Trickster Treat,United States,TV-Y7,2012,2016,1,1,Movie,Movie,0.2616932024396039
+s6669,Ek Cup Chya,India,TV-PG,2009,2018,3,15,Movie,Movie,0.21370340933946813
+s6008,3 Deewarein,India,TV-MA,2003,2019,12,31,Movie,Movie,0.16609310567403227
+s2508,Patton Oswalt: I Love Everything,United States,TV-MA,2020,2020,5,19,TV Show,Movie,0.37197840016664036
+s562,Austin Powers in Goldmember,United States,PG-13,2002,2021,7,1,Movie,Movie,0.10384312424866436
+s1639,Fabulous Lives of Bollywood Wives,India,TV-MA,2020,2020,11,27,TV Show,Movie,0.40674973486477306
+s372,Pomegranates and Myrrh,France,TV-14,2009,2021,7,30,Movie,Movie,0.20221678737126034
+s1055,Wave of Cinema: One Day We'll Talk About Today,Not Given,TV-14,2020,2021,4,15,Movie,Movie,0.34321418068545695
+s4012,Late Life: The Chien-Ming Wang Story,United States,TV-14,2018,2019,3,15,Movie,Movie,0.34019096552704126
+s3235,What the F* Is Going On?,Spain,TV-MA,2019,2019,11,25,Movie,Movie,0.40314623715467446
+s6495,Class Rank,United States,TV-MA,2018,2018,9,18,Movie,Movie,0.38367580680175706
+s2458,Freej Al Taibeen,United Arab Emirates,TV-PG,2018,2020,5,29,Movie,Movie,0.35267506082849825
+s2915,Isi & Ossi,Germany,TV-MA,2020,2020,2,14,Movie,Movie,0.35330124966320764
+s5473,Raees,India,TV-14,2017,2017,5,26,Movie,Movie,0.38484906122531
+s6880,Good People,United States,R,2014,2017,9,8,Movie,Movie,0.31206909311402675
+s1885,Walk Away from Love,United States,TV-14,2017,2020,10,6,Movie,Movie,0.3115868548043237
+s4096,Black Sea,United Kingdom,R,2015,2019,2,16,Movie,Movie,0.28716230084273997
+s4329,Teefa in Trouble,Pakistan,TV-14,2018,2018,12,2,Movie,Movie,0.36493133371970016
+s8464,The President's Barber,South Korea,TV-MA,2004,2017,10,1,Movie,Movie,0.16372776344073545
+s3914,Hazaaron Khwaishein Aisi,India,TV-MA,2003,2019,4,15,Movie,Movie,0.13592890982669034
+s7533,My Brother ... Nikhil,India,TV-PG,2005,2018,10,30,Movie,Movie,0.19639775655902628
+s7137,John Carter,United States,PG-13,2012,2019,5,2,Movie,Movie,0.2289614805823519
+s3002,Playing with Fire,United States,TV-MA,2019,2020,1,22,TV Show,Movie,0.3458046017138947
+s1338,Doob: No Bed of Roses,Bangladesh,TV-PG,2017,2021,2,5,Movie,Movie,0.27008252303458996
+s6752,Filmworker,United States,TV-MA,2017,2018,11,1,Movie,Movie,0.3416520676498078
+s673,Mobile Suit Gundam: Char's Counterattack,Not Given,TV-14,1988,2021,6,19,Movie,Movie,0.040985499525252336
+s6875,Good Kids,United States,R,2016,2017,1,19,Movie,Movie,0.34087117246085685
+s6780,For Love or Money,United Kingdom,TV-MA,2019,2019,8,16,Movie,Movie,0.3766397885516074
+s3262,Suffragette,United Kingdom,PG-13,2015,2019,11,16,Movie,Movie,0.31396420551979914
+s180,The Nutty Professor,United States,PG-13,1996,2021,9,1,Movie,Movie,0.06866435575874655
+s2960,Itaewon Class,South Korea,TV-MA,2020,2020,2,1,TV Show,Movie,0.3308937937034244
+s2776,Happy Old Year,Thailand,TV-MA,2019,2020,3,26,Movie,Movie,0.35926751347344976
+s8164,Temporada de Caza,Argentina,TV-MA,2017,2018,7,15,Movie,Movie,0.3531125079510174
+s7879,Robotech,United States,TV-MA,1985,2016,10,1,TV Show,Movie,0.044281951692128986
+s5617,Dilwale,India,TV-PG,2015,2017,2,1,Movie,Movie,0.29666845690455673
+s3280,The Club,Mexico,TV-MA,2019,2019,11,15,TV Show,Movie,0.38485833897704563
+s7715,Patriot Games,United States,R,1992,2020,1,1,Movie,Movie,0.0492352803855605
+s1189,Get the Goat,Brazil,TV-14,2021,2021,3,18,Movie,Movie,0.3635217192466162
+s517,Girl from Nowhere,Thailand,TV-MA,2021,2021,7,6,TV Show,Movie,0.35540931878377874
+s6244,Barbie: Video Game Hero,United States,TV-Y,2017,2017,10,1,Movie,Movie,0.3567120384033637
+s6800,Freeway: Crack in the System,United States,R,2015,2017,12,15,Movie,Movie,0.35109290582423847
+s5931,Mission Blue,United States,TV-PG,2014,2014,8,15,Movie,Movie,0.37527234312561697
+s2144,"Rob Schneider: Asian Momma, Mexican Kids",United States,TV-MA,2020,2020,8,11,Movie,Movie,0.367605299798778
+s6014,300 Miles to Heaven,Denmark,TV-14,1989,2019,10,1,Movie,Movie,0.04774759566498429
+s7809,QuÃ© pena tu serie,United States,TV-MA,2015,2016,11,4,TV Show,Movie,0.3470058423060363
+s6567,Dark Places,United States,R,2015,2018,7,26,Movie,Movie,0.33597396039206856
+s4931,The Magic School Bus Rides Again,United States,TV-Y,2018,2018,4,13,TV Show,Movie,0.3582100502446471
+s3893,Street Food,United States,TV-PG,2019,2019,4,26,TV Show,Movie,0.381326418676726
+s5278,#realityhigh,United States,TV-14,2017,2017,9,8,Movie,Movie,0.3658149256724167
+s4340,Faraar,Australia,TV-14,2015,2018,12,1,Movie,Movie,0.3096117830986942
+s4326,RUSSELL BRAND: RE:BIRTH,United Kingdom,TV-MA,2018,2018,12,4,Movie,Movie,0.368489344731596
+s5048,The Cloverfield Paradox,United States,PG-13,2018,2018,2,5,Movie,Movie,0.33787669767004586
+s4767,El club de los buenos infieles,Spain,TV-MA,2018,2018,7,19,Movie,Movie,0.3787963223265216
+s452,Twilight,United States,PG-13,2008,2021,7,16,Movie,Movie,0.17367156184269866
+s4227,The Paper,Croatia,TV-MA,2018,2019,1,1,TV Show,Movie,0.31044594910759293
+s7984,"Septiembre, un llanto en silencio",Guatemala,TV-MA,2017,2018,3,10,Movie,Movie,0.33172816087712503
+s6382,Brown Nation,United States,TV-14,2016,2016,11,15,TV Show,Movie,0.38511858962903767
+s4260,When Angels Sleep,Spain,TV-MA,2018,2018,12,28,Movie,Movie,0.41220627081586025
+s5218,Lucknow Central,India,TV-14,2017,2017,10,16,Movie,Movie,0.3834909773009551
+s1697,Polly Pocket,Canada,TV-Y,2021,2020,11,15,TV Show,Movie,0.40389541612972063
+s1523,Talentime,Malaysia,TV-14,2009,2020,12,18,Movie,Movie,0.21196722951150138
+s6697,End of Watch,United States,R,2012,2019,11,23,Movie,Movie,0.27522383274692735
+s6798,Fred Claus,United States,PG,2007,2021,1,1,Movie,Movie,0.13706861288725922
+s1243,Murder Among the Mormons,United States,TV-14,2021,2021,3,3,TV Show,Movie,0.33737413709198355
+s8052,Solo: A Star Wars Story,United States,PG-13,2018,2019,1,9,Movie,Movie,0.3237148717625876
+s360,The Original Kings of Comedy,United States,R,2000,2021,8,1,Movie,Movie,0.09102128282908134
+s7584,Night Comes On,United States,TV-MA,2018,2020,8,27,Movie,Movie,0.3589087305866193
+s201,Krishna Cottage,India,TV-14,2004,2021,8,27,Movie,Movie,0.14409055748451216
+s3284,The Yard,Turkey,TV-MA,2019,2019,11,15,TV Show,Movie,0.38485833897704563
+s1363,Total Drama,Canada,TV-PG,2015,2021,2,1,TV Show,Movie,0.23415209081364613
+s834,Black Space,Israel,TV-MA,2021,2021,5,27,TV Show,Movie,0.38631668668050834
+s1307,Good Girls,United States,TV-MA,2020,2021,2,16,TV Show,Movie,0.3385666009266004
+s404,The Movies That Made Us,United States,TV-MA,2021,2021,7,23,TV Show,Movie,0.3857724636849411
+s4951,John Mulaney: New in Town,United States,TV-MA,2012,2018,4,1,Movie,Movie,0.23947354727296502
+s319,Shiny_Flakes: The Teenage Drug Lord,Not Given,TV-MA,2021,2021,8,3,Movie,Movie,0.35339392097353706
+s2075,Soldier,India,TV-14,1998,2020,9,1,Movie,Movie,0.08574179633259103
+s962,The Mitchells vs. The Machines,Not Given,PG,2021,2021,4,30,Movie,Movie,0.3884070588608385
+s1186,Who's the Boss,Nigeria,TV-MA,2020,2021,3,19,Movie,Movie,0.3469361154895501
+s1567,She's the One,Philippines,TV-14,2013,2020,12,10,Movie,Movie,0.2584466931289958
+s8428,The Monster of Mangatiti,New Zealand,TV-MA,2015,2015,12,15,Movie,Movie,0.38856720602860567
+s597,Sword of Trust,United States,R,2019,2021,7,1,Movie,Movie,0.31135018161406913
+s6007,28 Days,United States,PG-13,2000,2020,9,30,Movie,Movie,0.12084499327446004
+s1486,Rango,United States,PG,2011,2020,12,28,Movie,Movie,0.25419992897771737
+s1255,Rain Man,United States,R,1988,2021,3,1,Movie,Movie,0.0344531421187793
+s4551,Monty Python's Fliegender Zirkus,United Kingdom,TV-MA,1972,2018,10,2,TV Show,Movie,0.013840615180019118
+s7837,Reaction,Egypt,TV-14,2011,2019,6,20,Movie,Movie,0.2419153615456027
+s7216,Kitten Rescuers,United Kingdom,TV-14,2017,2019,10,2,TV Show,Movie,0.3223696755002148
+s2424,Supernatural,United States,TV-14,2019,2020,6,5,TV Show,Movie,0.3325008365047717
+s506,Therapy,Not Given,TV-PG,2020,2021,7,7,Movie,Movie,0.33899670733138687
+s5526,Lucas Brothers: On Drugs,United States,TV-MA,2017,2017,4,18,Movie,Movie,0.367147690605922
+s3996,Alexis Viera: A Story of Surviving,Uruguay,TV-MA,2019,2019,3,20,Movie,Movie,0.36724419287218946
+s952,The Sweetest Thing,United States,R,2002,2021,5,1,Movie,Movie,0.10123475156952408
+s227,Post Mortem: No One Dies in Skarnes,Pakistan,TV-MA,2021,2021,8,25,TV Show,Movie,0.39278417609609073
+s3018,Jezebel,United States,TV-MA,2019,2020,1,16,Movie,Movie,0.3354817231513226
+s2368,An Egyptian Story,Egypt,TV-MA,1982,2020,6,18,Movie,Movie,0.02764168460828338
+s8545,The Underwear,Pakistan,TV-MA,2017,2018,6,19,TV Show,Movie,0.3568834569040494
+s1871,My Step Dad: The Hippie,Turkey,TV-MA,2018,2020,10,9,Movie,Movie,0.334111786894253
+s8415,The Matrix,United States,R,1999,2019,11,1,Movie,Movie,0.10175329135789617
+s8723,What Lies Beneath,United States,PG-13,2000,2020,1,1,Movie,Movie,0.08948102269251178
+s8391,The Legend of 420,United States,TV-MA,2017,2017,12,1,Movie,Movie,0.363242558574444
+s1408,Pinkfong & Baby Shark's Space Adventure,United States,TV-Y,2019,2021,1,15,Movie,Movie,0.3161319625556515
+s4628,Battlefish,Pakistan,TV-MA,2018,2018,9,21,TV Show,Movie,0.38912450289769834
+s2954,Team Kaylie,United States,TV-PG,2020,2020,2,3,TV Show,Movie,0.33429463315948194
+s3861,Crime Diaries: Night Out,Mexico,TV-MA,2019,2019,5,3,TV Show,Movie,0.34390512277507496
+s3609,Jane The Virgin,United States,TV-14,2019,2019,8,8,TV Show,Movie,0.3623638784136223
+s5622,Zapped,Canada,TV-Y,2014,2017,2,1,Movie,Movie,0.28023490891045805
+s6970,Highway Thru Hell,Canada,TV-PG,2016,2019,12,3,TV Show,Movie,0.31281741259623475
+s5101,Dave Chappelle: Equanimity & The Bird Revelation,United States,TV-MA,2017,2017,12,31,TV Show,Movie,0.41787460853262676
+s8728,When Hari Got Married,United Kingdom,NR,2013,2016,12,25,Movie,Movie,0.35038409976605067
+s52,InuYasha the Movie 2: The Castle Beyond the Looking Glass,Japan,TV-14,2002,2021,9,15,Movie,Movie,0.1171559938044637
+s1524,An Unremarkable Christmas,Colombia,TV-14,2020,2020,12,17,Movie,Movie,0.39177672753653275
+s182,Turning Point: 9/11 and the War on Terror,Pakistan,TV-14,2021,2021,9,1,TV Show,Movie,0.3531316209252022
+s1043,Garth Brooks: The Road Iâ€™m On,United States,TV-PG,2019,2021,4,15,TV Show,Movie,0.3253951587507601
+s313,Cooking With Paris,United States,TV-MA,2021,2021,8,4,TV Show,Movie,0.35514634445763893
+s3789,Chopsticks,India,TV-MA,2019,2019,5,31,Movie,Movie,0.39378085952260883
+s3230,Super Monsters Save Christmas,United States,TV-Y,2019,2019,11,26,Movie,Movie,0.40499084936535856
+s3783,A Thousand Goodnights,Taiwan,TV-14,2019,2019,6,1,TV Show,Movie,0.34364612259006816
+s8269,The Darkest Dawn,United Kingdom,TV-MA,2016,2018,6,23,Movie,Movie,0.3456177245395379
+s3144,Luck by Chance,India,TV-14,2009,2019,12,15,Movie,Movie,0.22172544891266818
+s2488,No Longer kids,Egypt,TV-14,1979,2020,5,21,Movie,Movie,0.022056568069415597
+s3997,09-Feb,Pakistan,TV-14,2018,2019,3,20,TV Show,Movie,0.3488402153800008
+s8409,The lynx,Poland,TV-14,1982,2019,10,1,Movie,Movie,0.027828111286926263
+s170,Poseidon,United States,PG-13,2006,2021,9,1,Movie,Movie,0.14105506138644927
+s90,Mighty Raju,Pakistan,TV-Y7,2017,2021,9,9,TV Show,Movie,0.2964308099164246
+s8004,Sherlock Holmes,United States,PG-13,2009,2021,1,1,Movie,Movie,0.15713697836229068
+s5477,BLAME!,Japan,TV-14,2017,2017,5,19,Movie,Movie,0.37223521152994204
+s3454,Raising Dion,United States,TV-PG,2019,2019,10,4,TV Show,Movie,0.3618335034217859
+s5719,Mumbai Cha Raja,India,TV-MA,2012,2016,11,15,Movie,Movie,0.31255269263104246
+s3794,Svaha: The Sixth Finger,South Korea,TV-MA,2019,2019,5,30,Movie,Movie,0.39195367164464867
+s3234,Pranaam,India,TV-14,2019,2019,11,25,Movie,Movie,0.40314623715467446
+s2168,Malibu Rescue: The Next Wave,United States,TV-G,2020,2020,8,4,Movie,Movie,0.35523025782811984
+s6251,Bates Motel,United States,TV-MA,2017,2018,2,20,TV Show,Movie,0.345710655166926
+s2731,Kabhi Alvida Naa Kehna,India,TV-14,2006,2020,4,1,Movie,Movie,0.14222046232497904
+s5600,Rocky Handsome,India,TV-MA,2016,2017,2,17,Movie,Movie,0.3406132709712154
+s7014,How the Grinch Stole Christmas,United States,PG,2000,2017,6,1,Movie,Movie,0.1183890718424239
+s1693,America's Next Top Model,United States,TV-14,2013,2020,11,15,TV Show,Movie,0.2630980321030577
+s2016,Aapla Manus,India,TV-14,2018,2020,9,10,Movie,Movie,0.3326644764910472
+s3126,The Danish Girl,United Kingdom,R,2015,2019,12,16,Movie,Movie,0.31702491767340846
+s43,Jaws 2,United States,PG,1978,2021,9,16,Movie,Movie,0.01919006946649781
+s5841,The Fundamentals of Caring,United States,TV-MA,2016,2016,6,24,Movie,Movie,0.38466401928208227
+s2315,Stardust,United Kingdom,PG-13,2007,2020,7,1,Movie,Movie,0.15784284549576125
+s6915,Hamza's Suitcase,Egypt,TV-14,2017,2019,5,2,Movie,Movie,0.3070883422908912
+s4150,Paprika,Pakistan,TV-Y,2018,2019,1,31,TV Show,Movie,0.36164724599494885
+s3397,ChuChuTV Surprise Eggs Learning Videos (English),Pakistan,TV-Y,2019,2019,10,18,Movie,Movie,0.38694579560865855
+s2033,Get Organized with The Home Edit,United States,TV-PG,2020,2020,9,9,TV Show,Movie,0.3673384440376569
+s984,Heroes: Silence and Rock & Roll,Spain,TV-MA,2021,2021,4,23,Movie,Movie,0.37574782430755127
+s1213,Paper Lives,Turkey,TV-MA,2021,2021,3,12,Movie,Movie,0.3529553017450968
+s6966,Hidden Singer,South Korea,TV-Y7,2015,2017,5,19,TV Show,Movie,0.3356351836879726
+s8568,The Year of Happiness and Love,Taiwan,TV-PG,2009,2016,9,1,TV Show,Movie,0.23793133100657146
+s83,Lucifer,United States,TV-14,2021,2021,9,10,TV Show,Movie,0.3690352255092522
+s3326,Victorious,United States,TV-G,2013,2019,11,2,TV Show,Movie,0.2594048539606012
+s6092,Adore,Australia,R,2013,2019,11,20,Movie,Movie,0.2867592475521079
+s4779,Drug Lords,United States,TV-MA,2018,2018,7,10,TV Show,Movie,0.36271387865976373
+s1004,Zero,Italy,TV-MA,2021,2021,4,21,TV Show,Movie,0.37216103050134886
+s7193,Kickboxer: Vengeance,United States,TV-MA,2016,2016,12,8,Movie,Movie,0.3758200093717119
+s2698,Tigertail,United States,PG,2020,2020,4,10,Movie,Movie,0.3527768005104227
+s6695,Encounter: The Killing,India,TV-14,2002,2019,12,31,Movie,Movie,0.15529554694441466
+s4800,Soul Robbers,Mexico,TV-14,2015,2018,7,1,Movie,Movie,0.2946722281391538
+s8133,Surviving R. Kelly Part II: The Reckoning,United States,TV-MA,2020,2020,4,13,TV Show,Movie,0.3580416064022641
+s5377,Chasing Coral,United States,TV-PG,2017,2017,7,14,Movie,Movie,0.36991156351009347
+s8633,Trophy,United Kingdom,TV-MA,2017,2018,2,13,Movie,Movie,0.3336837626518913
+s2412,Before I Fall,United States,PG-13,2017,2020,6,8,Movie,Movie,0.30278276958461836
+s1733,Alone/Together,Philippines,TV-14,2019,2020,11,5,Movie,Movie,0.3484108900882482
+s555,RattleSnake - The Ahanna Story,Nigeria,TV-MA,2020,2021,7,2,Movie,Movie,0.33046765694098273
+s6599,Deviant Love,United States,TV-14,2019,2019,9,13,Movie,Movie,0.37457395966787654
+s4417,ReMastered: Tricky Dick & The Man in Black,United States,TV-14,2018,2018,11,2,Movie,Movie,0.361653021784272
+s8048,Socha Na Tha,India,TV-14,2005,2018,7,1,Movie,Movie,0.15794027635384844
+s4539,Truth or Dare,United States,TV-MA,2017,2018,10,3,Movie,Movie,0.3419103478383675
+s6904,HÃ©roes,Chile,TV-MA,2015,2018,8,19,Movie,Movie,0.3272304819418865
+s529,Rehmataan,India,TV-14,2012,2021,7,6,Movie,Movie,0.21146840343282003
+s1122,Legally Blonde,United States,PG-13,2001,2021,4,1,Movie,Movie,0.09297527580169859
+s2501,What Are the Odds?,India,TV-MA,2020,2020,5,20,Movie,Movie,0.37376970961417977
+s280,Monster Hunter: Legends of the Guild,United States,TV-PG,2021,2021,8,12,Movie,Movie,0.3693025943830808
+s3610,Let's Eat 2,Malaysia,TV-MA,2015,2019,8,8,TV Show,Movie,0.29204908286532805
+s1716,A Queen Is Born,Brazil,TV-14,2020,2020,11,11,TV Show,Movie,0.37754408633272146
+s6141,American Experience: The Island Murder,United States,TV-14,2018,2019,5,1,Movie,Movie,0.3227103185984211
+s2843,Tootsies & The Fake,Thailand,TV-MA,2019,2020,3,5,Movie,Movie,0.32313225082226166
+s8475,The Rap Game,United States,TV-14,2016,2019,9,15,TV Show,Movie,0.3235349998530323
+s5159,Barbra: The Music ... The Mem'ries ... The Magic!,United States,TV-14,2017,2017,11,22,Movie,Movie,0.3978045296421889
+s282,Brother Jekwu,Nigeria,TV-14,2016,2021,8,11,Movie,Movie,0.2802366995109203
+s2056,Freaks â€“ You're One of Us,Germany,TV-MA,2020,2020,9,2,Movie,Movie,0.3549673430318615
+s4009,Jeff Dunham: Controlled Chaos,United States,TV-MA,2011,2019,3,15,Movie,Movie,0.2274040471973593
+s3750,Girlfriends' Guide to Divorce,United States,TV-MA,2019,2019,6,14,TV Show,Movie,0.36644420017536355
+s4257,Murder Mountain,United States,TV-MA,2018,2018,12,28,TV Show,Movie,0.41220627081586025
+s2132,Octonauts & the Caves of Sac Actun,United Kingdom,TV-Y,2020,2020,8,14,Movie,Movie,0.3729638806456194
+s3314,The Devil Next Door,United States,TV-MA,2019,2019,11,4,TV Show,Movie,0.3651125156342224
+s8579,Thithi,India,TV-MA,2015,2017,3,9,Movie,Movie,0.3126505395451003
+s48,The Smart Money Woman,South Africa,TV-MA,2020,2021,9,16,TV Show,Movie,0.3611263673716694
+s3202,Thug Life,India,TV-14,2017,2019,12,1,Movie,Movie,0.3269048044858681
+s1793,Guillermo Vilas: Settling the Score,Argentina,TV-14,2020,2020,10,27,Movie,Movie,0.40333434225739145
+s8220,The Bounty Hunter,United States,PG-13,2010,2019,10,1,Movie,Movie,0.2122948218250895
+s5428,What the Health,United States,TV-PG,2017,2017,6,16,Movie,Movie,0.37017919480162365
+s3010,A Fall from Grace,United States,TV-MA,2020,2020,1,17,Movie,Movie,0.3553164093882912
+s7427,Maya Angelou: And Still I Rise,United States,TV-PG,2016,2017,5,1,Movie,Movie,0.3228705004529039
+s4129,"Ray Romano: Right Here, Around the Corner",United States,TV-MA,2019,2019,2,5,Movie,Movie,0.33779473597757176
+s1250,Blanche Gardin: The All-Nighter,Not Given,TV-MA,2021,2021,3,1,Movie,Movie,0.3339576854639269
+s7321,Little Sister,United States,NR,2016,2017,1,14,Movie,Movie,0.33231867123454145
+s778,And Then Came Lola,United States,TV-MA,2009,2021,6,2,Movie,Movie,0.16781927100340713
+s6746,Feel Rich,United States,TV-MA,2017,2017,8,23,Movie,Movie,0.3894845623519048
+s4252,In Family We Trust,Thailand,TV-MA,2018,2018,12,29,TV Show,Movie,0.41406357874297883
+s8084,Star-Crossed,United States,TV-14,2014,2015,4,16,TV Show,Movie,0.3454399493899926
+s8551,The Walls of the Moon,Egypt,TV-14,2015,2019,4,18,Movie,Movie,0.29618325308735516
+s2066,Children of the Sea,Japan,TV-PG,2019,2020,9,1,Movie,Movie,0.33514201279975414
+s6293,Beyond All Boundaries,United States,TV-14,2013,2017,4,1,Movie,Movie,0.26991880833692267
+s7977,Secrets of Selfridges,United States,TV-PG,2014,2017,4,22,Movie,Movie,0.3199325956589125
+s4509,Stunt Science,United Kingdom,TV-MA,2018,2018,10,15,TV Show,Movie,0.3815950103990705
+s3650,The Twins Effect II,Hong Kong,TV-14,2004,2019,7,21,Movie,Movie,0.15696860863691117
+s4785,White Fang,France,TV-PG,2018,2018,7,6,Movie,Movie,0.3556611692024888
+s4964,The Titan,United Kingdom,TV-MA,2018,2018,3,30,Movie,Movie,0.38530601830827876
+s2342,Athlete A,United States,PG-13,2020,2020,6,24,Movie,Movie,0.3843171866177047
+s2162,Nasha Natasha,Uruguay,TV-PG,2020,2020,8,6,Movie,Movie,0.358747115024317
+s7379,Magnetic,France,TV-14,2018,2020,6,12,Movie,Movie,0.3266543737021929
+s8370,The Iron Lady,United Kingdom,PG-13,2011,2019,7,7,Movie,Movie,0.2265982251061123
+s2241,The Players,Italy,TV-MA,2020,2020,7,15,Movie,Movie,0.3714421504012809
+s4089,Shonar Pahar,India,TV-PG,2018,2019,2,22,Movie,Movie,0.3491010481164113
+s6713,Every Time I Die,United States,TV-MA,2019,2020,2,25,Movie,Movie,0.3542572115284402
+s5007,Battle Drone,United States,TV-MA,2018,2018,3,1,Movie,Movie,0.3342022161404991
+s5670,Heaven's Garden,South Korea,TV-MA,2011,2016,12,15,TV Show,Movie,0.29856872354747027
+s1809,Fisherman's Friends,United Kingdom,PG-13,2019,2020,10,22,Movie,Movie,0.3751989591241517
+s6456,Cheapest Weddings,Australia,TV-14,2016,2017,12,1,TV Show,Movie,0.3449298006574481
+s3025,Killer Inside: The Mind of Aaron Hernandez,United States,TV-MA,2020,2020,1,15,TV Show,Movie,0.3518147323475216
+s1300,Thus Spoke Kishibe Rohan,Pakistan,TV-MA,2021,2021,2,18,TV Show,Movie,0.3602488871372228
+s2205,Door Ke Darshan,India,TV-14,2020,2020,7,25,Movie,Movie,0.3894961952707926
+s2648,My Stupid Boss 2,Indonesia,TV-14,2019,2020,4,23,Movie,Movie,0.35724236260652836
+s785,Cloudburst,United States,TV-MA,2011,2021,6,2,Movie,Movie,0.1913913135156719
+s4547,Monty Python: Live at Aspen,United States,TV-MA,1998,2018,10,2,Movie,Movie,0.1011929245808087
+s3334,CLANNAD,Japan,TV-PG,2008,2019,11,1,TV Show,Movie,0.18890482517774812
+s8665,Up in the Air,United States,R,2009,2020,1,1,Movie,Movie,0.16808832783924607
+s8626,Tremors 5:  Bloodline,South Africa,PG-13,2015,2020,1,1,Movie,Movie,0.24624587989336355
+s130,An Unfinished Life,Germany,PG-13,2005,2021,9,1,Movie,Movie,0.131628277901956
+s5298,FINAL FANTASY XIV Dad of Light,Japan,TV-PG,2017,2017,9,1,TV Show,Movie,0.35346646725094405
+s7911,Rustom,India,TV-14,2016,2017,1,6,Movie,Movie,0.31886336208096294
+s4487,How to Get Over a Breakup,Peru,TV-MA,2018,2018,10,20,Movie,Movie,0.3906736493177722
+s4282,Lang Tong,Singapore,TV-MA,2015,2018,12,20,Movie,Movie,0.3415518432050603
+s3900,Music Teacher,India,TV-14,2019,2019,4,19,Movie,Movie,0.3687588146355267
+s1775,Hidden in Plain Sight,United States,TV-14,2019,2020,10,30,Movie,Movie,0.3896715103656474
+s8302,The First Wives Club,United States,PG,1996,2019,11,20,Movie,Movie,0.09341816147172238
+s5571,Howards End,United Kingdom,PG,1992,2017,3,16,Movie,Movie,0.07069552723844803
+s6439,ChaarÂ Sahibzaade,India,TV-PG,2014,2018,11,1,Movie,Movie,0.2898338368199631
+s7184,Khalnayak,India,TV-14,1993,2018,3,1,Movie,Movie,0.06348705805807583
+s8670,V.R. Troopers,United States,TV-G,1995,2016,1,1,TV Show,Movie,0.08327904781979896
+s6348,Bob Ross: Beauty Is Everywhere,Pakistan,TV-G,1991,2016,6,1,TV Show,Movie,0.06610769119958534
+s5836,Jim Jefferies: Freedumb,United States,TV-MA,2016,2016,7,1,Movie,Movie,0.34709894819900855
+s7120,Janaan,Pakistan,TV-14,2016,2017,9,15,Movie,Movie,0.3596983486598302
+s7992,Shadow of Truth,Israel,TV-MA,2016,2017,1,27,TV Show,Movie,0.35477145647267483
+s5133,The Secret,Australia,TV-14,2006,2017,12,7,Movie,Movie,0.1984080709228236
+s4210,Next Enti?,India,TV-14,2018,2019,1,9,Movie,Movie,0.3237148717625876
+s2352,Elevator Baby,Nigeria,TV-MA,2019,2020,6,20,Movie,Movie,0.3584750528131571
+s7082,Inside the Mind of a Serial Killer,United States,TV-14,2015,2019,7,1,TV Show,Movie,0.27823191976347494
+s5847,The Do-Over,United States,TV-MA,2016,2016,5,27,Movie,Movie,0.38675108458975305
+s3978,Superlopez,Spain,TV-MA,2018,2019,3,24,Movie,Movie,0.3558323620435032
+s4527,Pulang,Malaysia,TV-14,2018,2018,10,8,Movie,Movie,0.3690238343058336
+s320,The Prince Who Turns into a Frog,Taiwan,TV-14,2005,2021,8,3,TV Show,Movie,0.1317595617168453
+s803,Ninja Assassin,Germany,R,2009,2021,6,2,Movie,Movie,0.16781927100340713
+s2922,Narcos: Mexico,Mexico,TV-MA,2020,2020,2,13,TV Show,Movie,0.3515529671513108
+s1789,Nobody Sleeps in the Woods Tonight,Poland,TV-MA,2020,2020,10,28,Movie,Movie,0.405179230869012
+s7436,Mega Food,United Kingdom,TV-G,2013,2019,7,12,TV Show,Movie,0.2632487522682343
+s6838,George of the Jungle 2,United States,PG,2003,2016,12,20,Movie,Movie,0.18900498076203132
+s3532,Care of Kancharapalem,India,TV-MA,2018,2019,9,6,Movie,Movie,0.34381242245666965
+s4039,Sisterakas,Philippines,TV-14,2012,2019,3,7,Movie,Movie,0.23072394404617275
+s1297,"Hello, Me!",South Korea,TV-14,2021,2021,2,18,TV Show,Movie,0.3602488871372228
+s714,Avengers Climate Conundrum,United States,TV-Y7,2020,2021,6,15,TV Show,Movie,0.349631895841767
+s1756,Leah Remini: Scientology and the Aftermath,United States,TV-14,2018,2020,11,1,TV Show,Movie,0.32371371292027146
+s5663,Crazyhead,United Kingdom,TV-MA,2016,2016,12,16,TV Show,Movie,0.3903015516622579
+s7741,Pick of the Litter,United States,TV-PG,2018,2020,8,2,Movie,Movie,0.31612985856053266
+s1874,The Haunting of Bly Manor,United States,TV-MA,2020,2020,10,9,TV Show,Movie,0.37063836953935153
+s6560,Dandy,Mexico,TV-MA,2016,2018,3,31,TV Show,Movie,0.3498739699561821
+s5913,The Other One: The Long Strange Trip of Bob Weir,United States,TV-14,2015,2015,5,22,Movie,Movie,0.37779321652563347
+s750,L.A.â€™s Finest,United States,TV-MA,2021,2021,6,9,TV Show,Movie,0.3574298568563743
+s1150,Yu-Gi-Oh!,Japan,TV-Y7,2005,2021,3,31,TV Show,Movie,0.1490766561868182
+s2073,Sex Drive,United States,R,2008,2020,9,1,Movie,Movie,0.1727962887261759
+s8472,The Pyramid Code,Canada,TV-PG,2009,2016,2,8,TV Show,Movie,0.2297645521096514
+s5287,Frequency,United States,TV-14,2016,2017,9,4,TV Show,Movie,0.34052880133350133
+s2541,The Wrong Missy,United States,TV-MA,2020,2020,5,13,Movie,Movie,0.36130571065403594
+s6986,Holy Hell,United States,NR,2016,2016,9,1,Movie,Movie,0.3535502013191472
+s7570,NATURE: Natural Born Hustlers,United States,TV-G,2016,2017,3,1,TV Show,Movie,0.31670480085774083
+s4550,Monty Python's Almost the Truth,United Kingdom,TV-MA,2009,2018,10,2,TV Show,Movie,0.21364021532006292
+s877,Alma Matters,India,TV-MA,2021,2021,5,14,TV Show,Movie,0.3629906143157468
+s3776,Cosmos Laundromat: First Cycle,Netherlands,TV-MA,2015,2019,6,4,Movie,Movie,0.2800042903985712
+s2390,Asura Guru,India,TV-14,2020,2020,6,13,Movie,Movie,0.3645826723932247
+s4580,Kismat Konnection,India,TV-14,2008,2018,10,1,Movie,Movie,0.19926969772455608
+s8476,The Rat Race,India,TV-PG,2010,2017,1,1,Movie,Movie,0.2179243472095909
+s3835,The Great Magician,Hong Kong,TV-14,2011,2019,5,11,Movie,Movie,0.22700088358690676
+s6668,Eh Janam Tumhare Lekhe,India,TV-14,2015,2017,12,1,Movie,Movie,0.32706606292993673
+s1327,Squared Love,Poland,TV-14,2021,2021,2,11,Movie,Movie,0.34798521994338083
+s3335,Drive,India,TV-14,2019,2019,11,1,Movie,Movie,0.3598020106971361
+s5611,David Brent: Life on the Road,United Kingdom,TV-MA,2016,2017,2,10,Movie,Movie,0.32867462997891367
+s7345,Love Dot Com: The Social Experiment,United States,TV-MA,2019,2020,2,17,Movie,Movie,0.3403664474715838
+s6486,Chupke Chupke,India,TV-PG,1975,2019,12,31,Movie,Movie,0.020716082666467708
+s922,StartUp,United States,TV-MA,2018,2021,5,4,TV Show,Movie,0.29333064699235145
+s6742,Fatal Destiny,Pakistan,TV-MA,2016,2018,7,13,TV Show,Movie,0.3316370837626719
+s7764,Power Rangers Dino Thunder,United States,TV-Y7,2004,2016,1,1,TV Show,Movie,0.15737976107177776
+s1208,Audrey,Not Given,TV-14,2020,2021,3,14,Movie,Movie,0.33830954811685726
+s3400,In My Country,Nigeria,TV-MA,2018,2019,10,18,Movie,Movie,0.36812890739167914
+s304,Esperando la carroza,Argentina,TV-MA,1985,2021,8,5,Movie,Movie,0.030124204522660365
+s518,Good Morning Call,Japan,TV-14,2017,2021,7,6,TV Show,Movie,0.2858390678740294
+s4624,Skylanders Academy,South Korea,TV-Y7,2018,2018,9,28,TV Show,Movie,0.40194422974528266
+s3690,Bangkok Love Stories: Plead,Thailand,TV-14,2019,2019,7,2,TV Show,Movie,0.34858736410926355
+s612,Underworld: Awakening,United States,R,2012,2021,7,1,Movie,Movie,0.20515209748659424
+s2467,Mako Mermaids: An H2O Adventure,Australia,TV-G,2016,2020,5,28,TV Show,Movie,0.31537070696646474
+s1256,Seven Souls in the Skull Castle 2011,Not Given,TV-14,2011,2021,3,1,Movie,Movie,0.1837455944395369
+s7510,Moor,Pakistan,TV-14,2015,2017,11,1,Movie,Movie,0.32395439106503165
+s1812,"Yes, God, Yes",United States,R,2020,2020,10,22,Movie,Movie,0.3941518058541181
+s5274,Ghost of the Mountains,United States,G,2017,2017,9,13,Movie,Movie,0.3747456409867206
+s8272,The Day My Butt Went Psycho!,Canada,TV-Y7,2015,2015,6,30,TV Show,Movie,0.3956869326911017
+s1535,Bwakaw,Philippines,TV-MA,2012,2020,12,16,Movie,Movie,0.25196145458754027
+s6451,Chasing Amy,United States,R,1997,2020,1,1,Movie,Movie,0.07174164593777475
+s1771,Wheels of Fortune,United States,R,2020,2020,11,1,Movie,Movie,0.3597176198813968
+s245,Gunshot,Not Given,TV-14,2018,2021,8,20,Movie,Movie,0.32867658875472744
+s8246,The Chosen,Spain,TV-14,2016,2017,4,14,Movie,Movie,0.3418190959773861
+s6384,Bruno and Boots: The Wizzle War,Canada,TV-PG,2017,2017,7,1,Movie,Movie,0.34701592185055263
+s7888,Rolling Papers,United States,TV-MA,2015,2017,9,8,Movie,Movie,0.3295148153178052
+s2787,A Life of Speed: The Juan Manuel Fangio Story,Argentina,TV-14,2020,2020,3,20,Movie,Movie,0.3671590575950824
+s5598,Tini: The New Life of Violetta,Spain,G,2016,2017,2,19,Movie,Movie,0.3440626378175681
+s7712,Passenger 57,United States,R,1992,2021,1,1,Movie,Movie,0.04560300674797525
+s1134,Sniper: Ghost Shooter,United States,R,2016,2021,4,1,Movie,Movie,0.25415308431565364
+s8518,The Stanford Prison Experiment,United States,R,2015,2017,6,17,Movie,Movie,0.335379228011844
+s7460,Minute to Win It,United States,TV-PG,2013,2018,12,15,TV Show,Movie,0.29841528484346797
+s2057,Hotel for Dogs,Germany,PG,2009,2020,9,2,Movie,Movie,0.185700411300281
+s5766,ChatÃ´: The King of Brazil,Brazil,TV-MA,2015,2016,10,1,Movie,Movie,0.3386355178705958
+s1387,So My Grandmaâ€™s a Lesbian!,Portugal,TV-MA,2020,2021,1,22,Movie,Movie,0.3457217210313229
+s5135,Craig Ferguson: Tickle Fight,United States,TV-MA,2017,2017,12,5,Movie,Movie,0.3703591932655627
+s6466,Chicken Kokkachi,India,TV-14,2017,2018,7,1,Movie,Movie,0.32901753197682554
+s5119,The Indian Detective,Canada,TV-14,2017,2017,12,19,TV Show,Movie,0.3956963036521657
+s8357,The Imaginarium of Doctor Parnassus,United Kingdom,PG-13,2009,2019,3,8,Movie,Movie,0.19203858496795204
+s2286,Players,India,TV-14,2012,2020,7,5,Movie,Movie,0.22386080162559452
+s4791,Anthony Kaun Hai?,India,TV-14,2006,2018,7,1,Movie,Movie,0.16888495577247775
+s3904,Someone Great,United States,R,2019,2019,4,19,Movie,Movie,0.3687588146355267
+s934,Hachi: A Dog's Tale,United Kingdom,G,2009,2021,5,1,Movie,Movie,0.16479219894924915
+s3641,My First First Love,South Korea,TV-14,2019,2019,7,26,TV Show,Movie,0.39140657237675897
+s5882,A Very Murray Christmas,United States,TV-14,2015,2015,12,4,Movie,Movie,0.3687451616222352
+s8444,The One I Love,United States,R,2014,2019,5,30,Movie,Movie,0.3016348482028869
+s7996,Shanghai,India,TV-14,2012,2018,3,1,Movie,Movie,0.236901847520293
+s3226,Little Singham: Mahabali,Not Given,TV-Y7,2019,2019,11,27,Movie,Movie,0.4068381485836776
+s6455,Chauthi Koot,India,TV-14,2015,2017,2,1,Movie,Movie,0.29666845690455673
+s8404,The Look of Silence,Denmark,PG-13,2014,2016,2,26,Movie,Movie,0.3381978573056811
+s1388,The Next Three Days,United States,PG-13,2010,2021,1,22,Movie,Movie,0.19174153542927372
+s7937,Sardaar ji,Canada,TV-14,2015,2017,12,1,Movie,Movie,0.32706606292993673
+s7278,LeapFrog: Phonics Farm,United States,TV-Y,2011,2020,4,15,Movie,Movie,0.21597048688338574
+s5467,The Mitfords: A Tale of Two Sisters,United Kingdom,TV-PG,2017,2017,6,1,Movie,Movie,0.34381142106470286
+s6792,Four Seasons in Havana,Spain,TV-MA,2016,2016,12,9,TV Show,Movie,0.37761869498826434
+s4540,Death Race: Beyond Anarchy,United States,R,2017,2018,10,2,Movie,Movie,0.3401887810617448
+s2885,The Visit,Not Given,TV-MA,2015,2020,2,26,Movie,Movie,0.28637579552884906
+s3109,Private Practice,United States,TV-14,2012,2019,12,22,TV Show,Movie,0.27652479178013656
+s1813,Brave Blue World: Racing to Solve Our Water Crisis,Canada,TV-PG,2020,2020,10,21,Movie,Movie,0.392324010665455
+s4146,True: Happy Hearts Day,United States,TV-Y,2019,2019,2,1,Movie,Movie,0.3309749178590414
+s4666,Carbon,France,TV-MA,2017,2018,9,1,Movie,Movie,0.335305310404093
+s5461,Oh Darling Yeh Hai India,India,TV-14,1995,2017,6,1,Movie,Movie,0.08255015103090764
+s3702,Super Deluxe,India,TV-MA,2019,2019,6,29,Movie,Movie,0.39350682587343583
+s3356,KENGAN ASHURA,United States,TV-MA,2019,2019,10,31,TV Show,Movie,0.4108184747393272
+s7688,P,United Kingdom,TV-MA,2006,2019,5,31,Movie,Movie,0.18655799355685518
+s8462,The Polar Express,United States,G,2004,2021,1,1,Movie,Movie,0.11104569401798274
+s1411,Tribhanga - Tedhi Medhi Crazy,India,TV-MA,2021,2021,1,15,Movie,Movie,0.3517311856668677
+s2585,Material,South Africa,TV-14,2012,2020,5,1,Movie,Movie,0.21377904438210663
+s593,She's Out of My League,United States,R,2010,2021,7,1,Movie,Movie,0.18026307748523346
+s6473,Chittagong,United States,NR,2012,2018,1,1,Movie,Movie,0.23181581144204866
+s3317,Bella and the Bulldogs,United States,TV-G,2015,2019,11,2,TV Show,Movie,0.2913374737065541
+s6967,Hide & Seek,India,TV-14,2010,2018,3,1,Movie,Movie,0.20917462407516887
+s4171,Polar,United States,TV-MA,2019,2019,1,25,Movie,Movie,0.36956091289164245
+s6985,Holidays,United States,TV-MA,2016,2016,7,15,Movie,Movie,0.3717843801753544
+s1971,The Blue Elephant 2,Egypt,TV-MA,2019,2020,9,20,Movie,Movie,0.36831075614500863
+s4836,Franco Escamilla: Por la anÃ©cdota,Mexico,TV-MA,2018,2018,6,8,Movie,Movie,0.35592431433177363
+s6643,Dragonheart 3: The Sorcerer,United States,PG-13,2015,2020,1,1,Movie,Movie,0.24624587989336355
+s7134,Jis Desh Men Ganga Behti Hai,Not Given,TV-14,1960,2019,12,31,Movie,Movie,0.006323343350729156
+s5874,Ip Man,Hong Kong,R,2008,2016,1,15,Movie,Movie,0.22265265757343589
+s7202,Kill Ratio,United States,TV-MA,2016,2017,2,17,Movie,Movie,0.3406132709712154
+s7606,NOVA: Decoding the Weather Machine,United States,TV-14,2018,2019,7,1,Movie,Movie,0.3289366517039144
+s4498,Oddbods: Party Monsters,Pakistan,TV-Y,2018,2018,10,19,Movie,Movie,0.3888516311264858
+s2044,Villain,United Kingdom,R,2020,2020,9,5,Movie,Movie,0.36024664419595687
+s7472,Mission Control: The Unsung Heroes of Apollo,United States,TV-14,2017,2017,8,13,Movie,Movie,0.3714307286378418
+s3087,The Degenerates,Pakistan,TV-MA,2019,2019,12,31,TV Show,Movie,0.4176963682045435
+s5508,The Next Skin,Spain,TV-MA,2016,2017,5,1,Movie,Movie,0.3228705004529039
+s63,Naruto the Movie 3: Guardians of the Crescent Moon Kingdom,Japan,TV-PG,2006,2021,9,15,Movie,Movie,0.15455564082247247
+s660,Bangkok Love Stories: Innocence,Thailand,TV-14,2018,2021,6,19,TV Show,Movie,0.3207814620389072
+s2439,Sorry To Disturb,Egypt,TV-14,2008,2020,6,2,Movie,Movie,0.16787044530746806
+s996,Vizontele,Turkey,TV-MA,2001,2021,4,23,Movie,Movie,0.10819559384400478
+s5470,Rangoon,India,TV-14,2017,2017,5,29,Movie,Movie,0.3903038675666304
+s3366,A 3 Minute Hug,Mexico,TV-PG,2019,2019,10,28,Movie,Movie,0.40526753641676966
+s2323,Homemade,Chile,TV-MA,2020,2020,6,30,TV Show,Movie,0.39524896689095657
+s8590,Tik Tok,China,TV-14,2016,2017,7,1,Movie,Movie,0.3290984223839723
+s1620,Oddbods,United Kingdom,TV-Y,2017,2020,12,1,TV Show,Movie,0.3094551729693804
+s6806,Friend Request,Germany,R,2016,2018,4,18,Movie,Movie,0.330703209298678
+s1640,Heartbreak High,Australia,TV-14,1999,2020,11,27,TV Show,Movie,0.1131289011684514
+s5024,Derren Brown: The Push,United Kingdom,TV-MA,2018,2018,2,27,Movie,Movie,0.3765445712618308
+s1974,Fukrey Boyzzz,Pakistan,TV-Y,2020,2020,9,19,TV Show,Movie,0.3853153001759145
+s5994,17 Again,United States,PG-13,2009,2021,1,1,Movie,Movie,0.15713697836229068
+s2642,DreamWorks Spooky Stories: Volume 2,Pakistan,TV-PG,2011,2020,4,24,TV Show,Movie,0.2278729547928169
+s3519,"Hello, Privilege. It's Me, Chelsea",United States,TV-MA,2019,2019,9,13,Movie,Movie,0.37457395966787654
+s2010,Girlfriends,United States,TV-14,2007,2020,9,11,TV Show,Movie,0.17229957504773816
+s1211,Love Alarm,South Korea,TV-MA,2021,2021,3,12,TV Show,Movie,0.3529553017450968
+s1742,Miss India,India,TV-PG,2020,2020,11,4,Movie,Movie,0.3650275894475049
+s8800,Zenda,India,TV-14,2009,2018,2,15,Movie,Movie,0.21133155382397428
+s3328,A Year In Space,United States,TV-PG,2015,2019,11,1,TV Show,Movie,0.2897584292019489
+s4515,FIGHTWORLD,Not Given,TV-MA,2018,2018,10,12,TV Show,Movie,0.3761868193504914
+s1683,Three Words to Forever,Philippines,TV-G,2018,2020,11,19,Movie,Movie,0.3546025247415424
+s761,Fireplace 4K: Crackling Birchwood from Fireplace for Your Home,Not Given,TV-G,2015,2021,6,4,Movie,Movie,0.24874065794249578
+s4786,Sommore: Chandelier Status,United States,TV-MA,2013,2018,7,4,Movie,Movie,0.26698286039100083
+s5132,Shikari,India,TV-14,1991,2017,12,8,Movie,Movie,0.0697934918858202
+s6940,Haunting on Fraternity Row,United States,TV-MA,2018,2019,3,1,Movie,Movie,0.3165462479284052
+s6276,Behind the Newsroom,Pakistan,TV-MA,2015,2018,9,14,TV Show,Movie,0.32194067944745414
+s7385,Mahjong Heroes,Hong Kong,TV-PG,1981,2018,8,16,Movie,Movie,0.030278870286309732
+s6134,American Anarchist,United States,TV-MA,2016,2017,6,23,Movie,Movie,0.36403153262238275
+s5242,Ghost Patrol,Canada,TV-Y7,2016,2017,10,1,Movie,Movie,0.33855346622406624
+s7265,"Lady, la vendedora de rosas",Colombia,TV-14,2015,2018,4,1,TV Show,Movie,0.28591295987609994
+s7981,Sen Kimsin?,Turkey,TV-14,2012,2017,3,10,Movie,Movie,0.26495985152583545
+s4780,Mr. Sunshine,South Korea,TV-MA,2018,2018,7,8,TV Show,Movie,0.35917991600278654
+s8244,The Chefs' Line,Australia,TV-14,2017,2019,8,1,TV Show,Movie,0.3145550609890499
+s4085,Chef's Table,United States,TV-MA,2019,2019,2,22,TV Show,Movie,0.3675110199375332
+s6362,Borderline,United Kingdom,TV-14,2017,2017,12,2,TV Show,Movie,0.36501625038546076
+s3501,Between Two Ferns: The Movie,United States,TV-MA,2019,2019,9,20,Movie,Movie,0.38721817734600417
+s4715,Brij Mohan Amar Rahe,India,TV-MA,2018,2018,8,4,Movie,Movie,0.3553981112717197
+s689,Kambili: The Whole 30 Yards,Nigeria,TV-14,2020,2021,6,18,Movie,Movie,0.35487550175445526
+s6539,Court Justice,Australia,TV-MA,2017,2019,10,2,TV Show,Movie,0.3223696755002148
+s1601,Chico Bon Bon and the Very Berry Holiday,Not Given,TV-Y,2020,2020,12,3,Movie,Movie,0.3665383649598402
+s37,The Stronghold,Not Given,TV-MA,2021,2021,9,17,Movie,Movie,0.3816065549658765
+s53,InuYasha the Movie 3: Swords of an Honorable Ruler,Japan,TV-14,2003,2021,9,15,Movie,Movie,0.12569634663916093
+s6139,American Experience: Ruby Ridge,United States,TV-MA,2017,2017,4,19,Movie,Movie,0.36892940287492976
+s560,Air Force One,United States,R,1997,2021,7,1,Movie,Movie,0.07204771905413958
+s4401,Age of Tanks,Germany,TV-PG,2017,2018,11,10,TV Show,Movie,0.3573242618872762
+s191,Thimmarusu,India,TV-14,2021,2021,8,28,Movie,Movie,0.3982786343852647
+s5509,Casting JonBenet,United States,TV-14,2017,2017,4,28,Movie,Movie,0.38512089420550427
+s8735,Who the F**k Is That Guy?,United States,TV-MA,2017,2017,9,1,Movie,Movie,0.35346646725094405
+s6019,50 First Dates,United States,PG-13,2004,2020,12,1,Movie,Movie,0.13660801796036792
+s1431,Pretend Itâ€™s a City,United States,TV-14,2021,2021,1,8,TV Show,Movie,0.33960355761481836
+s5068,Todd Glass: Act Happy,United States,TV-MA,2018,2018,1,23,Movie,Movie,0.36608357356210025
+s6305,"Big Dreams, Small Spaces",United Kingdom,TV-G,2017,2019,7,26,TV Show,Movie,0.3539844491506949
+s2618,Ä°stanbul KÄ±rmÄ±zÄ±sÄ±,Italy,TV-MA,2017,2020,4,28,Movie,Movie,0.3297716481115682
+s5496,Simplemente Manu NNa,Mexico,TV-MA,2017,2017,5,5,Movie,Movie,0.3475364054332551
+s5812,Behind Enemy Lines,United States,TV-14,2001,2016,8,15,TV Show,Movie,0.15294994503079043
+s6529,Conor McGregor: Notorious,Ireland,R,2017,2018,3,21,Movie,Movie,0.35066572237976706
+s2204,Shameless (U.S.),United States,TV-MA,2019,2020,7,26,TV Show,Movie,0.372418930605463
+s3992,The Super Parental Guardians,Philippines,TV-14,2016,2019,3,21,Movie,Movie,0.31504284876600336
+s8093,Stink!,United States,TV-PG,2015,2018,11,1,Movie,Movie,0.3065905128539344
+s903,Mine,South Korea,TV-14,2021,2021,5,9,TV Show,Movie,0.35418135048444943
+s6396,Butterfield 8,United States,TV-14,1960,2019,11,1,Movie,Movie,0.004961120854494563
+s3892,ReMastered: Devil at the Crossroads,United States,TV-14,2019,2019,4,26,Movie,Movie,0.381326418676726
+s6720,Executive Decision,United States,R,1996,2019,11,1,Movie,Movie,0.08179954151246006
+s7525,Mujhse Shaadi Karogi,India,TV-PG,2004,2019,12,31,Movie,Movie,0.17748366745863683
+s3938,Imposters,United States,TV-MA,2017,2019,4,5,TV Show,Movie,0.308965844810862
+s4421,Aagey Se Right,India,TV-14,2009,2018,11,1,Movie,Movie,0.21473632104575852
+s5124,Pottersville,United States,PG-13,2017,2017,12,15,Movie,Movie,0.3883931259821647
+s4044,Secret City,Australia,TV-MA,2016,2019,3,6,TV Show,Movie,0.2907891611310671
+s5356,Locust,Russia,TV-MA,2014,2017,8,1,TV Show,Movie,0.29770305873203884
+s392,Wynonna Earp,Canada,TV-MA,2020,2021,7,26,TV Show,Movie,0.37233330160311096
+s6886,Gossip Girl,United States,TV-14,2012,2013,10,8,TV Show,Movie,0.3509972822893022
+s7561,Natalia Valdebenito: Gritona,United States,TV-MA,2017,2017,11,10,Movie,Movie,0.37600339658411425
+s2677,Fauda,Israel,TV-MA,2020,2020,4,16,TV Show,Movie,0.3633408749693319
+s604,The Karate Kid Part III,United States,PG,1989,2021,7,1,Movie,Movie,0.039304455965015896
+s4088,Paris Is Us,France,TV-MA,2019,2019,2,22,Movie,Movie,0.3675110199375332
+s5096,Fullmetal Alchemist,Japan,TV-14,2003,2018,1,1,TV Show,Movie,0.12799121170113617
+s6428,Casino Royale,United Kingdom,PG-13,2006,2020,8,31,Movie,Movie,0.18087005119472468
+s338,Good Luck Chuck,United States,R,2007,2021,8,1,Movie,Movie,0.14923117598052996
+s5765,Bombshell,New Zealand,TV-MA,2016,2016,10,1,Movie,Movie,0.3567961170266287
+s4335,Break Up 100,Hong Kong,TV-14,2014,2018,12,1,Movie,Movie,0.2927596970692804
+s7303,Lifechanger,Canada,TV-MA,2018,2019,5,28,Movie,Movie,0.36946519135223654
+s151,In Too Deep,United States,R,1999,2021,9,1,Movie,Movie,0.0857130795927913
+s330,Catch Me If You Can,United States,PG-13,2002,2021,8,1,Movie,Movie,0.10516946780284893
+s6716,Evolution,United States,PG-13,2001,2019,11,20,Movie,Movie,0.13328990766296359
+s1991,Challenger,United States,TV-14,2020,2020,9,16,TV Show,Movie,0.3798867726992445
+s6718,Ex-Boyfriend,China,TV-14,2011,2017,1,1,TV Show,Movie,0.2318810629713501
+s4082,Life of An Outcast,India,TV-PG,2018,2019,2,25,Movie,Movie,0.35434103025464453
+s1002,Oloibiri,Canada,TV-14,2015,2021,4,21,Movie,Movie,0.2682620648036446
+s4011,Jeff Dunham's Very Special Christmas Special,United States,TV-MA,2008,2019,3,15,Movie,Movie,0.18796642444909195
+s6063,A Walk to Remember,United States,PG,2002,2020,7,1,Movie,Movie,0.11157192379347189
+s4842,November 13: Attack on Paris,France,TV-MA,2018,2018,6,1,TV Show,Movie,0.3437287670952465
+s7328,Locke,United Kingdom,R,2013,2018,7,15,Movie,Movie,0.283793908011313
+s1674,Black Friday,India,TV-MA,2004,2020,11,19,Movie,Movie,0.1518662866466944
+s1827,The Little Wars,France,TV-14,1982,2020,10,19,Movie,Movie,0.029424895125048398
+s790,Downton Abbey,United Kingdom,TV-14,2015,2021,6,2,TV Show,Movie,0.24588869486782947
+s5226,Kingdom of Us,United Kingdom,TV-MA,2017,2017,10,13,Movie,Movie,0.3780723433823495
+s4703,72 Dangerous Animals: Asia,Australia,TV-14,2018,2018,8,10,TV Show,Movie,0.3659962934546134
+s633,Wanted,Not Given,TV-14,2019,2021,6,28,Movie,Movie,0.3540794273371275
+s6350,Bobbi Jene,Denmark,TV-MA,2017,2018,6,1,Movie,Movie,0.32589628543469573
+s8011,Shorts,United States,PG,2009,2019,7,1,Movie,Movie,0.1925150844270905
+s4285,Ellen DeGeneres: Relatable,United States,TV-MA,2018,2018,12,18,TV Show,Movie,0.39377853631195403
+s3670,Bonus Family,Sweden,TV-MA,2019,2019,7,12,TV Show,Movie,0.36617769923733473
+s7780,Power Rangers Super Samurai,Pakistan,TV-Y7,2012,2016,1,1,TV Show,Movie,0.2616932024396039
+s3301,Burning Cane,United States,TV-MA,2019,2019,11,6,Movie,Movie,0.36867126764964664
+s135,Clear and Present Danger,United States,PG-13,1994,2021,9,1,Movie,Movie,0.059102748799138655
+s6882,Gook,United States,TV-MA,2017,2018,3,6,Movie,Movie,0.3249707166619684
+s1196,Operation Varsity Blues:Â TheÂ CollegeÂ AdmissionsÂ Scandal,United States,R,2021,2021,3,17,Movie,Movie,0.3617511523694522
+s8474,The Rainmaker,United States,PG-13,1997,2019,11,20,Movie,Movie,0.1004249294304418
+s5851,Patton Oswalt: Talking for Clapping,United States,TV-MA,2016,2016,4,22,Movie,Movie,0.37438167234479663
+s1131,Seven Souls in the Skull Castle: Season Bird,Not Given,TV-14,2017,2021,4,1,Movie,Movie,0.26963010127282216
+s8662,Unfinished Song,United Kingdom,PG-13,2012,2019,7,22,Movie,Movie,0.2625745612419149
+s1303,MeatEater,United States,TV-14,2021,2021,2,17,TV Show,Movie,0.35848528261192636
+s1599,Between Maybes,Philippines,TV-14,2019,2020,12,3,Movie,Movie,0.3481502971954402
+s2829,Carmen Sandiego: To Steal or Not to Steal,Canada,TV-Y7,2020,2020,3,10,Movie,Movie,0.34954757878710413
+s2190,Sugar Rush,United States,TV-PG,2020,2020,7,31,TV Show,Movie,0.40047946753836094
+s4459,Settai,India,TV-14,2013,2018,11,1,Movie,Movie,0.273631590914029
+s3543,Olmo & the Seagull,Denmark,TV-MA,2014,2019,9,1,Movie,Movie,0.2679621031221167
+s4837,The Staircase,France,TV-MA,2018,2018,6,8,TV Show,Movie,0.35592431433177363
+s916,And Tomorrow the Entire World,Germany,TV-MA,2020,2021,5,6,Movie,Movie,0.33097590072127386
+s1965,High & Low The Movie,Japan,TV-MA,2016,2020,9,20,Movie,Movie,0.31438001044549346
+s7541,My Life My Story,Pakistan,TV-14,2017,2017,11,1,TV Show,Movie,0.3599708183348839
+s3811,Born in Syria,Denmark,TV-14,2016,2019,5,17,Movie,Movie,0.31454756842974724
+s3418,Ghosts of Sugar Land,United States,TV-MA,2019,2019,10,16,Movie,Movie,0.38331774571035304
+s2273,Drishyam,India,TV-14,2015,2020,7,5,Movie,Movie,0.2683408143907833
+s1348,Black Beach,Spain,TV-MA,2020,2021,2,3,Movie,Movie,0.3166361044850216
+s467,My Unorthodox Life,Pakistan,TV-MA,2021,2021,7,14,TV Show,Movie,0.3695700435070099
+s8468,The Prison,South Korea,TV-MA,2017,2017,11,18,Movie,Movie,0.39048758456325133
+s6391,Burlesque,United States,PG-13,2010,2019,12,16,Movie,Movie,0.23723559242093037
+s6195,Atomic Puppet,Canada,TV-Y7,2016,2017,12,1,TV Show,Movie,0.3449298006574481
+s8641,Tunisian Victory,United States,TV-14,1944,2017,3,31,Movie,Movie,0.0018235309229613394
+s6992,Honey: Rise Up and Dance,United States,PG-13,2018,2018,4,3,Movie,Movie,0.34079666509605216
+s8563,The Women's Balcony,Israel,TV-PG,2016,2017,12,19,Movie,Movie,0.3767153688640458
+s7882,Rocky III,United States,PG,1982,2019,8,1,Movie,Movie,0.027071434674275772
+s6055,A Russell Peters Christmas,Canada,NR,2011,2013,11,1,Movie,Movie,0.32427544016021637
+s7681,Oru Vishsheshapetta Biryani Kissa,India,TV-14,2017,2018,8,1,Movie,Movie,0.33215394246869195
+s3245,Shelby American,United States,TV-MA,2019,2019,11,22,Movie,Movie,0.39762900250528893
+s2107,Rust Valley Restorers,Canada,TV-14,2020,2020,8,21,TV Show,Movie,0.3855872560532508
+s3598,Knightfall,United States,TV-MA,2019,2019,8,13,TV Show,Movie,0.371259664235543
+s1219,YES DAY,United States,PG,2021,2021,3,12,Movie,Movie,0.3529553017450968
+s1283,Zindagi in Short,India,TV-MA,2020,2021,2,22,TV Show,Movie,0.34893455883169217
+s3370,BoJack Horseman,United States,TV-MA,2020,2019,10,25,TV Show,Movie,0.4191017013442467
+s5268,The Bad Batch,United States,R,2016,2017,9,22,Movie,Movie,0.37213920618906593
+s4473,Dovlatov,Russia,PG-13,2018,2018,10,26,Movie,Movie,0.40166827923586296
+s6949,Heal,United States,TV-14,2017,2019,2,1,Movie,Movie,0.2965155819480727
+s7277,LeapFrog: Numberland,United States,TV-Y,2011,2020,4,15,Movie,Movie,0.21597048688338574
+s2188,Seriously Single,South Africa,TV-MA,2020,2020,7,31,Movie,Movie,0.40047946753836094
+s4726,Haider,India,TV-MA,2014,2018,8,2,Movie,Movie,0.28271190264903573
+s6673,El Cartel,Colombia,TV-MA,2008,2018,8,24,TV Show,Movie,0.2239106976178926
+s8192,The Animal People,United States,TV-MA,2019,2020,3,11,Movie,Movie,0.33326570639751146
+s6385,Bruno and Boots: This Can't Be Happening at Macdonald Hall,Canada,TV-PG,2017,2017,6,24,Movie,Movie,0.38457730010967023
+s8154,Tattah,Egypt,TV-14,2013,2019,5,9,Movie,Movie,0.2534155900413344
+s3545,Spookley the Square Pumpkin,United States,G,2004,2019,9,1,Movie,Movie,0.14114386646985644
+s5669,Happy And,South Korea,TV-14,2012,2016,12,15,TV Show,Movie,0.31560597482658664
+s6120,All Light Will End,United States,TV-MA,2018,2019,2,2,Movie,Movie,0.3151390174338411
+s6803,Freshman Year,United States,TV-PG,2019,2020,3,3,Movie,Movie,0.31979041800718583
+s2964,Misfit 2,Netherlands,TV-G,2019,2020,2,1,Movie,Movie,0.31340919000648304
+s4568,Haani,India,TV-14,2013,2018,10,1,Movie,Movie,0.2708236944041999
+s270,Winx Club,Italy,TV-Y7,2015,2021,8,15,TV Show,Movie,0.2703732864525397
+s713,Silver Skates,Not Given,TV-MA,2020,2021,6,16,Movie,Movie,0.3513758016169732
+s7377,Magi: Adventure of Sinbad,Japan,TV-14,2016,2016,7,14,TV Show,Movie,0.3699969638733605
+s7339,Los 10 aÃ±os de Peter Capusotto,Pakistan,TV-MA,2015,2018,6,29,TV Show,Movie,0.3379419345196539
+s4884,Si saben cÃ³mo me pongo Â¿pÃ¡ quÃ© me invitan?,Colombia,TV-MA,2018,2018,5,3,Movie,Movie,0.34398779692368125
+s6109,Alarmoty in the Land of Fire,Egypt,TV-MA,2017,2019,8,5,Movie,Movie,0.32119897869911435
+s6426,Casa de mi Padre,United States,R,2012,2012,11,14,Movie,Movie,0.38365267027644584
+s1028,Crimson Peak,Canada,R,2015,2021,4,16,Movie,Movie,0.2608104790524763
+s2673,Sergio,United States,R,2020,2020,4,17,Movie,Movie,0.3651147715810037
+s5694,For the Love of Spock,Canada,TV-14,2016,2016,12,2,Movie,Movie,0.3651011754509612
+s8478,The Real Miyagi,United States,TV-PG,2015,2017,6,16,Movie,Movie,0.33367387247346153
+s1090,Two Distant Strangers,United States,TV-MA,2021,2021,4,9,Movie,Movie,0.3509462433223988
+s1562,Torbaaz,India,TV-MA,2020,2020,12,11,Movie,Movie,0.3808804981243108
+s7802,Pukar,India,TV-14,2000,2018,3,1,Movie,Movie,0.10614449944654925
+s3734,Adam Devine: Best Time of Our Lives,United States,TV-MA,2019,2019,6,18,Movie,Movie,0.37358675959029813
+s127,Shikara,India,TV-14,2020,2021,9,2,Movie,Movie,0.3367692390863547
+s5088,Alejandro RiaÃ±o: Especial de stand up,Colombia,TV-MA,2018,2018,1,10,Movie,Movie,0.34329577496826824
+s1440,History of Swear Words,United States,TV-MA,2021,2021,1,5,TV Show,Movie,0.3344686153798706
+s6876,Good Kill,United States,R,2014,2017,4,2,Movie,Movie,0.2875545852811821
+s6944,Haywire,Ireland,R,2011,2020,3,1,Movie,Movie,0.19611988315997417
+s2764,Dragons: Rescue Riders: Hunt for the Golden Dragon,United States,TV-Y,2020,2020,3,27,Movie,Movie,0.3797049361571537
+s1484,A Love So Beautiful,South Korea,TV-PG,2020,2020,12,28,TV Show,Movie,0.4120287369597555
+s8387,The Last Hangover,Brazil,TV-MA,2018,2018,12,21,Movie,Movie,0.3992777578750435
+s1773,The 12th Man,Norway,TV-MA,2018,2020,10,31,Movie,Movie,0.3725912502412755
+s678,Schitt's Creek,Canada,TV-MA,2020,2021,6,19,TV Show,Movie,0.35663122001451525
+s3773,Alles ist gut,Germany,TV-MA,2019,2019,6,6,Movie,Movie,0.35233630904598245
+s3179,Wives on Strike,Nigeria,TV-14,2016,2019,12,6,Movie,Movie,0.3177786690735985
+s6971,Highway to Heaven,United States,TV-PG,1988,2016,11,1,TV Show,Movie,0.05638780093316262
+s4219,A Series of Unfortunate Events,United States,TV-PG,2019,2019,1,1,TV Show,Movie,0.3278441752558407
+s2195,Unlucky Ploy,Not Given,TV-MA,2020,2020,7,30,TV Show,Movie,0.3986416366666237
+s1485,Cops and Robbers,United States,PG-13,2020,2020,12,28,Movie,Movie,0.4120287369597555
+s4377,The Final Table,United States,TV-PG,2018,2018,11,20,TV Show,Movie,0.39405263623913117
+s7933,Sangam,India,TV-14,1964,2019,12,31,Movie,Movie,0.008690211790054761
+s2722,Duniya,India,TV-14,1984,2020,4,1,Movie,Movie,0.027684551774090366
+s7026,Hungerford,United Kingdom,TV-MA,2014,2018,6,23,Movie,Movie,0.3103410428930013
+s5525,Tramps,United States,TV-MA,2017,2017,4,21,Movie,Movie,0.3725035300927949
+s7491,"Monster High: Boo York, Boo York",United States,TV-Y7,2015,2015,9,29,Movie,Movie,0.4040517059826564
+s3146,Rock On!!,India,TV-14,2008,2019,12,15,Movie,Movie,0.20821429678140121
+s2242,The Business of Drugs,United States,TV-MA,2020,2020,7,14,TV Show,Movie,0.3696554112811601
+s3476,The Rugrats Movie,United States,G,1998,2019,10,1,Movie,Movie,0.09345590841575245
+s1375,Accomplice,United States,TV-14,2021,2021,1,27,Movie,Movie,0.37296615660581806
+s7769,Power Rangers Mystic Force,United States,TV-Y7,2006,2016,1,1,TV Show,Movie,0.1798022811592567
+s5015,Swades,India,TV-PG,2004,2018,3,1,Movie,Movie,0.14058873079518866
+s3136,Fukrey,India,TV-14,2013,2019,12,15,Movie,Movie,0.28184959388537695
+s881,Haunted,United States,TV-MA,2021,2021,5,14,TV Show,Movie,0.3629906143157468
+s4661,PK,India,TV-14,2014,2018,9,6,Movie,Movie,0.2918874887456024
+s1684,Well Done Abba,India,TV-14,2009,2020,11,19,Movie,Movie,0.21088146257605836
+s598,Talladega Nights: The Ballad of Ricky Bobby,United States,PG-13,2006,2021,7,1,Movie,Movie,0.1376555612241233
+s7289,Lego Friends: Girls on a Mission,Denmark,TV-Y,2018,2019,2,1,TV Show,Movie,0.3134880358865735
+s8429,The Mortified Guide,United States,TV-MA,2018,2018,2,14,TV Show,Movie,0.35346869130165803
+s3555,Unbridled,Spain,TV-MA,2018,2019,8,30,Movie,Movie,0.3830381802780152
+s5640,Jim Gaffigan: Cinco,United States,TV-14,2017,2017,1,10,Movie,Movie,0.34337837929677145
+s155,Kuroko's Basketball,Japan,TV-MA,2015,2021,9,1,TV Show,Movie,0.2524094255701004
+s600,The Best of Enemies,United States,PG-13,2019,2021,7,1,Movie,Movie,0.31135018161406913
+s281,Bake Squad,United States,TV-PG,2021,2021,8,11,TV Show,Movie,0.36752012943143236
+s2756,Indian Horse,Canada,TV-MA,2017,2020,3,31,Movie,Movie,0.331721441202807
+s8158,Teenage Cocktail,United States,TV-MA,2016,2017,1,15,Movie,Movie,0.33402057257449186
+s3656,Typewriter,India,TV-MA,2019,2019,7,19,TV Show,Movie,0.378710111841711
+s5282,JoaquÃ­n Reyes: Una y no mÃ¡s,Not Given,TV-MA,2017,2017,9,8,Movie,Movie,0.3658149256724167
+s6383,Bruno and Boots: Go Jump in the Pool,Canada,TV-PG,2016,2017,6,24,Movie,Movie,0.36580686374006655
+s1209,Ã‡arsi Pazar,Turkey,TV-MA,2015,2021,3,12,Movie,Movie,0.2522637849060162
+s853,99 Songs (Telugu),Pakistan,TV-14,2021,2021,5,21,Movie,Movie,0.37547856718767364
+s8531,The Tigers of Scotland,United Kingdom,TV-G,2017,2018,11,1,Movie,Movie,0.3416520676498078
+s6555,Dagh Ujala,United States,TV-MA,2015,2018,4,1,Movie,Movie,0.28591295987609994
+s6924,Happyish,United States,TV-MA,2015,2016,7,1,TV Show,Movie,0.3291793229218353
+s4559,Agyaat,India,TV-14,2009,2018,10,1,Movie,Movie,0.21235609755375293
+s4262,Way Back into Love,Taiwan,TV-14,2011,2018,12,24,TV Show,Movie,0.2796741484242672
+s5536,Kevin Hart: What Now?,United States,R,2016,2017,4,11,Movie,Movie,0.3366677320052449
+s4894,Pocoyo & The Space Circus,Spain,TV-Y,2008,2018,5,1,Movie,Movie,0.18820300383034527
+s8162,Tees Maar Khan,India,TV-PG,2010,2018,8,2,Movie,Movie,0.22246079130448856
+s1860,Octonauts & the Great Barrier Reef,United Kingdom,TV-Y,2020,2020,10,13,Movie,Movie,0.3778139285744088
+s7542,My Little Pony Equestria Girls: Friendship Games,United States,TV-Y,2015,2015,12,1,Movie,Movie,0.36341206410032323
+s2788,Archibald's Next Big Thing,Pakistan,TV-Y7,2020,2020,3,20,TV Show,Movie,0.3671590575950824
+s1178,Hospital,Taiwan,TV-MA,2020,2021,3,20,Movie,Movie,0.34867378385356645
+s7894,Roots,Not Given,TV-PG,2016,2017,11,1,Movie,Movie,0.3417344822824475
+s3266,El sendero de la anaconda,Colombia,TV-14,2019,2019,11,15,Movie,Movie,0.38485833897704563
+s7301,Life on Location,United Kingdom,TV-G,2009,2015,4,22,TV Show,Movie,0.2702017328144079
+s2913,Cuddle Weather,Philippines,TV-MA,2019,2020,2,14,Movie,Movie,0.335225825453658
+s4079,The Mistress,Philippines,TV-MA,2012,2019,2,27,Movie,Movie,0.25631855623666955
+s2560,Becoming,United States,PG,2020,2020,5,6,Movie,Movie,0.34902569442490367
+s6528,Conjuring Spirit,Vietnam,TV-MA,2014,2018,8,28,Movie,Movie,0.3247828612290429
+s8498,The Sapphires,Australia,PG-13,2012,2019,4,26,Movie,Movie,0.2602813873624981
+s4807,Calibre,United Kingdom,TV-MA,2018,2018,6,29,Movie,Movie,0.39359427082345005
+s5881,"Trailer Park Boys: Drunk, High and Unemployed: Live in Austin",Canada,TV-MA,2015,2015,12,9,Movie,Movie,0.37770480806381573
+s1502,After We Collided,United States,R,2020,2020,12,22,Movie,Movie,0.4009405497333553
+s3770,Super Monsters Monster Pets,United States,TV-Y,2019,2019,6,7,TV Show,Movie,0.3540863599455541
+s1198,Get on Up,United Kingdom,PG-13,2014,2021,3,16,Movie,Movie,0.24305245842598214
+s3643,Another Life,United States,TV-MA,2019,2019,7,25,TV Show,Movie,0.38958332147205105
+s5195,The Truth,Pakistan,TV-14,2008,2017,11,1,TV Show,Movie,0.21479810931252555
+s1233,Dogwashers,Colombia,TV-MA,2021,2021,3,5,Movie,Movie,0.3408076555990162
+s2702,The Last Airbender,United States,PG,2010,2020,4,8,Movie,Movie,0.19418990082881155
+s6122,All the Devil's Men,United Kingdom,R,2018,2019,5,15,Movie,Movie,0.3465819809041091
+s5300,High Risk,United States,TV-PG,1988,2017,9,1,TV Show,Movie,0.05087069785584321
+s2688,New Money,Nigeria,TV-14,2018,2020,4,14,Movie,Movie,0.32379605946368684
+s7371,Mad Ron's Prevues from Hell,United States,NR,1987,2010,11,1,Movie,Movie,0.08204755163357147
+s2416,Queen of the South,United States,TV-MA,2018,2020,6,6,TV Show,Movie,0.31662647948385675
+s7364,Ma Chu Ka,India,TV-14,2017,2018,7,1,Movie,Movie,0.32901753197682554
+s6278,Beiimaan Love,India,TV-MA,2016,2017,11,1,Movie,Movie,0.3417344822824475
+s5710,Mercy,United States,TV-MA,2016,2016,11,22,Movie,Movie,0.39789230307236795
+s4811,Penalty Kick,Colombia,TV-14,2018,2018,6,29,Movie,Movie,0.39359427082345005
+s5728,Inborn Pair,Taiwan,TV-14,2011,2016,11,1,TV Show,Movie,0.27377725913305195
+s8206,The Battle of Midway,United States,TV-14,1942,2017,3,31,Movie,Movie,0.0015540704788030181
+s6088,Act of Vengeance,Turkey,NR,2010,2018,9,29,Movie,Movie,0.2630107851509663
+s2380,An Evening with Beverly Luff Linn,United Kingdom,R,2018,2020,6,17,Movie,Movie,0.3351342696258616
+s8087,Stealing History,United States,TV-PG,2006,2016,7,1,Movie,Movie,0.19268600990561013
+s7186,Khelti Hai Zindagi Aankh Micholi,India,TV-14,2013,2017,4,1,TV Show,Movie,0.26991880833692267
+s2671,Hasmukh,India,TV-MA,2020,2020,4,17,TV Show,Movie,0.3651147715810037
+s7938,Sardaarji 2,Australia,TV-PG,2016,2017,10,15,Movie,Movie,0.36296901687663574
+s2254,Japan Sinks: 2020,Japan,TV-MA,2020,2020,7,9,TV Show,Movie,0.3607760081434021
+s2908,Term Life,United States,R,2016,2020,2,16,Movie,Movie,0.28708730730877613
+s8680,ViR: The Robot Boy,Pakistan,TV-Y7,2013,2018,3,31,TV Show,Movie,0.29737199498683947
+s2958,Hum Aapke Hain Koun,India,TV-14,1994,2020,2,1,Movie,Movie,0.05806810870827058
+s6618,District 9,South Africa,R,2009,2019,11,4,Movie,Movie,0.20520459362731586
+s7813,Queens of Comedy,Pakistan,TV-MA,2017,2018,5,1,TV Show,Movie,0.3227904043255809
+s8652,Tyson,United States,R,2008,2019,3,1,Movie,Movie,0.17214161253562915
+s1006,Keymon and Nani in Space Adventure,Pakistan,TV-Y,2013,2021,4,20,Movie,Movie,0.23662269669306624
+s7875,Road to Sangam,India,TV-14,2010,2019,12,31,Movie,Movie,0.2586515928367681
+s2434,Andaleeb El Dokki,Egypt,TV-14,2008,2020,6,2,Movie,Movie,0.16787044530746806
+s656,#Selfie 69,Romania,TV-MA,2016,2021,6,21,Movie,Movie,0.2900731218007494
+s5690,Reggie Watts: Spatial,United States,TV-MA,2016,2016,12,6,Movie,Movie,0.3722329373823
+s4651,Show Me the Money,Pakistan,TV-14,2004,2018,9,9,TV Show,Movie,0.15921396313527333
+s7579,Never Heard,United States,TV-PG,2018,2019,2,15,Movie,Movie,0.3370169612519626
+s4572,Jagga Jasoos,India,TV-14,2017,2018,10,1,Movie,Movie,0.33847142428398214
+s3483,Deliha 2,Turkey,TV-PG,2018,2019,9,27,Movie,Movie,0.38095870445654334
+s3540,Loo Loo Kids: Johny & Friends Musical Adventures,Pakistan,TV-Y,2016,2019,9,1,TV Show,Movie,0.3005206675447663
+s5115,Desire,Argentina,TV-MA,2017,2017,12,21,Movie,Movie,0.39936564079099685
+s246,Korean Cold Noodle Rhapsody,Pakistan,TV-PG,2021,2021,8,20,TV Show,Movie,0.38368737526192365
+s1082,"Nicky, Ricky, Dicky & Dawn",United States,TV-G,2018,2021,4,12,TV Show,Movie,0.30319031063369856
+s7962,Scream 2,United States,R,1997,2019,10,1,Movie,Movie,0.0868884126301134
+s7185,Khan: No. 1 Crime Hunter,India,TV-14,2018,2018,5,1,TV Show,Movie,0.34053879085378536
+s1239,Pacific Rim: The Black,United States,TV-14,2021,2021,3,4,TV Show,Movie,0.33908878018834815
+s6811,Frozen Planet,United Kingdom,TV-PG,2011,2016,1,28,TV Show,Movie,0.28691022687657736
+s8512,The Social Network,United States,PG-13,2010,2020,4,1,Movie,Movie,0.1859362647467462
+s374,The Last Mercenary,Not Given,TV-MA,2021,2021,7,30,Movie,Movie,0.3985538073536766
+s7607,NOVA: Eclipse Over America,United States,TV-G,2017,2019,7,1,Movie,Movie,0.31150731815275107
+s974,One,India,TV-PG,2020,2021,4,27,Movie,Movie,0.3642238524206174
+s2879,Couple of Days,Nigeria,TV-14,2016,2020,2,26,Movie,Movie,0.3030178512407166
+s7187,Khosla Ka Ghosla,India,TV-14,2006,2018,8,2,Movie,Movie,0.17197172800767632
+s4469,Heneral Luna,Philippines,R,2015,2018,10,31,Movie,Movie,0.3542368601187005
+s6856,"Girl, Boy, Bakla, Tomboy",Philippines,TV-14,2013,2019,2,27,Movie,Movie,0.27187937306186083
+s7572,Nature's Great Events (2009),United Kingdom,TV-PG,2009,2015,10,10,TV Show,Movie,0.26884552507633336
+s1932,The Boys in the Band,United States,R,2020,2020,9,30,Movie,Movie,0.4054559589209339
+s82,Kate,United States,R,2021,2021,9,10,Movie,Movie,0.3690352255092522
+s3338,Holiday in the Wild,United States,TV-PG,2019,2019,11,1,Movie,Movie,0.3598020106971361
+s5070,The Shannara Chronicles,United States,TV-MA,2018,2018,1,22,TV Show,Movie,0.3643076709525561
+s1610,Angela's Christmas Wish,United States,TV-Y,2020,2020,12,1,Movie,Movie,0.3629883639897327
+s1001,Wild Dog,India,TV-MA,2020,2021,4,22,Movie,Movie,0.3554013576597776
+s8058,Sons of Ben,United States,NR,2016,2016,12,10,Movie,Movie,0.3794207562739154
+s80,Tughlaq Durbar (Telugu),Not Given,TV-14,2021,2021,9,11,Movie,Movie,0.37082073043052427
+s2782,The Occupant,Spain,TV-MA,2020,2020,3,25,Movie,Movie,0.37610312681586877
+s7155,Justin Bieber: Never Say Never,United States,G,2011,2018,1,1,Movie,Movie,0.2178619091728545
+s3763,Designated Survivor,United States,TV-MA,2019,2019,6,7,TV Show,Movie,0.3540863599455541
+s7428,Maynard,United States,TV-PG,2017,2018,9,2,Movie,Movie,0.3370147867576298
+s3377,My Next Guest with David Letterman and Shah Rukh Khan,Not Given,TV-PG,2019,2019,10,25,Movie,Movie,0.39974071420452356
+s4327,The Sound of Your Heart: Reboot,South Korea,TV-14,2018,2018,12,3,TV Show,Movie,0.3667085227404392
+s2614,Bir Baba Hindu,Turkey,TV-MA,2016,2020,4,28,Movie,Movie,0.3123186621678494
+s4412,Bucket List,India,TV-14,2018,2018,11,5,Movie,Movie,0.3669751863276963
+s2175,My Perfect Landing,Canada,TV-G,2020,2020,8,1,TV Show,Movie,0.3499842538073002
+s2082,True: Friendship Day,Canada,TV-Y,2020,2020,9,1,Movie,Movie,0.35321531900624614
+s5725,"Dana Carvey: Straight White Male, 60",United States,TV-MA,2016,2016,11,4,Movie,Movie,0.36536734454467445
+s7869,Righteous Kill,United States,R,2008,2019,6,1,Movie,Movie,0.17828559221050683
+s2852,Uncovered,South Africa,TV-MA,2019,2020,3,3,Movie,Movie,0.31979041800718583
+s3388,Master Z: The Ip Man Legacy,Hong Kong,TV-14,2018,2019,10,23,Movie,Movie,0.37708252479585824
+s4403,Lommbock,Germany,TV-MA,2017,2018,11,9,Movie,Movie,0.35556701736761664
+s8407,The Love Guru,United Kingdom,PG-13,2008,2019,11,20,Movie,Movie,0.21222031223070306
+s3189,A Cinderella Story: Christmas Wish,United States,PG,2019,2019,12,1,Movie,Movie,0.3630730870182067
+s508,Three Thieves,Not Given,TV-14,2019,2021,7,7,Movie,Movie,0.3212895351250107
+s6596,Desolation,United States,TV-MA,2017,2018,5,8,Movie,Movie,0.33462184584959914
+s6114,Aliens Ate My Homework,United States,PG,2018,2018,3,6,Movie,Movie,0.34277830578951657
+s8663,Union Leader,Canada,TV-14,2017,2019,12,31,Movie,Movie,0.37932735382383836
+s8708,"We, the Marines",United States,TV-PG,2017,2018,7,1,Movie,Movie,0.32901753197682554
+s104,Shadow Parties,Not Given,TV-MA,2020,2021,9,6,Movie,Movie,0.34364712375272677
+s8764,WWII: Report from the Aleutians,United States,TV-PG,1943,2017,3,31,Movie,Movie,0.0016834269022886002
+s259,Out of my league,Not Given,TV-MA,2020,2021,8,18,Movie,Movie,0.361391288147094
+s3895,A Fortunate Man,Denmark,TV-MA,2018,2019,4,20,Movie,Movie,0.35206643934209286
+s1314,Buried by the Bernards,United States,TV-14,2021,2021,2,12,TV Show,Movie,0.3497253289717651
+s7106,It's Now or Never,Spain,TV-MA,2015,2016,3,1,Movie,Movie,0.3167840932980348
+s6594,Denis Leary: No Cure For Cancer,United States,R,1992,2017,8,8,Movie,Movie,0.07132753799992221
+s743,Camellia Sisters,Vietnam,TV-MA,2021,2021,6,10,Movie,Movie,0.35919117631944936
+s1972,Bhaji In Problem,India,TV-14,2013,2020,9,19,Movie,Movie,0.2635434483754966
+s7800,Prosecuting Evil: The Extraordinary World of Ben Ferencz,Canada,TV-MA,2019,2019,6,1,Movie,Movie,0.34364612259006816
+s6176,Antidote,United States,TV-MA,2018,2019,4,14,Movie,Movie,0.34165425664591886
+s7222,Koko: The Gorilla Who Talks,United Kingdom,TV-G,2016,2017,3,1,Movie,Movie,0.31670480085774083
+s3481,TUNA GIRL,Japan,TV-PG,2019,2019,9,28,Movie,Movie,0.4018561590384653
+s3958,The Trap,United States,TV-MA,2017,2019,4,1,Movie,Movie,0.3024622163311027
+s6676,El Che,Venezuela,TV-14,2017,2017,10,15,Movie,Movie,0.3816814741584075
+s2846,The Death of Mr. Lazarescu,Romania,R,2005,2020,3,4,Movie,Movie,0.13374507411254566
+s7408,Maroon,India,TV-MA,2016,2017,2,1,Movie,Movie,0.3136457599737093
+s6389,Bullitt County,United States,TV-MA,2018,2019,6,1,Movie,Movie,0.3258157998637778
+s3031,The Healing Powers of Dude,Pakistan,TV-G,2020,2020,1,13,TV Show,Movie,0.34832891891858164
+s7462,Mirror Mirror,United States,PG,2012,2020,4,24,Movie,Movie,0.2422694438870839
+s3478,Gotham,United States,TV-MA,2019,2019,9,30,TV Show,Movie,0.4055442836599979
+s2181,Toradora!,Japan,TV-14,2008,2020,8,1,TV Show,Movie,0.17077984282520167
+s7721,Pee Mak,Thailand,TV-MA,2013,2018,9,1,Movie,Movie,0.2680339790503753
+s3198,Mahi NRI,United Kingdom,TV-14,2017,2019,12,1,Movie,Movie,0.3269048044858681
+s994,Shadow and Bone,United States,TV-14,2021,2021,4,23,TV Show,Movie,0.37574782430755127
+s6829,Garuda Di Dadaku,Indonesia,TV-PG,2009,2018,10,9,Movie,Movie,0.22278706484995037
+s4090,The Big Family Cooking Showdown,United Kingdom,TV-PG,2018,2019,2,22,TV Show,Movie,0.3491010481164113
+s6326,Black Panther,United States,PG-13,2018,2018,9,4,Movie,Movie,0.3586515799925079
+s6121,All the Boys Love Mandy Lane,United States,R,2006,2018,7,3,Movie,Movie,0.171046363284407
+s370,Myth & Mogul: John DeLorean,Pakistan,TV-14,2021,2021,7,30,TV Show,Movie,0.3985538073536766
+s4713,2 States,India,TV-PG,2014,2018,8,4,Movie,Movie,0.2858290813907576
+s3553,The Good Bandit,Colombia,TV-MA,2018,2019,8,30,TV Show,Movie,0.3830381802780152
+s8227,The Break-Up,United States,PG-13,2006,2019,7,16,Movie,Movie,0.17377674709526736
+s1767,The Good Detective,South Korea,TV-MA,2020,2020,11,1,TV Show,Movie,0.3597176198813968
+s5599,Love for Ten: Generation of Youth,South Korea,TV-14,2013,2017,2,17,TV Show,Movie,0.28888345928172915
+s8656,Unaccompanied Minors,United States,PG,2006,2019,10,1,Movie,Movie,0.16362745612973786
+s1777,In Line,Nigeria,TV-14,2017,2020,10,30,Movie,Movie,0.3523192414028814
+s6968,Hide and Seek,China,TV-14,2016,2017,8,19,Movie,Movie,0.3635001082395804
+s6884,Goosebumps 2: Haunted Halloween,United States,PG,2018,2019,4,25,Movie,Movie,0.3608524924457062
+s8752,Wish I Was Here,United States,R,2014,2018,8,16,Movie,Movie,0.3049570079358164
+s6854,Gigi,United States,G,1958,2019,11,1,Movie,Movie,0.004229988188551174
+s4980,Take Your Pills,United States,TV-14,2018,2018,3,16,Movie,Movie,0.3602376123025627
+s1291,I Care a Lot,United Kingdom,R,2021,2021,2,19,Movie,Movie,0.3620162717674122
+s5560,Felipe Neto: My Life Makes No Sense,Brazil,TV-MA,2017,2017,3,24,Movie,Movie,0.3745647788774908
+s1433,The Idhun Chronicles,Spain,TV-14,2021,2021,1,8,TV Show,Movie,0.33960355761481836
+s4977,The Standups,United States,TV-MA,2018,2018,3,20,TV Show,Movie,0.3673293364316575
+s6901,Gun Runners,Canada,TV-PG,2015,2017,2,1,Movie,Movie,0.29666845690455673
+s1665,Machete Kills,United States,R,2013,2020,11,22,Movie,Movie,0.2736255662179738
+s4958,Doctor Foster,United Kingdom,TV-MA,2017,2018,3,31,TV Show,Movie,0.36830163846581
+s544,Undercover,Belgium,TV-MA,2020,2021,7,6,TV Show,Movie,0.3372822922147045
+s3131,"Crazy, Lovely, Cool",Nigeria,TV-MA,2018,2019,12,15,TV Show,Movie,0.36937757479746697
+s2078,The Match,Italy,TV-MA,2020,2020,9,1,Movie,Movie,0.35321531900624614
+s5,Kota Factory,India,TV-MA,2021,2021,9,24,TV Show,Movie,0.3943384869845617
+s6489,City of God,Brazil,R,2002,2020,1,1,Movie,Movie,0.1034170313329211
+s4131,Tayee,Egypt,TV-MA,2018,2019,2,5,TV Show,Movie,0.3201199417709896
+s1798,I Am Woman,Australia,TV-MA,2019,2020,10,24,Movie,Movie,0.3787973667937992
+s2469,Hannah Gadsby: Douglas,Australia,TV-MA,2020,2020,5,26,Movie,Movie,0.384588878789979
+s1045,High-Rise Invasion,Japan,TV-MA,2021,2021,4,15,TV Show,Movie,0.36148611711811024
+s7390,Malicious,United States,TV-MA,2018,2019,2,1,Movie,Movie,0.3134880358865735
+s4974,Requiem,United Kingdom,TV-MA,2018,2018,3,23,TV Show,Movie,0.3726862652509238
+s2072,Puss in Boots,United States,PG,2011,2020,9,1,Movie,Movie,0.2098736627699592
+s5751,Blind Date,France,TV-14,2015,2016,10,15,Movie,Movie,0.36305373796306845
+s5802,Conspiracy,United Kingdom,TV-14,2015,2016,9,1,TV Show,Movie,0.3354686474279647
+s1941,Golmaal Returns,India,TV-MA,2008,2020,9,28,Movie,Movie,0.20438572933306393
+s56,Nailed It,United States,TV-PG,2021,2021,9,15,TV Show,Movie,0.3779976995326442
+s6127,Alphablocks,United Kingdom,TV-Y,2014,2020,5,25,TV Show,Movie,0.27722328624533116
+s4472,Been So Long,Not Given,TV-MA,2018,2018,10,26,Movie,Movie,0.40166827923586296
+s5971,â€‹Mayurakshi,India,TV-14,2017,2018,9,15,Movie,Movie,0.3596139685002256
+s4541,Eric ldle's What About Dick?,United States,TV-MA,2012,2018,10,2,Movie,Movie,0.25676126852957
+s3122,Don't F**k with Cats: Hunting an Internet Killer,United Kingdom,TV-MA,2019,2019,12,18,TV Show,Movie,0.3936910770016212
+s1355,Heartland,Canada,TV-14,2019,2021,2,1,TV Show,Movie,0.29636275257452843
+s4264,Demon's Path,Pakistan,TV-14,2018,2018,12,22,TV Show,Movie,0.4011165652735244
+s3139,Holy Expectations,Colombia,TV-14,2019,2019,12,15,Movie,Movie,0.38821907440681425
+s5480,The Keepers,United States,TV-MA,2017,2017,5,19,TV Show,Movie,0.37223521152994204
+s6745,Fear Files... Har Mod Pe Darr,India,TV-MA,2015,2017,6,1,TV Show,Movie,0.3086321515961198
+s6623,Dolphin Tale 2,United States,PG,2014,2019,2,25,Movie,Movie,0.2848874720248396
+s1152,Octonauts & the Ring of Fire,China,TV-Y,2021,2021,3,30,Movie,Movie,0.38504572031289463
+s8434,The Naked Gun 2 1/2: The Smell of Fear,United States,PG-13,1991,2020,1,1,Movie,Movie,0.0456189557844323
+s7777,Power Rangers Samurai: Party Monsters (Halloween Special),United States,TV-Y7,2011,2016,1,1,Movie,Movie,0.2465179994346424
+s1260,Captain Fantastic,United States,R,2016,2021,2,26,Movie,Movie,0.2863009248982794
+s5060,A Futile and Stupid Gesture,United States,TV-MA,2018,2018,1,26,Movie,Movie,0.3714330007842511
+s6881,GoodFellas,United States,R,1990,2021,1,1,Movie,Movie,0.03911784301967643
+s7691,P.S. I Love You,United States,PG-13,2007,2019,4,1,Movie,Movie,0.1629506924091684
+s2824,Miracle in Cell No. 7,Turkey,TV-14,2019,2020,3,13,Movie,Movie,0.33667865735982117
+s3565,Marriage Palace,India,TV-14,2018,2019,8,23,Movie,Movie,0.370447941057311
+s2767,Maska,India,TV-MA,2020,2020,3,27,Movie,Movie,0.3797049361571537
+s2575,The Universe: Ancient Mysteries Solved,Pakistan,TV-PG,2015,2020,5,2,TV Show,Movie,0.2583841538598312
+s29,Dark Skies,United States,PG-13,2013,2021,9,19,Movie,Movie,0.24822865748148107
+s4192,Pari,Pakistan,TV-14,2018,2019,1,15,Movie,Movie,0.3338575863897185
+s6358,Bondi Rescue,Australia,TV-PG,2016,2019,11,1,TV Show,Movie,0.30651262722739575
+s427,Cousins,New Zealand,TV-MA,2021,2021,7,22,Movie,Movie,0.3839588998582642
+s5319,Death Note,United States,TV-MA,2017,2017,8,25,Movie,Movie,0.3931337707873714
+s3704,El testigo,Colombia,TV-14,2018,2019,6,28,Movie,Movie,0.37277296504224927
+s111,Money Heist: From Tokyo to Berlin,Not Given,TV-MA,2021,2021,9,3,TV Show,Movie,0.3566391934455476
+s4793,Chalte Chalte,India,TV-14,2003,2018,7,1,Movie,Movie,0.13778609062596392
+s2987,Sillu Karuppatti,India,TV-14,2019,2020,1,26,Movie,Movie,0.3527688660827053
+s6296,Bhaage Re Mann,India,TV-14,2015,2017,4,15,TV Show,Movie,0.32571694775988846
+s566,Bureau of Magical Things,Australia,TV-G,2020,2021,7,1,TV Show,Movie,0.32877492157489563
+s2617,GÃ¶rÃ¼mce,Turkey,TV-MA,2016,2020,4,28,Movie,Movie,0.3123186621678494
+s4273,Love @ Seventeen,Taiwan,TV-14,2016,2018,12,21,TV Show,Movie,0.36155015221883857
+s7581,Newtown,United States,NR,2016,2017,4,7,Movie,Movie,0.3298593332817937
+s4181,Old Lord Savanna,Brazil,TV-14,2018,2019,1,18,Movie,Movie,0.33898792590574883
+s5186,Alias Grace,Canada,TV-MA,2017,2017,11,3,TV Show,Movie,0.3635081484733348
+s2641,After Life,United Kingdom,TV-MA,2020,2020,4,24,TV Show,Movie,0.3776324800038824
+s699,Fan Girl,Philippines,TV-MA,2020,2021,6,17,Movie,Movie,0.35312368287118545
+s6223,Balto 3: Wings of Change,United States,G,2004,2018,4,1,Movie,Movie,0.1423098795575233
+s4393,May the Devil Take You,Indonesia,TV-MA,2018,2018,11,15,Movie,Movie,0.38494508188247667
+s3603,Jaoon Kahan Bata Ae Dil,India,TV-MA,2018,2019,8,9,Movie,Movie,0.34580240009373725
+s5464,Smoke & Mirrors,Spain,TV-14,2016,2017,6,1,Movie,Movie,0.3259767812745005
+s1193,The Present,United Kingdom,TV-MA,2020,2021,3,18,Movie,Movie,0.3452025172987043
+s5764,Be with You,Taiwan,TV-14,2015,2016,10,1,TV Show,Movie,0.3386355178705958
+s6470,Chill with Bob Ross,Pakistan,TV-G,1994,2016,12,1,TV Show,Movie,0.08925312162389079
+s5816,Jim Gaffigan: Beyond the Pale,United States,TV-14,2005,2016,8,11,Movie,Movie,0.19435499012359672
+s1325,Middle of Nowhere,United States,R,2012,2021,2,11,Movie,Movie,0.20608973968241254
+s1628,The Holiday Movies That Made Us,United States,TV-PG,2020,2020,12,1,TV Show,Movie,0.3629883639897327
+s1908,Familiar Wife,South Korea,TV-MA,2018,2020,10,1,TV Show,Movie,0.32061873913825956
+s7393,Man vs Wild with Sunny Leone,Pakistan,TV-PG,2018,2018,12,1,TV Show,Movie,0.3631578185479154
+s6386,Buddha,Pakistan,TV-PG,2013,2018,4,1,TV Show,Movie,0.2543614965801287
+s4610,Tiger,India,TV-14,2016,2018,10,1,Movie,Movie,0.32077837451348434
+s4697,Stay Here,United States,TV-PG,2018,2018,8,17,TV Show,Movie,0.3785262053072634
+s3899,Lunatics,Australia,TV-MA,2019,2019,4,19,TV Show,Movie,0.3687588146355267
+s7930,Samudri Lootere,Not Given,TV-Y,2018,2019,6,18,Movie,Movie,0.3550432798740058
+s4871,Hari Kondabolu: Warn Your Relatives,United States,TV-MA,2018,2018,5,8,Movie,Movie,0.3526819809539399
+s2361,One-Way to Tomorrow,Turkey,TV-MA,2020,2020,6,19,Movie,Movie,0.3752952819966697
+s6311,Bill Burr: Let It Go,United States,NR,2010,2017,11,10,Movie,Movie,0.25594902322260765
+s4059,Pants on Fire,Canada,TV-G,2014,2019,3,1,Movie,Movie,0.2516138269861615
+s3917,Rainbow Jelly,India,TV-14,2018,2019,4,15,Movie,Movie,0.34337938008746893
+s2670,El DragÃ³n: Return of a Warrior,Mexico,TV-MA,2020,2020,4,17,TV Show,Movie,0.3651147715810037
+s1415,The Heartbreak Club,Indonesia,TV-14,2020,2021,1,14,Movie,Movie,0.3319935713755517
+s8235,The Cakemaker,Israel,TV-14,2017,2018,12,4,Movie,Movie,0.3500574889473841
+s8014,Shutter,Thailand,TV-MA,2004,2018,9,5,Movie,Movie,0.1551548065455614
+s2916,Liefling,South Africa,TV-PG,2010,2020,2,14,Movie,Movie,0.19696148235499486
+s6945,He Named Me Malala,United States,PG-13,2015,2018,6,1,Movie,Movie,0.2917351383951574
+s7399,Manolo: The Boy Who Made Shoes for Lizards,United Kingdom,TV-MA,2017,2018,1,15,Movie,Movie,0.3339390745238616
+s6660,Earth's Natural Wonders,United Kingdom,TV-PG,2015,2017,3,1,TV Show,Movie,0.2996342018115859
+s357,The Losers,United States,PG-13,2010,2021,8,1,Movie,Movie,0.18236686926162443
+s2946,Cagaster of an Insect Cage,Japan,TV-MA,2020,2020,2,6,TV Show,Movie,0.3394282665999032
+s316,Ije: The Journey,United States,TV-MA,2010,2021,8,3,Movie,Movie,0.18466248302461186
+s8176,The 2000s,United States,TV-MA,2018,2019,2,19,TV Show,Movie,0.3438972818613981
+s8450,The Pelican Brief,United States,PG-13,1993,2019,11,1,Movie,Movie,0.06547349441403351
+s4217,DÃ©jÃ  Vu,Pakistan,TV-14,2013,2019,1,2,TV Show,Movie,0.23311725828964072
+s3907,Franco Escamilla: Bienvenido al mundo,Mexico,TV-MA,2019,2019,4,17,Movie,Movie,0.3651997063853261
+s3767,Pachamama,France,PG,2019,2019,6,7,Movie,Movie,0.3540863599455541
+s8007,Shopkins: Wild,Australia,TV-Y,2018,2018,11,15,Movie,Movie,0.38494508188247667
+s8145,Taal,India,TV-PG,1999,2018,3,1,Movie,Movie,0.09878249120319861
+s4163,A Taiwanese Tale of Two Cities,Taiwan,TV-MA,2018,2019,1,27,TV Show,Movie,0.354603736180907
+s7575,Nature's Weirdest Events,United Kingdom,TV-PG,2015,2019,9,1,TV Show,Movie,0.28395988385342963
+s1580,Mr. Iglesias,United States,TV-14,2020,2020,12,8,TV Show,Movie,0.3754762850766661
+s4668,â€‹â€‹Kuch Bheege Alfaaz,India,TV-14,2018,2018,9,1,Movie,Movie,0.35338274217328147
+s7682,OtherLife,Australia,TV-MA,2017,2017,10,15,Movie,Movie,0.3816814741584075
+s528,Puffin Rock,Ireland,TV-Y,2016,2021,7,6,TV Show,Movie,0.2697753048579294
+s5885,John Mulaney: The Comeback Kid,United States,TV-MA,2015,2015,11,13,Movie,Movie,0.38158346596602216
+s6566,Dark Crimes,United Kingdom,R,2016,2019,10,15,Movie,Movie,0.32664458973379235
+s236,Untold: Caitlyn Jenner,Not Given,TV-PG,2021,2021,8,24,Movie,Movie,0.3909586303973795
+s1024,Ajeeb Daastaans,India,TV-MA,2021,2021,4,16,Movie,Movie,0.36325612509128424
+s4461,Sommore: The Reign Continues,United States,TV-MA,2015,2018,11,1,Movie,Movie,0.3065905128539344
+s7537,My Ex-Ex,Canada,TV-MA,2015,2017,8,15,Movie,Movie,0.33828863931471526
+s6189,As Good as It Gets,United States,PG-13,1997,2020,1,1,Movie,Movie,0.07174164593777475
+s8694,Walking Out,United States,PG-13,2017,2019,10,1,Movie,Movie,0.32069855158235666
+s3099,Fireworks,Japan,TV-PG,2017,2019,12,25,Movie,Movie,0.3685675544087769
+s1041,Durarara!!,Japan,TV-MA,2016,2021,4,15,TV Show,Movie,0.27501261521597853
+s2264,PNL - Dans la lÃ©gende tour,Not Given,TV-MA,2020,2020,7,6,Movie,Movie,0.35549326003569265
+s85,Omo Ghetto: the Saga,Nigeria,TV-MA,2020,2021,9,10,Movie,Movie,0.3505912234522757
+s3164,Saaho,India,TV-14,2019,2019,12,8,Movie,Movie,0.3755622044027918
+s5726,The Ivory Game,Austria,TV-14,2016,2016,11,4,Movie,Movie,0.36536734454467445
+s1588,Detention,Taiwan,TV-MA,2020,2020,12,5,TV Show,Movie,0.3701029131377214
+s396,Bankrolled,Mexico,TV-MA,2021,2021,7,23,Movie,Movie,0.3857724636849411
+s539,The A List,United Kingdom,TV-PG,2021,2021,7,6,TV Show,Movie,0.35540931878377874
+s7406,Mark Gatiss: A Study in Sherlock,Not Given,TV-14,2016,2016,5,1,Movie,Movie,0.34070337051951205
+s3050,"Sex, Explained",United States,TV-MA,2020,2020,1,2,TV Show,Movie,0.32945352624763324
+s8245,The Chord,Egypt,TV-MA,2010,2019,6,20,Movie,Movie,0.22753359505605072
+s1372,We Are: The Brooklyn Saints,United States,TV-14,2021,2021,1,29,TV Show,Movie,0.37655605607348747
+s424,Chhota Bheem: Master of Shaolin,India,TV-Y7,2011,2021,7,22,Movie,Movie,0.21863936374620657
+s7546,My Scientology Movie,United Kingdom,TV-MA,2015,2017,7,13,Movie,Movie,0.33171829980535295
+s8316,The Furchester Hotel,United Kingdom,TV-Y,2015,2017,2,1,TV Show,Movie,0.29666845690455673
+s1717,Aunty Donna's Big Ol' House of Fun,Australia,TV-MA,2020,2020,11,11,TV Show,Movie,0.37754408633272146
+s2598,Dangerous Lies,United States,TV-14,2020,2020,4,30,Movie,Movie,0.3884940964666518
+s3460,Ready to Mingle,Mexico,TV-MA,2019,2019,10,2,Movie,Movie,0.3583032957532918
+s2020,Cycle,India,TV-PG,2018,2020,9,10,Movie,Movie,0.3326644764910472
+s6501,Closed Circuit,United Kingdom,R,2013,2017,10,16,Movie,Movie,0.3110766081063117
+s6006,27: Gone Too Soon,United Kingdom,TV-MA,2017,2018,5,1,Movie,Movie,0.3227904043255809
+s3680,Aziz Ansari: RIGHT NOW,United States,TV-MA,2019,2019,7,9,Movie,Movie,0.3608605073187274
+s348,Planet 51,Spain,PG,2009,2021,8,1,Movie,Movie,0.17072796357643222
+s6096,After Porn Ends,United States,NR,2012,2019,5,27,Movie,Movie,0.26450700415272677
+s8228,The Bridge,Nigeria,TV-14,2017,2019,9,1,Movie,Movie,0.317618866402557
+s158,Level 16,Canada,TV-14,2018,2021,9,1,Movie,Movie,0.3003666552697633
+s4183,Soni,India,TV-MA,2018,2019,1,18,Movie,Movie,0.33898792590574883
+s5835,Kuromukuro,Japan,TV-14,2016,2016,7,4,TV Show,Movie,0.352325145471704
+s3801,The Perfection,United States,TV-MA,2019,2019,5,24,Movie,Movie,0.3810556041829526
+s5530,Slam,Italy,TV-MA,2017,2017,4,15,Movie,Movie,0.36182445424461834
+s2817,100 Humans,United States,TV-14,2020,2020,3,13,TV Show,Movie,0.35479060999269474
+s770,From Stress to Happiness,Argentina,TV-G,2020,2021,6,3,Movie,Movie,0.329028332214148
+s3403,"Love, Surreal and Odd",Turkey,TV-14,2017,2019,10,18,Movie,Movie,0.34970509691736845
+s3885,Ash vs. Evil Dead,United States,TV-MA,2018,2019,4,29,TV Show,Movie,0.36794935943609836
+s2343,Bulbbul,India,TV-MA,2020,2020,6,24,Movie,Movie,0.3843171866177047
+s7242,Kung Fu Panda: Holiday,United States,TV-PG,2010,2012,12,1,Movie,Movie,0.32746938780726953
+s8416,The Matrix Reloaded,United States,R,2003,2019,11,1,Movie,Movie,0.13498775552488898
+s3120,Twice Upon A Time,France,TV-MA,2019,2019,12,19,TV Show,Movie,0.39552109577257977
+s8567,The Wrong Babysitter,Canada,TV-14,2017,2019,6,18,Movie,Movie,0.33692516416891427
+s5502,He Even Has Your Eyes,France,TV-MA,2016,2017,5,1,Movie,Movie,0.3228705004529039
+s6283,Beneath the Leaves,United States,TV-MA,2019,2019,6,8,Movie,Movie,0.3558403274924579
+s4098,Awe,India,TV-MA,2018,2019,2,15,Movie,Movie,0.3370169612519626
+s6291,Bewildered Bolbol,Egypt,TV-14,2010,2019,6,20,Movie,Movie,0.22753359505605072
+s8288,The Eighties,United States,TV-PG,2016,2018,9,30,TV Show,Movie,0.36767205729657093
+s7263,Lady in the Water,United States,PG-13,2006,2019,7,1,Movie,Movie,0.15789155481862027
+s3658,Secret Obsession,United States,TV-14,2019,2019,7,18,Movie,Movie,0.37690937582924605
+s3795,Historical Roasts,United States,TV-MA,2019,2019,5,27,TV Show,Movie,0.38649042417094076
+s536,Some Assembly Required,Canada,TV-Y,2015,2021,7,6,TV Show,Movie,0.25429285501469634
+s4204,ReMastered: Massacre at the Stadium,United States,TV-MA,2019,2019,1,11,Movie,Movie,0.3449420507776969
+s4056,Larva Island,Pakistan,TV-Y7,2019,2019,3,1,TV Show,Movie,0.3341206960054255
+s1435,Leap!,France,PG,2016,2021,1,7,Movie,Movie,0.2548065254321512
+s8614,Train to Busan,South Korea,TV-MA,2016,2017,3,18,Movie,Movie,0.3455338612225079
+s505,The War Next-door,Pakistan,TV-MA,2021,2021,7,7,TV Show,Movie,0.35716621589037184
+s3368,"Wait, My Youth",China,TV-PG,2019,2019,10,27,TV Show,Movie,0.40342251842644317
+s4718,Dinotrux Supercharged,Pakistan,TV-Y7,2018,2018,8,3,TV Show,Movie,0.35364512677436066
+s91,Paradise Hills,Spain,TV-MA,2019,2021,9,9,Movie,Movie,0.33088492787937185
+s4114,YucatÃ¡n,Spain,TV-MA,2018,2019,2,15,Movie,Movie,0.3370169612519626
+s1818,Beirut Oh Beirut,Lebanon,TV-14,1975,2020,10,19,Movie,Movie,0.017012764773899396
+s5422,Young & Hungry,United States,TV-14,2017,2017,6,21,TV Show,Movie,0.3791527566354673
+s5773,My Big Night,Spain,TV-MA,2015,2016,10,1,Movie,Movie,0.3386355178705958
+s3858,Last Breath,United Kingdom,TV-MA,2019,2019,5,6,Movie,Movie,0.34910894454549046
+s2224,Killer Women with Piers Morgan,United Kingdom,TV-MA,2017,2020,7,19,TV Show,Movie,0.32395749457970996
+s2874,Ala Vaikunthapurramuloo,India,TV-14,2020,2020,2,27,Movie,Movie,0.3763725618951495
+s2149,The Governor,Nigeria,TV-14,2016,2020,8,8,TV Show,Movie,0.2919733358528783
+s11,"Vendetta: Truth, Lies and The Mafia",Pakistan,TV-MA,2021,2021,9,24,TV Show,Movie,0.3943384869845617
+s4279,Aggretsuko: We Wish You a Metal Christmas,Japan,TV-PG,2018,2018,12,20,Movie,Movie,0.39744178584078016
+s969,Sexify,Poland,TV-MA,2021,2021,4,28,TV Show,Movie,0.3847739071894725
+s1808,Exes Baggage,Philippines,TV-MA,2018,2020,10,22,Movie,Movie,0.3566210137118849
+s1689,We Are the Champions,United States,TV-MA,2020,2020,11,17,TV Show,Movie,0.38840474704146893
+s7453,Middle School: The Worst Years of My Life,United States,PG,2016,2019,3,3,Movie,Movie,0.2860725826400415
+s6661,Earth's Natural Wonders: Life at the Extremes,Pakistan,TV-14,2018,2018,10,1,TV Show,Movie,0.3566279686076939
+s8300,The First Line,United States,TV-14,2014,2016,9,20,Movie,Movie,0.3502163177254347
+s8040,Sliver,United States,R,1993,2020,1,1,Movie,Movie,0.05312232299545757
+s4007,If I Hadn't Met You,Spain,TV-MA,2018,2019,3,15,TV Show,Movie,0.34019096552704126
+s2042,Waiting for Superman,United States,PG,2010,2020,9,7,Movie,Movie,0.20427152428741338
+s3068,"Nisman: The Prosecutor, the President, and the Spy",Spain,TV-MA,2020,2020,1,1,TV Show,Movie,0.3277634425243066
+s6578,Deadline: Sirf 24 Ghante,India,TV-14,2006,2019,12,31,Movie,Movie,0.20208353694860598
+s8074,Sprinter,Jamaica,TV-MA,2018,2020,4,15,Movie,Movie,0.32547559057622777
+s4712,On Children,Taiwan,TV-14,2018,2018,8,5,TV Show,Movie,0.357154983673395
+s2495,Ben Platt Live from Radio City Music Hall,United States,TV-PG,2020,2020,5,20,Movie,Movie,0.37376970961417977
+s1576,AndrÃ© & his olive tree,Singapore,TV-PG,2020,2020,12,8,Movie,Movie,0.3754762850766661
+s384,Department,India,TV-MA,2012,2021,7,27,Movie,Movie,0.23953556908618262
+s1015,PJ Masks,France,TV-Y,2019,2021,4,19,TV Show,Movie,0.3321570859411771
+s3177,Three Days of Christmas,Spain,TV-MA,2019,2019,12,6,TV Show,Movie,0.3719761266582778
+s7655,Once In A Lifetime Sessions with Moby,United States,TV-14,2018,2018,8,1,Movie,Movie,0.35015097457754735
+s7241,Kung Fu Magoo,Mexico,TV-Y7,2010,2018,8,1,Movie,Movie,0.22113856555581551
+s3599,DC Super Hero Girls,United States,TV-Y7,2019,2019,8,12,TV Show,Movie,0.3694732869384386
+s2403,From A to B,United Arab Emirates,TV-MA,2014,2020,6,11,Movie,Movie,0.2589658403840377
+s1608,Hazel Brugger: Tropical,Germany,TV-MA,2020,2020,12,2,Movie,Movie,0.3647615256051938
+s4686,GHOUL,India,TV-MA,2018,2018,8,24,TV Show,Movie,0.391220382675192
+s5419,Nobody Speak: Trials of the Free Press,Netherlands,TV-14,2017,2017,6,23,Movie,Movie,0.3827658535654194
+s3772,The Black Godfather,United States,TV-MA,2019,2019,6,7,Movie,Movie,0.3540863599455541
+s1289,Operation Finale,United States,PG-13,2018,2021,2,20,Movie,Movie,0.3101937476763354
+s7122,Jay and Silent Bob Strike Back,United States,R,2001,2019,1,1,Movie,Movie,0.10345100835099624
+s6662,East Side Sushi,United States,PG,2015,2020,9,15,Movie,Movie,0.2894397062285853
+s5142,Kantaro: The Sweet Tooth Salaryman,Japan,TV-PG,2017,2017,12,1,TV Show,Movie,0.363242558574444
+s2682,Stunt School,Turkey,TV-G,2019,2020,4,16,Movie,Movie,0.34502584618160603
+s2278,Madras CafÃ©,India,TV-14,2013,2020,7,5,Movie,Movie,0.2380819711235914
+s1649,Ghosts of War,United Kingdom,R,2020,2020,11,25,Movie,Movie,0.4030580805740781
+s5946,In Defense of a Married Man,United States,TV-14,1990,2011,10,1,Movie,Movie,0.09370453227204148
+s2820,Go Karts,Australia,TV-PG,2020,2020,3,13,Movie,Movie,0.35479060999269474
+s4501,The Night Comes for Us,Indonesia,TV-MA,2018,2018,10,19,Movie,Movie,0.3888516311264858
+s335,Five Feet Apart,United States,PG-13,2019,2021,8,1,Movie,Movie,0.31439708909645525
+s8745,Williams,United Kingdom,TV-MA,2017,2017,11,4,Movie,Movie,0.3652823931872651
+s2208,Animal Crackers,China,TV-Y7,2020,2020,7,24,Movie,Movie,0.3876761746433877
+s1919,Sword Art Online,Japan,TV-MA,2018,2020,10,1,TV Show,Movie,0.32061873913825956
+s809,Sniper: Legacy,United States,R,2014,2021,6,2,Movie,Movie,0.23134279991447382
+s27,Minsara Kanavu,India,TV-PG,1997,2021,9,21,Movie,Movie,0.08516937685163474
+s2253,Your Excellency,Not Given,TV-G,2019,2020,7,10,Movie,Movie,0.3442479215557895
+s6172,Ant-Man and the Wasp,United States,PG-13,2018,2019,1,29,Movie,Movie,0.35811783577849887
+s8738,Why Are We Getting So Fat?,United Kingdom,TV-14,2016,2019,2,1,Movie,Movie,0.28008712993087453
+s5912,Jen Kirkman: I'm Gonna Die Alone (And I Feel Fine),United States,TV-MA,2015,2015,5,22,Movie,Movie,0.37779321652563347
+s7609,NOVA: First Face of America,United States,TV-PG,2018,2019,7,1,Movie,Movie,0.3289366517039144
+s331,Cloudy with a Chance of Meatballs,United States,PG,2009,2021,8,1,Movie,Movie,0.17072796357643222
+s8452,The Perks of Being a Wallflower,United States,PG-13,2012,2020,4,1,Movie,Movie,0.21140657510713445
+s5256,Our Souls at Night,United States,TV-14,2017,2017,9,29,Movie,Movie,0.40387527105077187
+s8636,True Grit,United States,G,1969,2020,1,1,Movie,Movie,0.008141736775806133
+s5456,Maya Memsaab,France,TV-14,1993,2017,6,1,Movie,Movie,0.07120275720630366
+s3220,Levius,Japan,TV-14,2019,2019,11,28,TV Show,Movie,0.40868808636576
+s176,The Blue Lagoon,United States,R,1980,2021,9,1,Movie,Movie,0.02006074788740883
+s54,InuYasha the Movie 4: Fire on the Mystic Island,Japan,TV-PG,2004,2021,9,15,Movie,Movie,0.13476423419991623
+s2269,Boss,India,TV-14,2013,2020,7,5,Movie,Movie,0.2380819711235914
+s1878,Private Lives,South Korea,TV-14,2020,2020,10,8,TV Show,Movie,0.3688532279235709
+s789,Domestic Disturbance,United States,PG-13,2001,2021,6,2,Movie,Movie,0.09605652482680849
+s7563,National Lampoon's Loaded Weapon 1,Not Given,PG-13,1993,2019,11,1,Movie,Movie,0.06547349441403351
+s4812,Recovery Boys,United States,TV-MA,2018,2018,6,29,Movie,Movie,0.39359427082345005
+s4113,Ugly Aur Pagli,India,TV-14,2008,2019,2,15,Movie,Movie,0.1858127160132834
+s6644,Dragonheart: A New Beginning,United States,PG,2000,2020,1,1,Movie,Movie,0.08948102269251178
+s7274,Le serment des Hitler,France,TV-PG,2014,2019,5,1,Movie,Movie,0.25698891741256785
+s4341,Haunted House,Pakistan,TV-G,2017,2018,12,1,TV Show,Movie,0.3448470191201878
+s1095,The Wedding Coach,Pakistan,TV-MA,2021,2021,4,7,TV Show,Movie,0.3474644221535707
+s6056,A Scandall,India,TV-MA,2016,2017,10,15,Movie,Movie,0.36296901687663574
+s7237,Kristy,United States,NR,2013,2015,10,31,Movie,Movie,0.37301959562361847
+s168,Open Season 2,United States,PG,2008,2021,9,1,Movie,Movie,0.16159778736525743
+s1027,Barbie & Chelsea: The Lost Birthday,United States,TV-Y,2021,2021,4,16,Movie,Movie,0.36325612509128424
+s5493,"Norm Macdonald: Hitler's Dog, Gossip & Trickery",United States,TV-MA,2017,2017,5,9,Movie,Movie,0.3545166466688729
+s4673,Cathedral of the Sea,Spain,TV-MA,2017,2018,8,31,TV Show,Movie,0.3849368542540305
+s4728,I Hate Luv Storys,India,TV-14,2010,2018,8,2,Movie,Movie,0.22246079130448856
+s2325,#FriendButMarried 2,Indonesia,TV-G,2020,2020,6,28,Movie,Movie,0.39159279369113703
+s3085,Rainbow Ruby,South Korea,TV-Y,2016,2019,12,31,TV Show,Movie,0.36066298995733487
+s693,The Rational Life,Taiwan,TV-14,2021,2021,6,18,TV Show,Movie,0.3734152921128738
+s1696,Hometown Holiday,Canada,TV-G,2018,2020,11,15,Movie,Movie,0.34762150323410057
+s4061,Radio Rebel,United States,TV-G,2012,2019,3,1,Movie,Movie,0.22266713976073932
+s1154,Mandela: Long Walk to Freedom,United Kingdom,PG-13,2013,2021,3,29,Movie,Movie,0.24665841778839465
+s3354,ZoÃ©: Panoramas,Mexico,TV-MA,2016,2019,11,1,Movie,Movie,0.30651262722739575
+s3233,Zona Rosa,Mexico,TV-MA,2019,2019,11,26,TV Show,Movie,0.40499084936535856
+s6616,Discovering Bigfoot,United States,TV-MA,2017,2017,12,15,Movie,Movie,0.3883931259821647
+s6659,Earth to Luna!,Brazil,TV-Y,2014,2020,4,10,TV Show,Movie,0.25211636491637274
+s7754,Playing Hard,Canada,TV-MA,2018,2019,4,5,Movie,Movie,0.326320376226713
+s1910,Free State of Jones,United States,R,2016,2020,10,1,Movie,Movie,0.28677545332319265
+s6032,A Clockwork Orange,United Kingdom,R,1971,2020,11,1,Movie,Movie,0.010979539797078742
+s752,Guru Aur Bhole,Pakistan,TV-Y7,2018,2021,6,8,TV Show,Movie,0.3027054289930999
+s5436,Man to Man,South Korea,TV-14,2017,2017,6,10,TV Show,Movie,0.3595285749324902
+s3329,Ad Vitam,France,TV-MA,2018,2019,11,1,TV Show,Movie,0.34156966257944077
+s8273,The Departed,United States,R,2006,2021,1,1,Movie,Movie,0.1278685852150236
+s5583,Amy Schumer: The Leather Special,United States,TV-MA,2017,2017,3,7,Movie,Movie,0.3445888776327291
+s5953,Victim of Beauty,United States,TV-14,1991,2011,10,1,Movie,Movie,0.1007303927451902
+s6298,Bheemayan,India,TV-Y,2018,2019,5,10,Movie,Movie,0.3379596622249502
+s5459,Miniforce,Pakistan,TV-Y7,2016,2017,6,1,TV Show,Movie,0.3259767812745005
+s8195,The Apostate,Spain,TV-MA,2015,2017,5,10,Movie,Movie,0.3204399585571755
+s3315,100 Things to do Before High School,United States,TV-Y,2014,2019,11,2,Movie,Movie,0.27508373094924704
+s4026,Jimmy Carr: The Best of Ultimate Gold Greatest Hits,United Kingdom,TV-MA,2019,2019,3,12,Movie,Movie,0.35312266895360866
+s7961,Scott Pilgrim vs. the World,United States,PG-13,2010,2018,9,16,Movie,Movie,0.24416773052156124
+s6498,Click,United States,PG-13,2006,2020,1,1,Movie,Movie,0.13711195515570843
+s1183,Formula 1: Drive to Survive,United Kingdom,TV-MA,2021,2021,3,19,TV Show,Movie,0.36529599218296127
+s7675,Operation Ouch!,United Kingdom,TV-PG,2012,2020,8,1,TV Show,Movie,0.2210123811942929
+s6148,American Psycho,United States,R,2000,2019,9,1,Movie,Movie,0.10658049406529142
+s772,Pretty Guardian Sailor Moon Eternal The Movie,Not Given,TV-14,2021,2021,6,3,TV Show,Movie,0.3469439890510727
+s2255,The Protector,Turkey,TV-MA,2020,2020,7,9,TV Show,Movie,0.3607760081434021
+s7326,Lo que la vida me robÃ³,Mexico,TV-14,2013,2017,12,31,TV Show,Movie,0.34257536230938274
+s609,The Sum of All Fears,United States,PG-13,2002,2021,7,1,Movie,Movie,0.10384312424866436
+s5893,Circle,United States,TV-MA,2015,2015,10,16,Movie,Movie,0.3836642384732762
+s6883,Goon,United States,R,2011,2017,8,15,Movie,Movie,0.27066249438628137
+s3435,The Influence,Spain,TV-MA,2019,2019,10,11,Movie,Movie,0.37430503935169035
+s3128,Cinderella and the Four Knights,South Korea,TV-PG,2016,2019,12,15,TV Show,Movie,0.33290951929743073
+s2546,Andaz Apna Apna,India,TV-14,1994,2020,5,11,Movie,Movie,0.06493717870832957
+s6431,Castle of Stars,Pakistan,TV-MA,2015,2018,9,7,TV Show,Movie,0.3103484806193545
+s8578,This Was Tomorrow,Belgium,NR,2015,2015,12,15,Movie,Movie,0.38856720602860567
+s2644,Love 101,Turkey,TV-MA,2020,2020,4,24,TV Show,Movie,0.3776324800038824
+s3661,Unrequited Love,China,TV-14,2019,2019,7,17,TV Show,Movie,0.3751120325358349
+s5111,Creep 2,United States,TV-MA,2017,2017,12,23,Movie,Movie,0.4030463100146714
+s5263,Terrace House: Aloha State,United States,TV-14,2017,2017,9,26,TV Show,Movie,0.3983547182434762
+s1346,The Yin-Yang Master: Dream Of Eternity,China,TV-14,2021,2021,2,5,Movie,Movie,0.3376308418204768
+s8221,The Box,United States,PG-13,2009,2019,6,1,Movie,Movie,0.1903214730014421
+s7353,Love You... Love You Not,Indonesia,TV-14,2015,2019,1,5,Movie,Movie,0.2674411815163052
+s5915,Oscar's Oasis,France,TV-Y,2011,2015,3,15,TV Show,Movie,0.2887981501032703
+s1000,Stowaway,Germany,TV-MA,2021,2021,4,22,Movie,Movie,0.37395269574626566
+s605,The Life of David Gale,United Kingdom,R,2003,2021,7,1,Movie,Movie,0.1115356113900317
+s2900,Pretville,South Africa,TV-PG,2012,2020,2,20,Movie,Movie,0.23160603272540278
+s4694,Pad Man,India,PG-13,2018,2018,8,21,Movie,Movie,0.3857608717073429
+s5391,Against the Tide,Singapore,TV-14,2014,2017,7,1,TV Show,Movie,0.2947483838480209
+s4933,Greg Davies: You Magnificent Beast,United Kingdom,TV-MA,2018,2018,4,10,Movie,Movie,0.3529441292461634
+s265,Walk of Shame,United States,R,2014,2021,8,16,Movie,Movie,0.2563260265669879
+s1735,Midnight at the Magnolia,Canada,TV-G,2020,2020,11,5,Movie,Movie,0.3668049764796727
+s8562,The Women Who Kill Lions,United Kingdom,TV-MA,2016,2017,8,1,Movie,Movie,0.3322352221678389
+s6319,Bitten,Canada,TV-MA,2016,2016,5,26,TV Show,Movie,0.38493580334818883
+s4142,Littlest Pet Shop: A World of Our Own,United States,TV-Y7,2018,2019,2,1,TV Show,Movie,0.3134880358865735
+s543,Ujala,India,TV-14,1959,2021,7,6,Movie,Movie,0.0038320253440171145
+s1990,Baby,Italy,TV-MA,2020,2020,9,16,TV Show,Movie,0.3798867726992445
+s407,Chhota Bheem - Neeli Pahaadi,India,TV-Y7,2013,2021,7,22,Movie,Movie,0.24722897386215312
+s3950,Tango,Lebanon,TV-14,2018,2019,4,3,TV Show,Movie,0.3229613039198149
+s5160,Godless,United States,TV-MA,2017,2017,11,22,TV Show,Movie,0.3978045296421889
+s7074,Indiana Jones and the Temple of Doom,United States,PG,1984,2019,1,1,Movie,Movie,0.028724093776810008
+s7751,Planetarium,France,TV-MA,2016,2018,1,1,Movie,Movie,0.29364375525658765
+s3039,Monsters: Dark Continent,United Kingdom,R,2014,2020,1,10,Movie,Movie,0.24418414947403133
+s1035,Synchronic,United States,R,2020,2021,4,16,Movie,Movie,0.3449430537316616
+s4474,Jefe,Spain,TV-MA,2018,2018,10,26,Movie,Movie,0.40166827923586296
+s303,City of God: 10 Years Later,Brazil,TV-MA,2013,2021,8,5,Movie,Movie,0.22626877209091917
+s4392,Halkaa,India,TV-14,2018,2018,11,15,Movie,Movie,0.38494508188247667
+s8672,Veerappan,India,TV-14,2016,2017,10,15,Movie,Movie,0.36296901687663574
+s1187,B: The Beginning,Japan,TV-MA,2021,2021,3,18,TV Show,Movie,0.3635217192466162
+s4178,IO,United States,TV-14,2019,2019,1,18,Movie,Movie,0.35715721811182616
+s7464,Miss Dynamite,Mexico,TV-14,2015,2018,5,5,TV Show,Movie,0.295149688643274
+s2972,Diablero,Mexico,TV-MA,2020,2020,1,31,TV Show,Movie,0.3802458984596958
+s6243,Barbie: The Princess & the Popstar,United States,TV-Y,2012,2017,10,1,Movie,Movie,0.27089605385715293
+s7582,Next,United States,PG-13,2007,2019,7,1,Movie,Movie,0.16883353494925743
+s2347,"Roswell, New Mexico",United States,TV-14,2020,2020,6,23,TV Show,Movie,0.38250620376747146
+s1836,I Am Vengeance: Retaliation,United Kingdom,R,2020,2020,10,17,Movie,Movie,0.38504341590457497
+s1585,Ava,United States,R,2020,2020,12,7,Movie,Movie,0.37368167723211865
+s3224,Defiance,United States,R,2008,2019,11,27,Movie,Movie,0.22132347978317815
+s5634,Sarajevo,Austria,TV-PG,2014,2017,1,15,Movie,Movie,0.2993860391558355
+s3473,Rugrats in Paris: The Movie,Germany,G,2000,2019,10,1,Movie,Movie,0.10793758971925535
+s1730,The Late Bloomer,United States,R,2016,2020,11,6,Movie,Movie,0.2976273896669961
+s5639,Very Big Shot,Lebanon,TV-MA,2015,2017,1,12,Movie,Movie,0.3114989132432932
+s4289,Ashes of Love,China,TV-14,2018,2018,12,16,TV Show,Movie,0.3901271903854698
+s1445,Playing for Keeps,United States,PG-13,2012,2021,1,3,Movie,Movie,0.19401726780504508
+s753,Vampire Academy,United States,PG-13,2014,2021,6,7,Movie,Movie,0.2382237987499154
+s1185,The Yin Yang Master,China,TV-14,2021,2021,3,19,Movie,Movie,0.36529599218296127
+s8658,Under an Arctic Sky,United States,TV-14,2017,2017,12,15,Movie,Movie,0.3883931259821647
+s3616,Wu Assassins,United States,TV-MA,2019,2019,8,8,TV Show,Movie,0.3623638784136223
+s5110,Part-Time Idol,Pakistan,TV-14,2017,2017,12,25,TV Show,Movie,0.40673792995446595
+s7801,Psiconautas,Argentina,TV-MA,2016,2018,4,15,TV Show,Movie,0.3256364850842198
+s2897,The Body,India,TV-14,2019,2020,2,21,Movie,Movie,0.34727933017898155
+s5883,Atelier,Japan,TV-PG,2015,2015,12,1,TV Show,Movie,0.36341206410032323
+s3682,"River, el mÃ¡s grande siempre",Argentina,TV-G,2019,2019,7,5,Movie,Movie,0.3538238271814771
+s4064,The Disastrous Life of Saiki K.,Japan,TV-14,2018,2019,3,1,TV Show,Movie,0.3165462479284052
+s279,Lokillo: Nothing's the Same,Colombia,TV-MA,2021,2021,8,12,Movie,Movie,0.3693025943830808
+s8535,The Tribes of Palos Verdes,United States,R,2017,2019,12,1,Movie,Movie,0.3269048044858681
+s1465,The Creative Brain,United States,TV-14,2019,2021,1,1,Movie,Movie,0.29341582242788883
+s1292,Love,India,TV-14,2020,2021,2,19,Movie,Movie,0.34373196373034554
+s2821,Justine,United States,TV-MA,2019,2020,3,13,Movie,Movie,0.33667865735982117
+s546,YooHoo to the Rescue,South Korea,TV-Y,2020,2021,7,6,TV Show,Movie,0.3372822922147045
+s5095,Eve's Apple,Spain,TV-MA,2017,2018,1,1,Movie,Movie,0.3105243866675346
+s756,Kitty Love: An Homage to Cats,Netherlands,TV-G,2021,2021,6,5,Movie,Movie,0.3504233957317778
+s2196,It's Her Day,Nigeria,TV-MA,2016,2020,7,29,Movie,Movie,0.3231960304326033
+s4968,Trump: An American Dream,United Kingdom,TV-14,2018,2018,3,30,TV Show,Movie,0.38530601830827876
+s5397,Lal Patthar,India,TV-14,1971,2017,7,1,Movie,Movie,0.01317693097938594
+s2311,David Foster: Off the Record,Canada,TV-MA,2019,2020,7,1,Movie,Movie,0.32885578156876194
+s1321,Capitani,Luxembourg,TV-MA,2019,2021,2,11,TV Show,Movie,0.3125823202842228
+s5320,Lynne Koplitz: Hormonal Beast,United States,TV-MA,2017,2017,8,22,Movie,Movie,0.38766456156557
+s3045,"Live Twice, Love Once",Spain,TV-MA,2020,2020,1,7,Movie,Movie,0.33796961500298933
+s5266,The Bar,Spain,TV-MA,2017,2017,9,24,Movie,Movie,0.39468856587083484
+s7906,Running Out Of Time,United States,TV-14,2018,2019,8,1,Movie,Movie,0.3320726727657723
+s3956,Pinky Memsaab,Pakistan,TV-MA,2018,2019,4,1,Movie,Movie,0.3196204042104285
+s1244,Black or White,United States,PG-13,2014,2021,3,2,Movie,Movie,0.22386853047554942
+s8354,The Hunt,United Kingdom,TV-PG,2015,2017,5,14,TV Show,Movie,0.32714884972346636
+s830,Dog Gone Trouble,Not Given,TV-Y7,2021,2021,5,28,Movie,Movie,0.38813437053457883
+s6804,Friday Night Tykes,United States,TV-PG,2017,2018,1,17,TV Show,Movie,0.3373554321941559
+s5235,Rodney Carrington: Here Comes the Truth,United States,TV-MA,2017,2017,10,3,Movie,Movie,0.3602353693919738
+s7450,Mexico DiseÃ±a,United States,TV-PG,2016,2017,2,1,TV Show,Movie,0.3136457599737093
+s6010,3 Heroines,Indonesia,TV-PG,2016,2019,1,5,Movie,Movie,0.28341990317094473
+s2919,The Ghost and the Tout,Nigeria,TV-14,2018,2020,2,14,Movie,Movie,0.31762097570504993
+s7163,Kabali (Hindi Version),India,TV-MA,2016,2017,12,15,Movie,Movie,0.3695482817026889
+s6177,Anwar,India,TV-14,2007,2019,12,31,Movie,Movie,0.21530503928175773
+s999,Searching For Sheela,India,TV-14,2021,2021,4,22,Movie,Movie,0.37395269574626566
+s8210,The Big Catch,United Kingdom,TV-PG,2015,2019,2,1,TV Show,Movie,0.26422702072124776
+s6549,Dad,United States,PG,1989,2018,4,1,Movie,Movie,0.04753946571498061
+s8186,The Aerial,Argentina,TV-MA,2007,2018,4,1,Movie,Movie,0.17422346564233324
+s2095,Lingua Franca,United States,TV-MA,2019,2020,8,26,Movie,Movie,0.37573739042345705
+s5969,â€‹Goli Soda 2,India,TV-14,2018,2018,9,15,Movie,Movie,0.37825616361949327
+s1483,Transformers: War for Cybertron: Earthrise,Pakistan,TV-Y7,2020,2020,12,30,TV Show,Movie,0.41574533119891605
